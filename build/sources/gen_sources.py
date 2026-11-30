@@ -83,6 +83,9 @@ S = {
  'GAUSERS': ('https://support.google.com/analytics/answer/9305788?hl=en', 'Google Analytics Help: Add, edit, and delete Analytics users and user groups'),
  'DOORWAY': ('https://developers.google.com/search/docs/essentials/spam-policies#doorways', 'Google Search Central: Spam policies (doorway abuse)'),
  'REDIRECT': ('https://developers.google.com/search/docs/crawling-indexing/301-redirects', 'Google Search Central: Redirects and Google Search'),
+ 'ABA36': ('https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_3_6_trial_publicity/', 'American Bar Association: Model Rule 3.6, Trial Publicity'),
+ 'HELPFUL': ('https://developers.google.com/search/docs/fundamentals/creating-helpful-content', 'Google Search Central: Creating helpful, reliable, people-first content'),
+ 'AICONTENT': ('https://developers.google.com/search/blog/2023/02/google-search-and-ai-content', "Google Search Central Blog: Google Search's guidance about AI-generated content"),
 }
 
 SCREENED = ('Google Screened badge', 'Google Verified badge')
@@ -94,6 +97,10 @@ def L(text, key):
 
 
 PI = {
+ 'personal-injury-lawyer-commercials': {
+  'links': [L('Bates v. State Bar of Arizona', 'BATES'),
+            L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71'),
+            L('the Performance report shows which searches', 'GSC')]},
  'multi-location-seo-for-personal-injury-law-firms': {
   'links': [L('do not create more than one page for each location of your business', 'GBPG'),
             L('local results are mainly based on relevance, distance and popularity', 'GLR'),
@@ -245,6 +252,10 @@ PI = {
 }
 
 CRIMINAL = {
+ 'pr-for-criminal-defense-law-firms': {
+  'links': [L('shall not make an extrajudicial statement', 'ABA36'),
+            L('links bought or traded to manipulate rankings break its spam policies', 'LINKSPAM'),
+            L('attorney-client privilege', 'PRIV')]},
  'what-access-to-give-your-seo-agency': {
   'links': [L('managers have mostly the same access to the profile as owners', 'GBPUSERS'),
             L('A property must have at least one verified owner', 'GSCPERM'),
@@ -331,6 +342,11 @@ CRIMINAL = {
 }
 
 DIVORCE = {
+ 'website-content-for-divorce-attorneys': {
+  'links': [L('helpful, reliable, people-first content', 'HELPFUL'),
+            L('there are no secrets that will automatically rank your site first', 'STARTER'),
+            L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71'),
+            L('National Domestic Violence Hotline', 'HOTLINE')]},
  'outsource-seo-for-family-law-firms': {
   'links': [L('sometimes hiring a professional can be helpful', 'DOINEED'),
             L('there are no secrets that will automatically rank your site first', 'STARTER'),
@@ -420,6 +436,10 @@ DIVORCE = {
 
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
+ 'legal-content-writing-for-estate-planning-firms': {
+  'links': [L('use of AI or automation is not against our guidelines', 'AICONTENT'),
+            L('Who, How, and Why', 'HELPFUL'),
+            L('Gallup found that 46% of U.S. adults have a will', 'GALLUP')]},
  'website-redesign-seo-for-estate-planning-firms': {
   'links': [L('the earlier, the better', 'DOINEED'),
             L('prepare a URL mapping from the current URLs to their corresponding new format', 'MOVE'),

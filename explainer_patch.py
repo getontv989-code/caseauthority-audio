@@ -452,6 +452,27 @@ G, K, B, S = '#CEAA32', '#0E0E0F', '#a8842a', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 
 SPECS = {
+'personal-injury-lawyer-commercials': {
+  'title': 'Injury Commercials in 60 Seconds',
+  'sub': 'What makes a personal injury commercial work, and where the viewer goes next.',
+  'bubble': 'Here is the path from ad to case.',
+  'scenes': [
+    {'kind': 'answer', 'h': 'Be the Name They Remember',
+     'p': 'A commercial works when viewers recall your firm on their worst day.',
+     'v': {'kind': 'checklist', 'title': 'A memorable ad', 'items': ['One clear message', 'A familiar face', 'A name easy to search', 'Run it consistently']}},
+    {'h': 'Viewers Search First', 'p': 'Most people look you up on Google before they ever call.',
+     'v': {'kind': 'search', 'q': 'your firm name accident lawyer', 'results': [('Your Firm', True), ('Rival Injury Ad', False), ('Legal Directory', False)]}},
+    {'h': 'The Map Listing Decides', 'p': 'Your rating, reviews and photos show up beside the search.',
+     'v': {'kind': 'map', 'names': ['Your Firm', 'Highway Injury Law', 'Metro Accident Group']}},
+    {'h': 'Keep It Honest', 'p': 'No promised results, no unfair comparisons, follow your state bar rules.',
+     'v': {'kind': 'compare', 'cols': ['Risky ad', 'Safe ad'], 'rows': [('Promises a payout', (True, False)), ('Clear disclaimers', (False, True)), ('Easy to remember', (True, True))]}},
+    {'h': 'Website Ready on a Phone', 'p': 'Fast, matching the ad and one tap to call.',
+     'v': {'kind': 'phone', 'title': 'After the ad', 'rows': ['Loads fast', 'Same face and slogan', 'Tap to call']}},
+    {'h': 'Track the Whole Path', 'p': 'Branded searches, calls and signed cases, not just airtime.',
+     'v': {'kind': 'sources', 'title': 'From ad to signed case', 'items': [('Viewers', 95), ('Branded searches', 60), ('Calls', 35), ('Signed cases', 18)], 'tag': 'Illustrative example'}},
+  ],
+  'cta': CTA('Are Your Commercials Leaking Cases?', 'Get a free audit of what people see when they search your name after an ad.'),
+},
 'multi-location-seo-for-personal-injury-law-firms': {
   'title': 'Multi Location SEO in 60 Seconds',
   'sub': 'How a personal injury firm with several offices ranks in every city it serves.',

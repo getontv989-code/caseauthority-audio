@@ -1,4 +1,23 @@
 {
+ "legal-content-writing-for-estate-planning-firms": {
+  "links": [
+   {
+    "text": "use of AI or automation is not against our guidelines",
+    "url": "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content",
+    "title": "Google Search Central Blog: Google Search's guidance about AI-generated content"
+   },
+   {
+    "text": "Who, How, and Why",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "title": "Google Search Central: Creating helpful, reliable, people-first content"
+   },
+   {
+    "text": "Gallup found that 46% of U.S. adults have a will",
+    "url": "https://news.gallup.com/poll/351500/how-many-americans-have-will.aspx",
+    "title": "Gallup: How Many Americans Have a Will?"
+   }
+  ]
+ },
  "website-redesign-seo-for-estate-planning-firms": {
   "links": [
    {
