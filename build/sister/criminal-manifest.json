@@ -170,13 +170,13 @@
   "sha1": "0113d2184135a4f2601b3d9c37952dd97bd3ab95"
  },
  "answering-services-and-live-chat-for-criminal-defense-lawyers": {
-  "file": "/blog/audio/answering-services-and-live-chat-for-criminal-defense-lawyers.mp3?v=0822f8ce1f",
+  "file": "/blog/audio/answering-services-and-live-chat-for-criminal-defense-lawyers.mp3?v=827041b243",
   "seconds": 960,
-  "bytes": 3839501,
+  "bytes": 3841037,
   "date": "2026-12-01",
   "repo": "getontv989-code/caseauthority-audio",
-  "commit": "325cbb04d2fe8511247a213bb0c69a514175425f",
+  "commit": "aa15197511bcce134818fb9d19c1af1c3de75bef",
   "path": "sister/criminal/answering-services-and-live-chat-for-criminal-defense-lawyers.mp3",
-  "sha1": "0822f8ce1fcd0542e3901bba2bb07036303ceb3b"
+  "sha1": "827041b2433182c5198792e258bddd3e5f06d982"
  }
 }
