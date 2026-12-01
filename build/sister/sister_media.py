@@ -12,6 +12,27 @@ G, K, S = '#CEAA32', '#0E0E0F', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 SISTER_SPECS = {
 'criminal': {
+'answering-services-and-live-chat-for-criminal-defense-lawyers': {
+  'title': 'Answering and Live Chat in 60 Seconds',
+  'sub': 'How a criminal defense firm stops losing late night calls after its SEO brings them in.',
+  'bubble': 'Here is how every call gets answered.',
+  'scenes': [
+    {'kind': 'answer', 'h': 'Arrests Happen at Night',
+     'p': 'Families call at 2 AM and hire whoever answers first.',
+     'v': {'kind': 'timeline', 'title': 'A typical arrest call', 'points': [('2 AM', 'Family searches', 30), ('2:05 AM', 'Calls three firms', 60), ('2:10 AM', 'Hires who answers', 100)], 'tag': 'Illustrative path'}},
+    {'h': 'Rankings Bring the Call', 'p': 'SEO puts you in front of them. Answering keeps them.',
+     'v': {'kind': 'search', 'q': 'criminal defense lawyer near me open now', 'results': [('Your Firm', True), ('County Defense Group', False), ('Legal Directory', False)]}},
+    {'h': 'Live People, Legal Trained', 'p': 'A legal answering service or chat team, not a voicemail box.',
+     'v': {'kind': 'compare', 'cols': ['Voicemail', 'Live answering'], 'rows': [('Answers at night', (False, True)), ('Books a consult', (False, True)), ('Caller stays', (False, True))]}},
+    {'h': 'Protect Confidentiality', 'p': 'Scripts collect contact details, not the facts of the case.',
+     'v': {'kind': 'shield', 'chips': ['No case facts taken', 'Signed confidentiality', 'Lawyer calls back fast']}},
+    {'h': 'Chat on Every Page', 'p': 'Many people would rather type than talk after an arrest.',
+     'v': {'kind': 'phone', 'title': 'On your site', 'rows': ['Chat opens fast', 'Asks for a callback number', 'Sends to the lawyer']}},
+    {'h': 'Measure Answered Leads', 'p': 'Track missed calls, chats and booked consults every week.',
+     'v': {'kind': 'sources', 'title': 'Night calls handled', 'items': [('Calls', 95), ('Answered live', 80), ('Consults booked', 40), ('Clients hired', 20)], 'tag': 'Illustrative example'}},
+  ],
+  'cta': CTA('Are You Losing Calls After Hours?', 'Get a free audit of your rankings, call tracking and after hours intake.'),
+},
 'pr-for-criminal-defense-law-firms': {
   'title': 'Defense Firm PR in 60 Seconds',
   'sub': 'How press coverage builds trust, links and searches for a criminal defense firm.',

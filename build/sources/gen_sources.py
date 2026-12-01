@@ -5,6 +5,9 @@ New post: add an entry with about 3 links to sources a reader can verify."""
 import json, os
 
 S = {
+ 'LOCVER': ('https://developers.google.com/search/docs/specialty/international/localized-versions', 'Google Search Central: Tell Google about localized versions of your page'),
+ 'MULTI': ('https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites', 'Google Search Central: Managing multi-regional and multilingual sites'),
+ 'CENSUS': ('https://www.census.gov/newsroom/facts-for-features/2024/hispanic-heritage-month.html', 'US Census Bureau: Hispanic Heritage Month 2024'),
  'GLR': ('https://support.google.com/business/answer/7091?hl=en', 'Google Business Profile Help: Tips to improve your local ranking on Google'),
  'GBPG': ('https://support.google.com/business/answer/3038177?hl=en', 'Google Business Profile Help: Guidelines for representing your business on Google'),
  'GCAT': ('https://support.google.com/business/answer/7249669?hl=en', 'Google Business Profile Help: Manage your business category'),
@@ -97,6 +100,12 @@ def L(text, key):
 
 
 PI = {
+ 'spanish-seo-for-personal-injury-lawyers': {
+  'links': [L('different URLs for each language version of a page', 'MULTI'),
+            L('tell Google about the variations of your content', 'LOCVER'),
+            L('Google uses the visible content of your page to determine its language', 'MULTI'),
+            L('Hispanic population of the United States', 'CENSUS'),
+            L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71')]},
  'personal-injury-lawyer-commercials': {
   'links': [L('Bates v. State Bar of Arizona', 'BATES'),
             L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71'),
@@ -252,6 +261,10 @@ PI = {
 }
 
 CRIMINAL = {
+ 'answering-services-and-live-chat-for-criminal-defense-lawyers': {
+  'links': [L('attorney-client privilege', 'PRIV'),
+            L('local results are mainly based on relevance, distance and popularity', 'GLR'),
+            L('call assets', 'GCALL')]},
  'pr-for-criminal-defense-law-firms': {
   'links': [L('shall not make an extrajudicial statement', 'ABA36'),
             L('links bought or traded to manipulate rankings break its spam policies', 'LINKSPAM'),

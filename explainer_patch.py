@@ -452,6 +452,27 @@ G, K, B, S = '#CEAA32', '#0E0E0F', '#a8842a', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 
 SPECS = {
+'spanish-seo-for-personal-injury-lawyers': {
+  'title': 'Spanish SEO in 60 Seconds',
+  'sub': 'How a personal injury firm reaches Spanish speaking accident victims on Google.',
+  'bubble': 'Here is how Spanish searchers find you.',
+  'scenes': [
+    {'kind': 'answer', 'h': 'Real Spanish Pages, Not Translations',
+     'p': 'Native written pages for the cases and cities you serve.',
+     'v': {'kind': 'checklist', 'title': 'A good Spanish page', 'items': ['Written by a native speaker', 'Own URL per language', 'Bilingual staff named', 'Spanish call button']}},
+    {'h': 'Searchers Use Spanish Words', 'p': 'People type the words they speak at home.',
+     'v': {'kind': 'search', 'q': 'abogado de accidentes cerca de mi', 'results': [('Your Firm', True), ('Rival Injury Firm', False), ('Legal Directory', False)]}},
+    {'h': 'Tell Google Each Version', 'p': 'Separate URLs and hreflang tags link English and Spanish pages.',
+     'v': {'kind': 'pages', 'pages': [('/car-accident-lawyer', 'English'), ('/es/abogado-accidentes', 'Spanish'), ('hreflang tags', 'Links the pair')]}},
+    {'h': 'Spanish on the Map', 'p': 'Your profile lists Spanish spoken and earns Spanish reviews.',
+     'v': {'kind': 'map', 'names': ['Your Firm', 'Highway Injury Law', 'Metro Accident Group']}},
+    {'h': 'Intake Must Match', 'p': 'A Spanish page needs a Spanish speaker answering the phone.',
+     'v': {'kind': 'compare', 'cols': ['English only intake', 'Bilingual intake'], 'rows': [('Caller understood', (False, True)), ('Case signed', (False, True)), ('Good review left', (False, True))]}},
+    {'h': 'Track Spanish Leads', 'p': 'Separate numbers and forms show what the Spanish pages bring in.',
+     'v': {'kind': 'sources', 'title': 'From Spanish search to case', 'items': [('Searches', 95), ('Page visits', 60), ('Calls', 32), ('Signed cases', 15)], 'tag': 'Illustrative example'}},
+  ],
+  'cta': CTA('Are You Missing Spanish Speaking Clients?', 'Get a free audit of how your firm shows up for Spanish searches.'),
+},
 'personal-injury-lawyer-commercials': {
   'title': 'Injury Commercials in 60 Seconds',
   'sub': 'What makes a personal injury commercial work, and where the viewer goes next.',
