@@ -168,5 +168,15 @@
   "commit": "d40a3806b332f6c448f1c4698bae48eccf00fa15",
   "path": "sister/criminal/seo-keywords-for-criminal-defense-lawyers.mp3",
   "sha1": "0113d2184135a4f2601b3d9c37952dd97bd3ab95"
+ },
+ "answering-services-and-live-chat-for-criminal-defense-lawyers": {
+  "file": "/blog/audio/answering-services-and-live-chat-for-criminal-defense-lawyers.mp3?v=8fb209a02a",
+  "seconds": 960,
+  "bytes": 3840749,
+  "date": "2026-12-01",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "00c39dd61363b3013ce7fb6563bd75d6560a8d56",
+  "path": "sister/criminal/answering-services-and-live-chat-for-criminal-defense-lawyers.mp3",
+  "sha1": "8fb209a02abb56bfe1a35c59365ad8344e664c7e"
  }
 }
