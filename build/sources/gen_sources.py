@@ -355,6 +355,11 @@ CRIMINAL = {
 }
 
 DIVORCE = {
+ 'divorce-mediation-marketing': {
+  'links': [L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
+            L('through a link or QR code', 'GREV'),
+            L('helpful, reliable, people-first content', 'HELPFUL'),
+            L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71')]},
  'website-content-for-divorce-attorneys': {
   'links': [L('helpful, reliable, people-first content', 'HELPFUL'),
             L('there are no secrets that will automatically rank your site first', 'STARTER'),
@@ -449,6 +454,12 @@ DIVORCE = {
 
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
+ 'estate-planning-keywords': {
+  'links': [L('Gallup found that 46% of U.S. adults have a will', 'GALLUP'),
+            L('Google says the best practices for SEO remain relevant for AI features in Google Search', 'AIFEAT'),
+            L('spam policies on keyword stuffing', 'KWSTUFF'),
+            L('helpful, reliable, people-first content', 'HELPFUL'),
+            L('the Search Console Performance report', 'GSC')]},
  'legal-content-writing-for-estate-planning-firms': {
   'links': [L('use of AI or automation is not against our guidelines', 'AICONTENT'),
             L('Who, How, and Why', 'HELPFUL'),

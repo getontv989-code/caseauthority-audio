@@ -1,4 +1,33 @@
 {
+ "estate-planning-keywords": {
+  "links": [
+   {
+    "text": "Gallup found that 46% of U.S. adults have a will",
+    "url": "https://news.gallup.com/poll/351500/how-many-americans-have-will.aspx",
+    "title": "Gallup: How Many Americans Have a Will?"
+   },
+   {
+    "text": "Google says the best practices for SEO remain relevant for AI features in Google Search",
+    "url": "https://developers.google.com/search/docs/appearance/ai-features",
+    "title": "Google Search Central: AI features and your website"
+   },
+   {
+    "text": "spam policies on keyword stuffing",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies#keyword-stuffing",
+    "title": "Google Search Central: Spam policies (keyword stuffing)"
+   },
+   {
+    "text": "helpful, reliable, people-first content",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "title": "Google Search Central: Creating helpful, reliable, people-first content"
+   },
+   {
+    "text": "the Search Console Performance report",
+    "url": "https://support.google.com/webmasters/answer/7576553?hl=en",
+    "title": "Google Search Console Help: Performance report"
+   }
+  ]
+ },
  "legal-content-writing-for-estate-planning-firms": {
   "links": [
    {
