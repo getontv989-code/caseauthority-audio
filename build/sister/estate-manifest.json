@@ -120,13 +120,13 @@
   "sha1": "c0d1598d82a82201b3882be84ee9160852b35de5"
  },
  "estate-planning-keywords": {
-  "file": "/blog/audio/estate-planning-keywords.mp3?v=c9fff2323b",
-  "seconds": 876,
-  "bytes": 3505602,
+  "file": "/blog/audio/estate-planning-keywords.mp3?v=1be5976b35",
+  "seconds": 870,
+  "bytes": 3481314,
   "date": "2026-12-01",
   "repo": "getontv989-code/caseauthority-audio",
-  "commit": "bfbe9e20e1eb53f7128f8e83b90ff9b94385bc99",
+  "commit": "325cbb04d2fe8511247a213bb0c69a514175425f",
   "path": "sister/estate/estate-planning-keywords.mp3",
-  "sha1": "c9fff2323bb2bcdbf08c854cca58bcd8eae30941"
+  "sha1": "1be5976b35bd1331d6e65bdee34d2ae4f4120c27"
  }
 }
