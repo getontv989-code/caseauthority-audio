@@ -12,11 +12,11 @@ P = {
  'nav_label': 'Answering and Live Chat',
  'tag': 'Intake',
  'date': '2026-12-01',
- 'lead': "Arrests do not happen during office hours. A DUI stop at 1 a.m., a domestic call on a Saturday night, a warrant served at dawn. The person who needs a criminal defense lawyer, or the worried parent or partner searching for one, is often on their phone when your office is closed. If your firm ranks well on Google but nobody answers, that search becomes a call to the next firm on the list. This guide explains how criminal defense lawyers can use answering services, live chat and AI chat tools to catch those calls, what each option should and should not do, how to protect confidentiality, and why answering fast is the part of SEO that most firms forget.",
+ 'lead': "Arrests do not happen during office hours. A DUI stop at 1 a.m., a domestic call on a Saturday night, a warrant served at dawn. The person who needs a criminal defense lawyer, or the worried parent or partner searching for one, is often on their phone when your office is closed. If your firm ranks well on Google but nobody answers, that search becomes a call to the next firm on the list. The sections below cover how criminal defense lawyers can use answering services, live chat and AI chat tools to catch those calls, what each option should and should not do, how to protect confidentiality, and why answering fast is the part of SEO that most firms forget.",
  'quick_answer': "Criminal defense lawyers need a way to answer every call and chat quickly, day and night, because arrests and charges happen at all hours and people call the first firm that responds. A legal answering service trained on criminal intake can take calls after hours, gather basic details and reach an on-call lawyer for urgent matters. Live chat on your website catches people who will not call. AI chatbots can help with simple questions but should never give legal advice or promise results. Whatever you use, keep messages confidential, follow a written script, never let staff give legal advice and track how many calls and chats become consultations and signed clients.",
  'takeaways': [
   ['Arrests Happen at Night.', 'Many of your best calls arrive when the office is closed.'],
-  ['The First Answer Wins.', 'People facing charges often hire the first firm that responds.'],
+  ['The First Answer Often Wins.', 'People facing charges often hire the first firm that responds.'],
   ['Script Every Call.', 'Answering staff gather facts and route urgent calls, never give advice.'],
   ['Chat Catches Silent Visitors.', 'Some people will type but will not call, especially late at night.'],
   ['Guard Confidentiality.', 'Choose vendors and settings that keep messages private and secure.'],
@@ -27,13 +27,13 @@ P = {
    'answer': 'Because criminal matters are urgent, people call several firms at once, and the first lawyer who answers usually gets the chance to help.',
    'paras': [
     "In many kinds of law, a person can wait a day or two before choosing a lawyer. Criminal defense is different. Someone has just been arrested, a court date is coming, a family member is in custody or the police want to ask questions. The person calling is scared and wants to speak to someone right now.",
-    "That urgency changes how people shop for a lawyer. They often call two, three or four firms in a row. If the first firm sends them to voicemail, they hang up and try the next one. Many never leave a message at all, so the firm never even knows it missed a potential client.",
+    "That urgency changes how people shop for a lawyer. They can call two, three or four firms in a row. If the first firm sends them to voicemail, they hang up and try the next one. Many never leave a message at all, so the firm never even knows it missed a potential client.",
     "This is why answering matters so much for defense firms that invest in SEO and ads. Every ranking, every map listing and every ad click exists to produce a phone call or a message. A call that rings out, a voicemail that is never returned or a chat that sits unanswered wastes the money and effort that brought it in.",
    ]},
   {'h2': 'When Do People Call a Criminal Defense Lawyer?',
    'answer': 'Often at night, on weekends and on holidays, and often it is a family member calling for someone who is in custody.',
    'paras': [
-    "Arrests follow patterns that rarely match business hours. DUI arrests cluster late at night and on weekends. Holiday weekends bring more traffic stops. Domestic incidents happen in the evening. A person released on bond the next morning may start searching for a lawyer while still at the jail.",
+    "Arrests follow patterns that rarely match business hours. DUI arrests often happen late at night and on weekends. Holiday weekends can bring more traffic stops. Domestic incidents happen in the evening. A person released on bond the next morning may start searching for a lawyer while still at the jail.",
     "Many of the people who search are not the person charged. They are parents, spouses, partners and friends trying to help someone who cannot use a phone. These callers need clear answers about what happens next, such as bail, the first court appearance and how to arrange a consultation, without being given legal advice by someone who is not a lawyer.",
     "Your call coverage should match these patterns. Look at the times your website gets the most visits and your phone gets the most calls. If many of them arrive after 6 p.m. or on weekends, an answering plan that only covers office hours is leaving cases behind.",
    ]},
@@ -56,7 +56,7 @@ P = {
    'paras': [
     "Not everyone wants to talk on the phone. A person sitting in the same room as family members, a person at work or a person who is embarrassed about a charge may prefer to type. Live chat gives them a quiet way to reach your firm without leaving your website.",
     "Live chat works best when a real, trained person answers within seconds, uses the same intake questions as your phone script and offers a clear next step, such as a callback time or a booked consultation. A chat box that says someone will reply in a few hours does little for a person whose loved one is in jail tonight.",
-    "Keep the chat simple on mobile. Most visitors to a defense site arrive on a phone, often from a Google search. The chat window should be easy to open and close, should not cover your phone number or call button, and should not slow the page down. A chat widget that hides the content or makes the page sluggish can cost more calls than it creates.",
+    "Keep the chat simple on mobile. Visitors to a defense site often arrive on a phone, many from a Google search. The chat window should be easy to open and close, should not cover your phone number or call button, and should not slow the page down. A chat widget that hides the content or makes the page sluggish can cost more calls than it creates.",
    ]},
   {'h2': 'Are AI Chatbots Safe for Criminal Defense Intake?',
    'answer': 'They can help with simple tasks like collecting contact details and booking times, but they must never give legal advice or make promises.',
@@ -76,8 +76,8 @@ P = {
    'answer': 'SEO and ads create the calls, and fast answers turn them into clients, reviews and the kind of reputation that helps your listing over time.',
    'paras': [
     "Search engine optimization gets your firm in front of people at the moment they search. Google says local results are mainly based on relevance, distance and popularity in its help pages, and a strong listing in the map pack can bring a steady flow of calls straight from the search results. If those calls are not answered, the ranking does not turn into revenue.",
-    "Answering well also feeds the signals that help your listing over time. Clients who were helped quickly at a frightening moment are more likely to leave reviews that mention it, and reviews are part of how people and Google judge a local business. A reputation for being reachable at night is something many defense clients talk about in their reviews.",
-    "Paid search works the same way. If you run Google Ads with call assets, your phone number appears in the ad and people can call with one tap. Those calls are expensive, so answering every one quickly protects your ad spend. Many firms set their call ads to run only when someone is ready to answer.",
+    "Answering well also feeds the signals that help your listing over time. Clients who were helped quickly at a frightening moment are more likely to leave reviews that mention it, and reviews are part of how people and Google judge a local business. Being reachable at night is something defense clients can mention in their reviews.",
+    "Paid search works the same way. If you run Google Ads with call assets, your phone number appears in the ad and people can call with one tap. Those calls are expensive, so answering every one quickly protects your ad spend. You can schedule call assets to show only when someone can answer.",
    ]},
   {'h2': 'Answering Service, Live Chat or In-House Team: Which Fits Your Firm?',
    'answer': 'Most defense firms use a mix: their own team during office hours, an answering service after hours, and live chat on the website.',
@@ -101,7 +101,7 @@ P = {
    ]},
  ],
  'faq': [
-  {'q': 'Do Criminal Defense Lawyers Need an Answering Service?', 'a': 'Most do. Arrests and charges happen at all hours, people often call several firms at once, and the first firm that answers usually gets the consultation.'},
+  {'q': 'Do Criminal Defense Lawyers Need an Answering Service?', 'a': 'Most do. Arrests and charges happen at all hours, people often call several firms at once, and the first firm that answers often gets the consultation.'},
   {'q': 'What Should an Answering Service Ask a Caller?', 'a': 'Contact details, the name of the person charged, whether they are in custody, the type of charge, the court or county and the next court date. It should not ask for the full story or give advice.'},
   {'q': 'Is Live Chat Worth It on a Defense Firm Website?', 'a': 'Often yes. Some people will type but will not call, especially late at night. Chat works best when a trained person replies within seconds.'},
   {'q': 'Can an AI Chatbot Handle Criminal Defense Intake?', 'a': 'It can collect contact details and book times, but it must not give legal advice, predict outcomes or discuss case facts, and it should hand off to a person quickly.'},

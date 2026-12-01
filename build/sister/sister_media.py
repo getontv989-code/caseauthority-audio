@@ -18,8 +18,8 @@ SISTER_SPECS = {
   'bubble': 'Here is how every call gets answered.',
   'scenes': [
     {'kind': 'answer', 'h': 'Arrests Happen at Night',
-     'p': 'Families call at 2 AM and hire whoever answers first.',
-     'v': {'kind': 'timeline', 'title': 'A typical arrest call', 'points': [('2 AM', 'Family searches', 30), ('2:05 AM', 'Calls three firms', 60), ('2:10 AM', 'Hires who answers', 100)], 'tag': 'Illustrative path'}},
+     'p': 'Families call at 2 AM and often book whoever answers first.',
+     'v': {'kind': 'timeline', 'title': 'A typical arrest call', 'points': [('2 AM', 'Family searches', 30), ('2:05 AM', 'Calls three firms', 60), ('2:10 AM', 'Books a consult', 100)], 'tag': 'Illustrative path'}},
     {'h': 'Rankings Bring the Call', 'p': 'SEO puts you in front of them. Answering keeps them.',
      'v': {'kind': 'search', 'q': 'criminal defense lawyer near me open now', 'results': [('Your Firm', True), ('County Defense Group', False), ('Legal Directory', False)]}},
     {'h': 'Live People, Legal Trained', 'p': 'A legal answering service or chat team, not a voicemail box.',

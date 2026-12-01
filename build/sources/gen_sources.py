@@ -455,7 +455,7 @@ DIVORCE = {
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
  'estate-planning-keywords': {
-  'links': [L('Gallup found that 46% of U.S. adults have a will', 'GALLUP'),
+  'links': [L('In a 2021 Gallup survey, 46% of U.S. adults said they have a will', 'GALLUP'),
             L('Google says the best practices for SEO remain relevant for AI features in Google Search', 'AIFEAT'),
             L('spam policies on keyword stuffing', 'KWSTUFF'),
             L('helpful, reliable, people-first content', 'HELPFUL'),
