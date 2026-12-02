@@ -1,4 +1,13 @@
 {
+ "workers-comp-lawyer-marketing": {
+  "file": "/blog/audio/workers-comp-lawyer-marketing.mp3?v=60ce0a954e",
+  "seconds": 1167,
+  "bytes": 4669885,
+  "date": "2026-12-02",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "24a8c4ac572a36f462e6184b45f54a34129e6a7f",
+  "sha1": "60ce0a954ed1851c97be635bd8d0f3a807e7c8c8"
+ },
  "spanish-seo-for-personal-injury-lawyers": {
   "file": "/blog/audio/spanish-seo-for-personal-injury-lawyers.mp3?v=cfc48578eb",
   "seconds": 1201,

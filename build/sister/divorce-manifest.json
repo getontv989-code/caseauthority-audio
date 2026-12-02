@@ -178,5 +178,15 @@
   "commit": "325cbb04d2fe8511247a213bb0c69a514175425f",
   "path": "sister/divorce/divorce-mediation-marketing.mp3",
   "sha1": "860004d657acc980744a1d4bad6036849233303a"
+ },
+ "divorce-lawyer-blog": {
+  "file": "/blog/audio/divorce-lawyer-blog.mp3?v=e5548d04d0",
+  "seconds": 1011,
+  "bytes": 4043107,
+  "date": "2026-12-02",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "24a8c4ac572a36f462e6184b45f54a34129e6a7f",
+  "path": "sister/divorce/divorce-lawyer-blog.mp3",
+  "sha1": "e5548d04d000ec5d76d89659a9084ed68bf1051b"
  }
 }
