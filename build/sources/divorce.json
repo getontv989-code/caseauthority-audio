@@ -1,4 +1,28 @@
 {
+ "divorce-lawyer-blog": {
+  "links": [
+   {
+    "text": "the best practices for SEO remain relevant for AI features in Google Search",
+    "url": "https://developers.google.com/search/docs/appearance/ai-features",
+    "title": "Google Search Central: AI features and your website"
+   },
+   {
+    "text": "helpful, reliable, people-first content",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "title": "Google Search Central: Creating helpful, reliable, people-first content"
+   },
+   {
+    "text": "ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication",
+    "url": "https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_7_1_communication_concerning_a_lawyer_s_services/",
+    "title": "American Bar Association: Model Rule 7.1, Communications Concerning a Lawyer's Services"
+   },
+   {
+    "text": "The Search Console Performance report",
+    "url": "https://support.google.com/webmasters/answer/7576553?hl=en",
+    "title": "Google Search Console Help: Performance report"
+   }
+  ]
+ },
  "divorce-mediation-marketing": {
   "links": [
    {

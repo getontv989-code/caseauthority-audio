@@ -5,6 +5,7 @@ New post: add an entry with about 3 links to sources a reader can verify."""
 import json, os
 
 S = {
+ 'WCLII': ('https://www.law.cornell.edu/wex/workers_compensation', "Cornell Law School LII Wex: Workers' compensation"),
  'LOCVER': ('https://developers.google.com/search/docs/specialty/international/localized-versions', 'Google Search Central: Tell Google about localized versions of your page'),
  'MULTI': ('https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites', 'Google Search Central: Managing multi-regional and multilingual sites'),
  'CENSUS': ('https://www.census.gov/newsroom/facts-for-features/2024/hispanic-heritage-month.html', 'US Census Bureau: Hispanic Heritage Month 2024'),
@@ -100,6 +101,12 @@ def L(text, key):
 
 
 PI = {
+ 'workers-comp-lawyer-marketing': {
+  'links': [L('state statutes establish this framework for most employment', 'WCLII'),
+            L('local results are mainly based on relevance, distance and popularity', 'GLR'),
+            L('shall not compensate, give or promise anything of value to a person for recommending', 'ABA72'),
+            L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71'),
+            L('helpful, reliable, people-first content', 'HELPFUL')]},
  'spanish-seo-for-personal-injury-lawyers': {
   'links': [L('different URLs for each language version of a page', 'MULTI'),
             L('tell Google about the variations of your content', 'LOCVER'),
@@ -261,6 +268,11 @@ PI = {
 }
 
 CRIMINAL = {
+ 'criminal-defense-leads': {
+  'links': [L('shall not compensate, give or promise anything of value to a person for recommending', 'ABA72'),
+            L('ABA Model Rule 7.3 limits soliciting clients', 'ABA73'),
+            L('local results are mainly based on relevance, distance and popularity', 'GLR'),
+            L('the Search Console Performance report', 'GSC')]},
  'answering-services-and-live-chat-for-criminal-defense-lawyers': {
   'links': [L('attorney-client privilege', 'PRIV'),
             L('local results are mainly based on relevance, distance and popularity', 'GLR'),
@@ -355,6 +367,11 @@ CRIMINAL = {
 }
 
 DIVORCE = {
+ 'divorce-lawyer-blog': {
+  'links': [L('the best practices for SEO remain relevant for AI features in Google Search', 'AIFEAT'),
+            L('helpful, reliable, people-first content', 'HELPFUL'),
+            L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71'),
+            L('The Search Console Performance report', 'GSC')]},
  'divorce-mediation-marketing': {
   'links': [L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
             L('through a link or QR code', 'GREV'),
@@ -454,6 +471,12 @@ DIVORCE = {
 
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
+ 'estate-planning-website-design': {
+  'links': [L('measure real-world user experience for loading performance, interactivity and visual stability', 'CWV'),
+            L('title links are generated automatically', 'TITLE'),
+            L('Web Content Accessibility Guidelines, known as WCAG 2', 'WCAG'),
+            L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
+            L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71')]},
  'estate-planning-keywords': {
   'links': [L('In a 2021 Gallup survey, 46% of U.S. adults said they have a will', 'GALLUP'),
             L('Google says the best practices for SEO remain relevant for AI features in Google Search', 'AIFEAT'),

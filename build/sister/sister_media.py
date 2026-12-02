@@ -12,6 +12,27 @@ G, K, S = '#CEAA32', '#0E0E0F', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 SISTER_SPECS = {
 'criminal': {
+'criminal-defense-leads': {
+  'title': 'Criminal Defense Leads in 60 Seconds',
+  'sub': 'Why leads you earn with SEO beat leads you rent from a vendor.',
+  'bubble': 'Here is where your next client comes from.',
+  'scenes': [
+    {'kind': 'answer', 'h': 'Two Ways to Get Leads',
+     'p': 'Buy them from a vendor, or earn them with your own pages.',
+     'v': {'kind': 'compare', 'cols': ['Bought leads', 'SEO leads'], 'rows': [('Yours alone', (False, True)), ('Keep coming after you stop paying', (False, True)), ('Caller chose your firm', (False, True))]}},
+    {'h': 'People Search After an Arrest', 'p': 'The firm on page one gets the first call.',
+     'v': {'kind': 'search', 'q': 'dui lawyer near me', 'results': [('Your Firm', True), ('County Defense Group', False), ('Lead Vendor Site', False)]}},
+    {'h': 'A Page for Every Charge', 'p': 'DUI, drug and assault searches each need their own page.',
+     'v': {'kind': 'pages', 'pages': [('/dui-lawyer', 'DUI'), ('/drug-crime-lawyer', 'Drug charges'), ('/assault-lawyer', 'Assault')]}},
+    {'h': 'Win the Map', 'p': 'A complete profile and honest reviews put you in the local three.',
+     'v': {'kind': 'map', 'names': ['Your Firm', 'Metro Defense Law', 'Northside Criminal Law']}},
+    {'h': 'Answer Every Call Fast', 'p': 'A missed call at night is a client handed to the next firm.',
+     'v': {'kind': 'timeline', 'title': 'After an arrest', 'points': [('2 AM', 'Searches Google', 30), ('2:05 AM', 'Calls your firm', 60), ('2:06 AM', 'Consult booked', 100)], 'tag': 'Illustrative path'}},
+    {'h': 'Count Clients, Not Calls', 'p': 'Judge every lead source by who actually hired you.',
+     'v': {'kind': 'sources', 'title': 'From search to client', 'items': [('Searches', 95), ('Calls', 55), ('Consults', 35), ('Clients hired', 20)], 'tag': 'Illustrative example'}},
+  ],
+  'cta': CTA('Tired of Renting Your Leads?', 'Get a free audit of your rankings, map listing and lead tracking.'),
+},
 'answering-services-and-live-chat-for-criminal-defense-lawyers': {
   'title': 'Answering and Live Chat in 60 Seconds',
   'sub': 'How a criminal defense firm stops losing late night calls after its SEO brings them in.',
@@ -390,6 +411,27 @@ SISTER_SPECS = {
 },
 },
 'divorce': {
+'divorce-lawyer-blog': {
+  'title': 'A Divorce Blog That Ranks in 60 Seconds',
+  'sub': 'How a family law blog turns late night questions into booked consultations.',
+  'bubble': 'Here is how your blog brings in clients.',
+  'scenes': [
+    {'kind': 'answer', 'h': 'People Read Before They Call',
+     'p': 'Most divorce searches are questions, asked long before anyone books.',
+     'v': {'kind': 'search', 'q': 'who gets the house in a divorce', 'results': [('Your Firm Blog', True), ('National Legal Site', False), ('Forum Thread', False)]}},
+    {'h': 'One Post, One Question', 'p': 'Each article fully answers one real search for your state.',
+     'v': {'kind': 'checklist', 'title': 'A strong post', 'items': ['Answer in the first lines', 'Written for your state', 'Clear headings', 'Reviewed by a lawyer']}},
+    {'h': 'Build Topic Clusters', 'p': 'Custody posts link to each other and to your custody page.',
+     'v': {'kind': 'pages', 'pages': [('/custody', 'Service page'), ('/blog/how-custody-is-decided', 'Post'), ('/blog/moving-away-with-kids', 'Post')]}},
+    {'h': 'Publish Steadily', 'p': 'A post every week or two beats twenty posts and then silence.',
+     'v': {'kind': 'timeline', 'title': 'A year of posting', 'points': [('Month 1', 'First posts live', 25), ('Month 4', 'Posts start ranking', 60), ('Month 12', 'Steady readers', 100)], 'tag': 'Illustrative path'}},
+    {'h': 'Guide Readers to Book', 'p': 'Every post links to the page where they can schedule a consult.',
+     'v': {'kind': 'phone', 'title': 'End of every post', 'rows': ['Link to the service page', 'Tap to call', 'Book a consultation']}},
+    {'h': 'Measure Consultations', 'p': 'Track which posts start the path to a booked meeting.',
+     'v': {'kind': 'sources', 'title': 'From reader to client', 'items': [('Readers', 95), ('Service page visits', 50), ('Consults booked', 22), ('Clients', 12)], 'tag': 'Illustrative example'}},
+  ],
+  'cta': CTA('Is Your Blog Bringing In Clients?', 'Get a free audit of which posts rank and which questions you are missing.'),
+},
 'divorce-mediation-marketing': {
   'title': 'Mediation Marketing in 60 Seconds',
   'sub': 'How a family law firm gets couples who want mediation to find and book it.',
@@ -768,6 +810,27 @@ SISTER_SPECS = {
 },
 },
 'estate': {
+'estate-planning-website-design': {
+  'title': 'An Estate Planning Site That Ranks in 60 Seconds',
+  'sub': 'How design choices help an estate planning website rank and book consultations.',
+  'bubble': 'Here is what a ranking site looks like.',
+  'scenes': [
+    {'kind': 'answer', 'h': 'Design Is Part of SEO',
+     'p': 'Clear pages, fast loading and plain words help visitors and Google.',
+     'v': {'kind': 'checklist', 'title': 'A site built to rank', 'items': ['One page per service', 'Fast on phones', 'Easy to read', 'Clear next step']}},
+    {'h': 'One Service, One Page', 'p': 'Wills, trusts and probate each get their own page.',
+     'v': {'kind': 'pages', 'pages': [('/wills', 'Wills'), ('/living-trusts', 'Trusts'), ('/probate', 'Probate')]}},
+    {'h': 'Searchers Find the Right Page', 'p': 'A focused page matches what people type.',
+     'v': {'kind': 'search', 'q': 'living trust attorney near me', 'results': [('Your Firm', True), ('Estate Law Group', False), ('Legal Directory', False)]}},
+    {'h': 'Built for Older Readers', 'p': 'Large text, strong contrast and tappable phone numbers.',
+     'v': {'kind': 'compare', 'cols': ['Cluttered site', 'Clear site'], 'rows': [('Easy to read', (False, True)), ('Loads fast', (False, True)), ('Easy to book', (False, True))]}},
+    {'h': 'Real People Build Trust', 'p': 'Attorney photos, bios and reviews for a personal decision.',
+     'v': {'kind': 'shield', 'chips': ['Attorney bios', 'Real client reviews', 'Clear process']}},
+    {'h': 'Track Booked Consultations', 'p': 'Measure which pages turn visitors into meetings.',
+     'v': {'kind': 'sources', 'title': 'From search to consult', 'items': [('Searches', 95), ('Page visits', 55), ('Calls and forms', 25), ('Consults booked', 15)], 'tag': 'Illustrative example'}},
+  ],
+  'cta': CTA('Is Your Website Holding You Back?', 'Get a free audit of your site structure, speed and rankings.'),
+},
 'estate-planning-keywords': {
   'title': 'Estate Planning Keywords in 60 Seconds',
   'sub': 'The searches future estate planning clients type, and how to turn them into pages.',

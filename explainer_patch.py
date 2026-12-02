@@ -452,6 +452,27 @@ G, K, B, S = '#CEAA32', '#0E0E0F', '#a8842a', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 
 SPECS = {
+'workers-comp-lawyer-marketing': {
+  'title': "Workers' Comp Marketing in 60 Seconds",
+  'sub': 'How an injury firm gets found by people hurt on the job.',
+  'bubble': 'Here is how injured workers find you.',
+  'scenes': [
+    {'kind': 'answer', 'h': 'Comp Is Its Own Search',
+     'p': 'Injured workers type different words than crash victims.',
+     'v': {'kind': 'search', 'q': 'workers comp lawyer near me', 'results': [('Your Firm', True), ('Statewide Injury Group', False), ('Lead Vendor Site', False)]}},
+    {'h': 'Pages for Real Problems', 'p': 'Denied claims, doctors and lost wages each get a page.',
+     'v': {'kind': 'pages', 'pages': [('/workers-comp-lawyer', 'Main page'), ('/denied-workers-comp-claim', 'Denied claims'), ('/workers-comp-doctors', 'Medical care')]}},
+    {'h': 'Write for Your State', 'p': 'Comp rules change from state to state, so pages must too.',
+     'v': {'kind': 'checklist', 'title': 'A strong comp page', 'items': ['Your state process', 'Plain everyday words', 'Short answer first', 'Tap to call']}},
+    {'h': 'Show Up on the Map', 'p': "List workers' comp on your profile and earn comp reviews.",
+     'v': {'kind': 'map', 'names': ['Your Firm', 'Metro Injury Law', 'Westside Accident Group']}},
+    {'h': 'Earn Leads, Do Not Rent Them', 'p': 'Bought leads stop when spending stops. Rankings keep working.',
+     'v': {'kind': 'compare', 'cols': ['Bought leads', 'SEO leads'], 'rows': [('Yours alone', (False, True)), ('Worker chose you', (False, True)), ('Keeps working', (False, True))]}},
+    {'h': 'Track Signed Comp Cases', 'p': 'Keep comp leads separate and count signed cases.',
+     'v': {'kind': 'sources', 'title': 'From search to case', 'items': [('Searches', 95), ('Page visits', 55), ('Calls', 30), ('Signed cases', 15)], 'tag': 'Illustrative example'}},
+  ],
+  'cta': CTA('Are Injured Workers Finding You?', "Get a free audit of how your firm shows up for workers' comp searches."),
+},
 'spanish-seo-for-personal-injury-lawyers': {
   'title': 'Spanish SEO in 60 Seconds',
   'sub': 'How a personal injury firm reaches Spanish speaking accident victims on Google.',
