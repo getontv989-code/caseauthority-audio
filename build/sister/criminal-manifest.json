@@ -180,13 +180,13 @@
   "sha1": "827041b2433182c5198792e258bddd3e5f06d982"
  },
  "criminal-defense-leads": {
-  "file": "/blog/audio/criminal-defense-leads.mp3?v=81b256a0bd",
-  "seconds": 1006,
-  "bytes": 4025440,
+  "file": "/blog/audio/criminal-defense-leads.mp3?v=5947a90137",
+  "seconds": 859,
+  "bytes": 3437344,
   "date": "2026-12-02",
   "repo": "getontv989-code/caseauthority-audio",
-  "commit": "24a8c4ac572a36f462e6184b45f54a34129e6a7f",
+  "commit": "3908c5627c35b8ea75d190b4bf5a01ccd29c583f",
   "path": "sister/criminal/criminal-defense-leads.mp3",
-  "sha1": "81b256a0bd88f24d541973fbc804742cec0d10d8"
+  "sha1": "5947a90137d4a7afe58ba95ca8d58d8070b3b195"
  }
 }

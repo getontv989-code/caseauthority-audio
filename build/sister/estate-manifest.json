@@ -130,13 +130,13 @@
   "sha1": "1be5976b35bd1331d6e65bdee34d2ae4f4120c27"
  },
  "estate-planning-website-design": {
-  "file": "/blog/audio/estate-planning-website-design.mp3?v=f0c85d9b9f",
-  "seconds": 1000,
-  "bytes": 3999722,
+  "file": "/blog/audio/estate-planning-website-design.mp3?v=18b1ee7f73",
+  "seconds": 829,
+  "bytes": 3317546,
   "date": "2026-12-02",
   "repo": "getontv989-code/caseauthority-audio",
-  "commit": "24a8c4ac572a36f462e6184b45f54a34129e6a7f",
+  "commit": "3908c5627c35b8ea75d190b4bf5a01ccd29c583f",
   "path": "sister/estate/estate-planning-website-design.mp3",
-  "sha1": "f0c85d9b9f8ca4c93af2176fdaf15e342e2bd7e3"
+  "sha1": "18b1ee7f73c2b7431116cb2757dbe47358d36f78"
  }
 }

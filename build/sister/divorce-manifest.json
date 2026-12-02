@@ -180,13 +180,13 @@
   "sha1": "860004d657acc980744a1d4bad6036849233303a"
  },
  "divorce-lawyer-blog": {
-  "file": "/blog/audio/divorce-lawyer-blog.mp3?v=e5548d04d0",
-  "seconds": 1011,
-  "bytes": 4043107,
+  "file": "/blog/audio/divorce-lawyer-blog.mp3?v=62b7af7078",
+  "seconds": 782,
+  "bytes": 3128899,
   "date": "2026-12-02",
   "repo": "getontv989-code/caseauthority-audio",
-  "commit": "24a8c4ac572a36f462e6184b45f54a34129e6a7f",
+  "commit": "3908c5627c35b8ea75d190b4bf5a01ccd29c583f",
   "path": "sister/divorce/divorce-lawyer-blog.mp3",
-  "sha1": "e5548d04d000ec5d76d89659a9084ed68bf1051b"
+  "sha1": "62b7af707874cb35c70ee63b23bd1737bb71a2d1"
  }
 }
