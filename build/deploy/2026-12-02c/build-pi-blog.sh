@@ -1,5 +1,5 @@
 set -e
-B=https://raw.githubusercontent.com/getontv989-code/caseauthority-audio/bb563f4cc7ce0d776117e1c1c0cdd4ab850ba0d3/build
+B=https://raw.githubusercontent.com/getontv989-code/caseauthority-audio/c9c541993694cfe36f111257035738a33201c906/build
 get(){ for i in 1 2 3 4; do if curl -fsSL "$B/$1" -o "$2" && [ "$(sha1sum < "$2" | cut -c1-40)" = "$3" ]; then return 0; fi; sleep $((2**i)); done; echo "build input fetch failed: $1"; exit 1; }
 mkdir -p src audio
 get posts__z24-workers-comp-lawyer-marketing.py src/posts__z24-workers-comp-lawyer-marketing.py.part00 ab8cf2e317329794b96f220d55d2283320493888
@@ -21,7 +21,7 @@ get posts__z09-personal-injury-lawyer-advertising.py src/posts__z09-personal-inj
 get posts__z10-reputation-management-for-attorneys.py src/posts__z10-reputation-management-for-attorneys.py.part00 56f8191667e21ac2c5638e3ee57cdc9662cda815
 get posts__z11-law-firm-marketing-trends.py src/posts__z11-law-firm-marketing-trends.py.part00 6c0d0a60223ffa52f46688157749d92e7a9a653e
 get posts__z12-how-long-does-seo-take-for-law-firms.py src/posts__z12-how-long-does-seo-take-for-law-firms.py.part00 c045ed9d6fe24efb67ef8e55656a543cc8ee6218
-get manifest.json audio/manifest.json 88b59b6aa42674a2e5e88755158874bec0e4cac0
+get manifest.json audio/manifest.json 7d091a7c3202e0229f05fc58b9406f93c579c150
 get fetch_audio.py fetch_audio.py 87ac6dfd427272aa68a298fc3723ca8288341eb5
 get linkedin_patch.py linkedin_patch.py 8536422960a92063341d267fc1077985f9a8e64a
 get author_patch.py author_patch.py e23931704783e4d6cb30632349939080df7c93f3

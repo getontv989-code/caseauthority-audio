@@ -1,5 +1,5 @@
 set -e
-R=https://raw.githubusercontent.com/getontv989-code/caseauthority-audio/bb563f4cc7ce0d776117e1c1c0cdd4ab850ba0d3
+R=https://raw.githubusercontent.com/getontv989-code/caseauthority-audio/c9c541993694cfe36f111257035738a33201c906
 get(){ for i in 1 2 3 4; do if curl -fsSL "$R/$1" -o "$2" && [ "$(sha1sum < "$2" | cut -c1-40)" = "$3" ]; then return 0; fi; sleep $((2**i)); done; echo "build input fetch failed: $1"; exit 1; }
 get build/engine-2026-11-08.txz engine.txz fc7528cffa2cf2b8002ae1ed184ea67deeff3e61
 python3 -c "import glob,tarfile;[tarfile.open(f).extractall() for f in sorted(glob.glob('*.txz'))]"
@@ -29,7 +29,7 @@ python3 engine/verify.py brands/divorce public
 get audio_patch.py audio_patch.py 5d554d6f70574bb34021f19927023b5348d9ce54
 get explainer_patch.py explainer_patch.py 60dad9ee65b642139e308dbf6506fd4c79d0bf3c
 get build/sister/sister_media.py sister_media.py 4e0813c8098e9f869f7430c64b9dc53ade2db0f5
-get build/sister/divorce-manifest.json media/divorce-manifest.json c48d200ab668aa3fdd551ab54a10479f9748101c
+get build/sister/divorce-manifest.json media/divorce-manifest.json c5c0c1de59a0c529c684a45c0e3fc5b520551471
 python3 sister_media.py divorce public
 get build/author_patch.py author_patch.py e23931704783e4d6cb30632349939080df7c93f3
 python3 author_patch.py public
