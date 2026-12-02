@@ -5,6 +5,10 @@ New post: add an entry with about 3 links to sources a reader can verify."""
 import json, os
 
 S = {
+ 'BLS24': ('https://www.bls.gov/opub/ted/2026/2-5-million-workplace-injuries-and-illnesses-in-private-industry-in-2024-down-3-1-percent-from-2023.htm', 'U.S. Bureau of Labor Statistics, The Economics Daily: 2.5 million workplace injuries and illnesses in private industry in 2024'),
+ 'CLIOG': ('https://www.clio.com/guides/client-intake-legal-trends/', 'Clio: Are Law Firms Failing at Marketing and Client Engagement? (2024 Legal Trends Report findings)'),
+ 'CLIOB': ('https://www.clio.com/blog/highlights-from-2024-legal-trends-report/', 'Clio blog: Highlights from the 2024 Legal Trends Report'),
+ 'CARING25': ('https://www.caring.com/about/news/2025-will-and-estate-planning-survey', 'Caring.com: 2025 Wills and Estate Planning Study'),
  'WCLII': ('https://www.law.cornell.edu/wex/workers_compensation', "Cornell Law School LII Wex: Workers' compensation"),
  'LOCVER': ('https://developers.google.com/search/docs/specialty/international/localized-versions', 'Google Search Central: Tell Google about localized versions of your page'),
  'MULTI': ('https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites', 'Google Search Central: Managing multi-regional and multilingual sites'),
@@ -102,7 +106,8 @@ def L(text, key):
 
 PI = {
  'workers-comp-lawyer-marketing': {
-  'links': [L('state statutes establish this framework for most employment', 'WCLII'),
+  'links': [L('Private industry employers reported 2.5 million nonfatal workplace injuries and illnesses in 2024', 'BLS24'),
+            L('state statutes establish this framework for most employment', 'WCLII'),
             L('local results are mainly based on relevance, distance and popularity', 'GLR'),
             L('shall not compensate, give or promise anything of value to a person for recommending', 'ABA72'),
             L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71'),
@@ -272,6 +277,8 @@ CRIMINAL = {
   'links': [L('shall not compensate, give or promise anything of value to a person for recommending', 'ABA72'),
             L('ABA Model Rule 7.3 limits soliciting clients', 'ABA73'),
             L('local results are mainly based on relevance, distance and popularity', 'GLR'),
+            L('2024 Legal Trends Report', 'CLIOG'),
+            L('highlights from the report', 'CLIOB'),
             L('the Search Console Performance report', 'GSC')]},
  'answering-services-and-live-chat-for-criminal-defense-lawyers': {
   'links': [L('attorney-client privilege', 'PRIV'),
@@ -371,6 +378,7 @@ DIVORCE = {
   'links': [L('the best practices for SEO remain relevant for AI features in Google Search', 'AIFEAT'),
             L('helpful, reliable, people-first content', 'HELPFUL'),
             L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71'),
+            L('2024 Legal Trends Report', 'CLIOG'),
             L('The Search Console Performance report', 'GSC')]},
  'divorce-mediation-marketing': {
   'links': [L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
@@ -472,7 +480,8 @@ DIVORCE = {
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
  'estate-planning-website-design': {
-  'links': [L('measure real-world user experience for loading performance, interactivity and visual stability', 'CWV'),
+  'links': [L('Only 24% of wills survey respondents said they have a will', 'CARING25'),
+            L('measure real-world user experience for loading performance, interactivity and visual stability', 'CWV'),
             L('title links are generated automatically', 'TITLE'),
             L('Web Content Accessibility Guidelines, known as WCAG 2', 'WCAG'),
             L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),

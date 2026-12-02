@@ -14,6 +14,8 @@ Adds to each post page (pages with <article class="post">):
      CTA always stays on screen.
   5. Every /sales link in the article and sidebar gets ?from=<slug>&cta=<spot>,
      plus cta_click / generate_lead events in dataLayer (and gtag when present).
+Posts listed in SINGLE (rewritten 2026-12-02 to Mash's brief) get the in-article audit
+form once, before the given section index (0-based), and no mid-article CTA.
 Fails the build if any post does not get all of it. Idempotent.
 """
 import sys, os, re, html
@@ -22,6 +24,9 @@ PUB, BRAND = sys.argv[1], sys.argv[2]
 NICHE = {'pi': 'personal injury', 'criminal': 'criminal defense', 'divorce': 'family law', 'estate': 'estate planning'}[BRAND]
 PHONE_T, PHONE = '+18382058892', '(838) 205-8892'
 MARK = 'data-ca-cta'
+# slug -> index of the section the single in-article audit CTA goes before
+SINGLE = {'workers-comp-lawyer-marketing': 4, 'criminal-defense-leads': 5,
+          'divorce-lawyer-blog': 3, 'estate-planning-website-design': 3}
 
 ARROW = '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M1 7h12M8 2l5 5-5 5"/></svg>'
 TICK = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M3 8.5l3 3 7-7"/></svg>'
@@ -132,12 +137,18 @@ def patch(path):
     n = len(starts)
     if n < 4:
         raise SystemExit(f'cta_patch: {path} has only {n} sections')
-    e_after = 2 if n >= 9 else 1
-    m_after = max(e_after + 2, round(n * 0.55))
-    if m_after >= n:
-        m_after = n - 1
-    # insert from the back so earlier offsets stay valid
-    art = art[:starts[m_after]] + mid(slug) + art[starts[m_after]:]
+    single = slug in SINGLE
+    if single:
+        e_after = SINGLE[slug]
+        if not 1 <= e_after < n:
+            raise SystemExit(f'cta_patch: bad CTA position {e_after} for {slug} ({n} sections)')
+    else:
+        e_after = 2 if n >= 9 else 1
+        m_after = max(e_after + 2, round(n * 0.55))
+        if m_after >= n:
+            m_after = n - 1
+        # insert from the back so earlier offsets stay valid
+        art = art[:starts[m_after]] + mid(slug) + art[starts[m_after]:]
     art = art[:starts[e_after]] + early(slug) + art[starts[e_after]:]
     art = tag_sales(art, slug, 'end')
     h = h[:a0] + art + h[a1:]
@@ -151,9 +162,11 @@ def patch(path):
     h = h.replace('</head>', CSS + '</head>', 1)
     i = h.rindex('</body>')
     h = h[:i] + bar(slug) + JS + h[i:]
-    for need in ('cax-early', 'cax-mid', 'caxBar', 'ca-cta-css', 'ca-cta-js'):
+    for need in ('cax-early', 'caxBar', 'ca-cta-css', 'ca-cta-js') + (() if single else ('cax-mid',)):
         if h.count(need) < 1:
             raise SystemExit(f'cta_patch: {need} missing in {path}')
+    if single and (h.count('class="cax cax-early"') != 1 or 'cax cax-mid' in h or 'Want This Handled' in h):
+        raise SystemExit(f'cta_patch: {slug} must have exactly one in-article audit CTA')
     if '—' in early(slug) + mid(slug) + bar(slug):
         raise SystemExit('cta_patch: em dash in CTA copy')
     open(path, 'w', encoding='utf-8').write(h)
