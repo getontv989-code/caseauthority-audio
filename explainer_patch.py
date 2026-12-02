@@ -209,7 +209,9 @@ def render(post, spec):
         spec.get('intro_d', 5), 'Intro', 'xcenter'))
     n = 0
     for s in spec['scenes']:
-        if s.get('kind') == 'answer':
+        if s.get('label'):  # optional own label per slide (2026-12-02: summaries with their own shape)
+            k = s['label']
+        elif s.get('kind') == 'answer':
             k = 'The Short Answer'
         else:
             n += 1
@@ -221,7 +223,7 @@ def render(post, spec):
         talk = ' xtalk' if who == 'intake' or s.get('talk') else ''
         man = person(who, pose, flip=pose == 'point', cls='a-pop' + talk)
         vis = f'<div class="xvis"><div class="xwith">{MOTIFS[s["v"]["kind"]](s["v"])}<span class="xguy" style="--d:.6s">{man}</span></div></div>'
-        scenes.append(_scene(txt + vis, s.get('d', 8), k if k[0].isdigit() else 'Answer'))
+        scenes.append(_scene(txt + vis, s.get('d', 8), s.get('label') or (k if k[0].isdigit() else 'Answer')))
     c = spec['cta']
     scenes.append(_scene(
         f'<div class="xintro"><span class="xmark a-pop">{MARK}</span><p class="xh xbig a-up" {_d(0, .3)}>{E(c["h"])}</p>'
@@ -457,19 +459,12 @@ SPECS = {
   'sub': 'How an injury firm gets found by people hurt on the job.',
   'bubble': 'Here is how injured workers find you.',
   'scenes': [
-    {'kind': 'answer', 'h': 'Comp Is Its Own Search',
-     'p': 'Injured workers type different words than crash victims.',
-     'v': {'kind': 'search', 'q': 'workers comp lawyer near me', 'results': [('Your Firm', True), ('Statewide Injury Group', False), ('Lead Vendor Site', False)]}},
-    {'h': 'Pages for Real Problems', 'p': 'Denied claims, doctors and lost wages each get a page.',
-     'v': {'kind': 'pages', 'pages': [('/workers-comp-lawyer', 'Main page'), ('/denied-workers-comp-claim', 'Denied claims'), ('/workers-comp-doctors', 'Medical care')]}},
-    {'h': 'Write for Your State', 'p': 'Comp rules change from state to state, so pages must too.',
-     'v': {'kind': 'checklist', 'title': 'A strong comp page', 'items': ['Your state process', 'Plain everyday words', 'Short answer first', 'Tap to call']}},
-    {'h': 'Show Up on the Map', 'p': "List workers' comp on your profile and earn comp reviews.",
-     'v': {'kind': 'map', 'names': ['Your Firm', 'Metro Injury Law', 'Westside Accident Group']}},
-    {'h': 'Earn Leads, Do Not Rent Them', 'p': 'Bought leads stop when spending stops. Rankings keep working.',
-     'v': {'kind': 'compare', 'cols': ['Bought leads', 'SEO leads'], 'rows': [('Yours alone', (False, True)), ('Worker chose you', (False, True)), ('Keeps working', (False, True))]}},
-    {'h': 'Track Signed Comp Cases', 'p': 'Keep comp leads separate and count signed cases.',
-     'v': {'kind': 'sources', 'title': 'From search to case', 'items': [('Searches', 95), ('Page visits', 55), ('Calls', 30), ('Signed cases', 15)], 'tag': 'Illustrative example'}},
+    {'label': 'Moment 1: The Injury', 'h': 'Right After the Injury', 'p': 'Practical questions about reporting and doctors. A first steps page answers them.', 'd': 9,
+     'v': {'kind': 'chat', 'title': 'What the worker searches', 'q': 'can I see my own doctor on workers comp', 'a': 'Page that answers it: reporting a work injury in your state, step by step.'}},
+    {'label': 'Moment 2: The Denial', 'h': 'After the Claim Is Denied', 'p': 'Searches turn urgent. A denial page explains how to dispute it in your state.', 'd': 9,
+     'v': {'kind': 'chat', 'title': 'What the worker searches', 'q': 'my workers comp claim was denied', 'a': 'Page that answers it: disputing a denied claim, with your state deadlines.'}},
+    {'label': 'Moment 3: Return to Work', 'h': 'A Dispute Over Going Back', 'p': 'Light duty and job fears. A return to work page answers both.', 'd': 9,
+     'v': {'kind': 'chat', 'title': 'What the worker searches', 'q': 'can I be fired for filing a workers comp claim', 'a': 'Page that answers it: light duty, return to work and your rights on the job.'}},
   ],
   'cta': CTA('Are Injured Workers Finding You?', "Get a free audit of how your firm shows up for workers' comp searches."),
 },

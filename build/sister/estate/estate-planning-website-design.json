@@ -41,15 +41,15 @@
    "answer": "Slowly, and by comparison. People put off estate planning for years, then read several firm websites side by side before they book.",
    "paras": [
     "Delay is the starting point. In the Caring.com 2025 Wills and Estate Planning Study, \"Only 24% of wills survey respondents said they have a will\", and 43% of respondents without a will said they \"just haven't gotten around to it\". The people who reach your website have often been meaning to do this for years. Something finally moved them: a diagnosis, a new grandchild, a parent's estate stuck in probate.",
-    "That shapes how they decide. They are not choosing in a panic, so they read carefully, compare firms and often come back several times before booking. A site that feels calm, clear and current keeps them reading. A slow, dated or confusing one gives a person who has already delayed for years another reason to close the tab and put it off again.",
-    "Design and SEO are tied together here. Google looks at what each page is about, how useful it is and how well it works for visitors. The same choices that help a careful reader, such as one clear page per service, fast loading and plain language, also help Google match each page to the right searches."
+    "That shapes how they decide. They are not choosing in a panic. They read carefully and often come back several times before booking. A site that feels calm and current keeps them reading. A slow or confusing one gives a person who has already delayed for years another reason to close the tab.",
+    "Design and SEO are tied together here. Google looks at what each page is about and how well it serves visitors. The choices that help a careful reader, such as one clear page per service, also help Google match each page to the right searches."
    ]
   },
   {
    "h2": "Page by Page: What the Site Needs",
    "answer": "A homepage, then pages for wills, trusts, probate and elder law, plus attorney bios, a fees page and a contact page for each real office.",
    "paras": [
-    "Home. Say who you help, where you practice and what to do next, in the first screen. Each page on the site should target one main search, so put that idea in the page title and main heading in natural words. Google says title links are generated automatically, but a clear, accurate title tag is one of the main things it looks at.",
+    "Home. In the first screen, say who you help and how to book. Each page on the site should target one main search, so put that idea in the page title and main heading in natural words. Google says title links are generated automatically, but a clear, accurate title tag is one of the main things it looks at.",
     "Wills. Explain what a will does and does not do in your state, who needs one, what happens without one and how your process works. Link to powers of attorney and health care directives, which most clients need alongside a will.",
     "Trusts. Give revocable living trusts their own page, and special needs or other trusts their own pages if you handle them. Readers here are comparing a will with a trust, so answer that comparison plainly for your state.",
     "Probate. Many visitors arrive because a parent died and they are now the executor. Explain the probate steps in your state and your county courts, typical timelines in general terms and how you help. Trust administration can live here or on its own page.",
@@ -73,7 +73,7 @@
    "answer": "Use large readable text, strong contrast, short menus, tappable phone numbers and the accessibility standards in WCAG 2.",
    "paras": [
     "Many estate planning clients are in their fifties, sixties and older, and many are planning for parents who are older still. Design choices that help them also help everyone else. Use a comfortable text size, strong color contrast between text and background, and plenty of space between lines and buttons.",
-    "Keep menus short and labels plain. Wills and Trusts is clearer than Legacy Solutions. Make phone numbers tappable and easy to see, because many older visitors prefer to call. Avoid tiny links, moving text and pop ups that are hard to close.",
+    "Keep menus short and labels plain. Wills and Trusts is clearer than Legacy Solutions. Make phone numbers tappable and easy to see, because many older visitors prefer to call. Avoid tiny links and pop ups that are hard to close.",
     "Accessibility guidelines give a useful checklist. The Web Content Accessibility Guidelines, known as WCAG 2, set out standards for making web content usable by people with disabilities, such as text alternatives for images, keyboard access and readable contrast. Following them makes your site easier for every visitor and reduces the risk of accessibility complaints. Requirements can vary, so consider an accessibility review for your most important pages."
    ]
   },
@@ -81,7 +81,7 @@
    "h2": "Trust Signals and the Bar Rules on Ratings and Testimonials",
    "answer": "Show real attorneys, real credentials and honest reviews, and keep every rating, testimonial and claim inside your state bar rules.",
    "paras": [
-    "Estate planning is personal. People are sharing details about their family, health and money, so they want to know who they will be working with. Real photos, short bios, credentials that matter, such as bar admissions and certifications your state recognizes, and a clear description of how the work is done all build trust.",
+    "Estate planning is personal. People are sharing private family details, so they want to know who they will be working with. Real photos, short bios, credentials that matter, such as bar admissions and certifications your state recognizes, and a clear description of how the work is done all build trust.",
     "Reviews and ratings help, but they are attorney advertising. ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication about the lawyer's services, and the comments to that rule warn that even a truthful report of past results can mislead if it creates unjustified expectations. Many states go further, with specific rules on testimonials, endorsements, third party ratings and words like specialist or expert, and some require disclaimers next to them.",
     "Before you add a testimonial, a ratings badge or an award logo, check your state bar's current rules and have an attorney review the page. Link to your Google reviews rather than copying selected ones without context, and make sure any rating you show is current and explains who gave it."
    ]
@@ -92,7 +92,7 @@
    "paras": [
     "Every page should answer the question what do I do next. Use a clear button, such as Book a Consultation or Call Us, near the top and again near the end of each page. Make the phone number visible and tappable on phones.",
     "Keep forms short. Ask for a name, a way to contact the person and a short note about what they need. Long forms with detailed questions about assets put people off before they have even met you. Some firms add online scheduling so visitors can pick a time themselves, which suits people who have delayed and want to act while the decision feels fresh.",
-    "A simple checklist of documents to gather before a first meeting can help too. But the biggest gains usually come from the basics: a clear call to action, a short form and someone who answers and follows up the same day. Track which pages produce calls, forms and booked consultations, so you know which pages to improve first."
+    "A simple checklist of documents to gather before a first meeting can help too. But the biggest gains usually come from the basics: a clear call to action and someone who follows up the same day. Track which pages produce calls, forms and booked consultations, so you know which pages to improve first."
    ]
   },
   {
@@ -100,7 +100,7 @@
    "answer": "Keep and improve a site that already ranks, protecting its addresses and links. Start fresh only when the current site cannot be fixed.",
    "paras": [
     "If your current site already ranks for some searches and has links from other sites, a redesign should keep that value. Changing page addresses without redirects, removing pages that bring traffic or cutting helpful content can cost rankings that took years to earn. Our guide to [[a:blog/website-redesign-seo-for-estate-planning-firms|website redesign SEO for estate planning firms]] walks through how to protect them.",
-    "If your current site is very small, very slow or built on a platform that cannot be fixed, starting fresh may be simpler. Even then, map your old pages to new ones and redirect each address, so visitors and Google land in the right place.",
+    "If your current site is built on a platform that cannot be fixed, starting fresh may be simpler. Even then, map your old pages to new ones and redirect each address, so visitors and Google land in the right place.",
     "Either way, plan the structure before the look: the page list above, the search each page targets and how the pages link together. CaseAuthority is an SEO agency that specializes in law firms, and this is the order we work in for estate planning firms: page plan first, then a fast, accessible design, then tracking of which pages book consultations after launch.",
     "Google, Google Business Profile and Google Search Console are trademarks of Google LLC, and Caring.com is a trademark of its owner. CaseAuthority is not affiliated with either. This article is general marketing information, not legal or ethics advice, and no SEO agency or designer can promise a ranking, a number of visitors or a number of new clients."
    ]
