@@ -15,17 +15,18 @@ Fails the build if a page with a header CTA does not get the block.
 """
 import os, sys
 
+# v2 (Mash chose "all free-audit buttons", 2026-12-04): every free-audit CTA site-wide.
+# Excluded: pricing (/sales?package=...) and the /contact form (#ctForm). !important because the
+# existing CSS reaches these buttons through many higher-specificity rules (.ftr .form, .post-cta, .caxbar, .xcta).
+SEL = '.pill[href^="/sales"]:not([href^="/sales?package="]),.pill[href="#audit"],.pill.hf-btn,#auForm .pill,.ftr .form button.pill,.ftr form button.pill,.pill[data-cta],.xcta'
+def _s(suf): return ','.join(x + suf for x in SEL.split(','))
 CSS = (
     ':root{--cta:#CEAA32;--cta-hover:#B8952A;--cta-ink:#0E0E0F}'
-    '.pill.hdr-cta,.hdr.dark .pill.hdr-cta,.pill[href="#audit"],.pill.hf-btn,.hero-form .pill.hf-btn,.mnav .pill.mnav-cta'
-    '{background:var(--cta);color:var(--cta-ink);border-color:var(--cta)}'
-    '.pill.hdr-cta *,.pill[href="#audit"] *,.pill.hf-btn *,.mnav .pill.mnav-cta *{color:var(--cta-ink)}'
-    '.pill.hdr-cta:hover,.hdr.dark .pill.hdr-cta:hover,.pill[href="#audit"]:hover,.pill.hf-btn:hover,.hero-form .pill.hf-btn:hover,.mnav .pill.mnav-cta:hover'
-    '{background:var(--cta-hover);border-color:var(--cta-hover);color:var(--cta-ink)}'
-    '.pill.hdr-cta:focus-visible,.pill[href="#audit"]:focus-visible,.pill.hf-btn:focus-visible'
-    '{outline:2px solid var(--cta-ink);outline-offset:3px}'
-    '.hdr.dark .pill.hdr-cta:focus-visible,.mnav .pill.mnav-cta:focus-visible'
-    '{outline:2px solid #fff;outline-offset:3px}'
+    + _s('') + '{background:var(--cta)!important;color:var(--cta-ink)!important;border-color:var(--cta)!important}'
+    + _s(' *') + '{color:var(--cta-ink)!important}'
+    + _s(':hover') + '{background:var(--cta-hover)!important;border-color:var(--cta-hover)!important;color:var(--cta-ink)!important}'
+    + _s(':focus-visible') + '{outline:2px solid var(--cta-ink)!important;outline-offset:3px!important}'
+    + '.hdr.dark .pill.hdr-cta:focus-visible,.mnav .pill.mnav-cta:focus-visible{outline-color:#fff!important}'
 )
 TAG = '<style id="cta-gold">' + CSS + '</style>'
 
@@ -38,7 +39,8 @@ def main(root):
             p = os.path.join(d, f)
             h = open(p, encoding='utf-8').read()
             if 'id="cta-gold"' in h:
-                continue
+                import re as _re
+                h = _re.sub(r'<style id="cta-gold">.*?</style>', '', h, flags=_re.S)
             i = h.rfind('</body>')
             if i < 0:
                 if 'hdr-cta' in h:
