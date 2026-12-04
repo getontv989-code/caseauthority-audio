@@ -94,6 +94,9 @@ S = {
  'ABA36': ('https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_3_6_trial_publicity/', 'American Bar Association: Model Rule 3.6, Trial Publicity'),
  'HELPFUL': ('https://developers.google.com/search/docs/fundamentals/creating-helpful-content', 'Google Search Central: Creating helpful, reliable, people-first content'),
  'AICONTENT': ('https://developers.google.com/search/blog/2023/02/google-search-and-ai-content', "Google Search Central Blog: Google Search's guidance about AI-generated content"),
+ 'VIDEO': ('https://developers.google.com/search/docs/appearance/video', 'Google Search Central: Video SEO best practices'),
+ 'YTCAP': ('https://support.google.com/youtube/answer/2734796?hl=en', 'YouTube Help: Add subtitles and captions'),
+ 'PEWOLD': ('https://www.pewresearch.org/short-reads/2022/01/13/share-of-those-65-and-older-who-are-tech-users-has-grown-in-the-past-decade/', 'Pew Research Center: Share of those 65 and older who are tech users has grown in the past decade'),
 }
 
 SCREENED = ('Google Screened badge', 'Google Verified badge')
@@ -105,6 +108,14 @@ def L(text, key):
 
 
 PI = {
+ 'personal-injury-keywords': {
+  'links': [L('keyword stuffing refers to the practice of filling a web page with keywords or numbers in an attempt to manipulate rankings in Google Search results', 'KWSTUFF'),
+            L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
+            L('The Search Console Performance report', 'GSC'),
+            L('Google describes the search terms report', 'ADSST'),
+            L('describes a statute of limitations as any law that bars claims after a certain period of time passes after an injury', 'SOL'),
+            L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71'),
+            L('helpful, reliable, people-first content', 'HELPFUL')]},
  'workers-comp-lawyer-marketing': {
   'links': [L('Private industry employers reported 2.5 million nonfatal workplace injuries and illnesses in 2024', 'BLS24'),
             L('state statutes establish this framework for most employment', 'WCLII'),
@@ -273,6 +284,13 @@ PI = {
 }
 
 CRIMINAL = {
+ 'video-marketing-for-criminal-defense-lawyers': {
+  'links': [L('Bates v. State Bar of Arizona', 'BATES'),
+            L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71'),
+            L('ABA Model Rule 3.6, on trial publicity', 'ABA36'),
+            L('attorney-client privilege', 'PRIV'),
+            L('a video must have a valid thumbnail', 'VIDEO'),
+            L('subtitles and captions allow you to share your videos with a larger audience', 'YTCAP')]},
  'criminal-defense-leads': {
   'links': [L('shall not compensate, give or promise anything of value to a person for recommending', 'ABA72'),
             L('ABA Model Rule 7.3 limits soliciting clients', 'ABA73'),
@@ -374,6 +392,14 @@ CRIMINAL = {
 }
 
 DIVORCE = {
+ 'google-reviews-for-divorce-lawyers': {
+  'links': [L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
+            L('reviews and other user contributions to Google Maps must reflect a genuine experience', 'GREV'),
+            L('a review or rating should reflect an actual experience with a business', 'GUGC'),
+            L('unfair or deceptive practice to buy positive or negative reviews', 'FTCBUY'),
+            L('groundless legal threats or intimidation to get a review removed', 'FTCSUPP'),
+            L('Once your profile is verified you can reply to reviews', 'GREPLY'),
+            L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71')]},
  'divorce-lawyer-blog': {
   'links': [L('the best practices for SEO remain relevant for AI features in Google Search', 'AIFEAT'),
             L('helpful, reliable, people-first content', 'HELPFUL'),
@@ -479,6 +505,12 @@ DIVORCE = {
 
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
+ 'marketing-to-seniors-for-estate-planning-attorneys': {
+  'links': [L('75% of those 65 and older who report being internet users', 'PEWOLD'),
+            L('Gallup found that 46% of U.S. adults have a will', 'GALLUP'),
+            L('The Web Content Accessibility Guidelines, known as WCAG 2', 'WCAG'),
+            L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
+            L('ABA Model Rule 7.3 limits soliciting clients', 'ABA73')]},
  'estate-planning-website-design': {
   'links': [L('Only 24% of wills survey respondents said they have a will', 'CARING25'),
             L('measure real-world user experience for loading performance, interactivity and visual stability', 'CWV'),

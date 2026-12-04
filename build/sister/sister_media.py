@@ -12,6 +12,27 @@ G, K, S = '#CEAA32', '#0E0E0F', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 SISTER_SPECS = {
 'criminal': {
+'video-marketing-for-criminal-defense-lawyers': {
+  'title': 'Defense Video Marketing in 60 Seconds',
+  'sub': 'How a criminal defense lawyer uses video to get found and trusted before the call.',
+  'bubble': 'Here is how your videos bring in calls.',
+  'scenes': [
+    {'kind': 'answer', 'h': 'Answer the Scary Questions',
+     'p': 'Families search fast after an arrest. A calm video meets them there.',
+     'v': {'kind': 'chat', 'title': 'What the family searches', 'q': 'how does bail work after an arrest', 'a': 'Your two minute video, on a page about bail in your county.'}},
+    {'h': 'Videos Worth Making', 'p': 'One question per video, matched to a practice page.',
+     'v': {'kind': 'checklist', 'title': 'A starter video list', 'items': ['Talking to police', 'After a DUI arrest', 'How bail works', 'Your first court date']}},
+    {'h': 'Give Every Video a Home', 'p': 'Embed it on your site, where viewers can call.',
+     'v': {'kind': 'pages', 'pages': [('YouTube', 'Reach'), ('Practice page', 'Context and calls'), ('Watch page', 'Video results')]}},
+    {'h': 'Captions Count', 'p': 'Accurate captions and a transcript help viewers and search engines.',
+     'v': {'kind': 'phone', 'title': 'A strong video page', 'rows': ['Clear question title', 'Checked captions', 'Tap to call']}},
+    {'h': 'Protect Confidences', 'p': 'Teach how defenses work. Never discuss a client without consent.',
+     'v': {'kind': 'shield', 'chips': ['No client names', 'Bar rules checked', 'General advice']}},
+    {'h': 'Measure Calls, Not Views', 'p': 'Track which videos lead to consultations.',
+     'v': {'kind': 'sources', 'title': 'From video to client', 'items': [('Views', 95), ('Site visits', 50), ('Calls', 22), ('Clients', 10)], 'tag': 'Illustrative example'}},
+  ],
+  'cta': CTA('Are Your Videos Bringing In Calls?', 'Get a free audit of how your firm shows up on Google and YouTube.'),
+},
 'criminal-defense-leads': {
   'title': 'Criminal Defense Leads in 60 Seconds',
   'sub': 'Rent your leads, or own them. Here is the difference.',
@@ -406,6 +427,27 @@ SISTER_SPECS = {
 },
 },
 'divorce': {
+'google-reviews-for-divorce-lawyers': {
+  'title': 'Divorce Firm Reviews in 60 Seconds',
+  'sub': 'How a family law firm earns Google reviews while protecting client privacy.',
+  'bubble': 'Here is how reviews lift you on the map.',
+  'scenes': [
+    {'kind': 'answer', 'h': 'Reviews Lift You on the Map',
+     'p': 'Google weighs reviews when it picks the three local firms.',
+     'v': {'kind': 'map', 'names': ['Your Firm', 'Downtown Family Law', 'Lakeside Divorce Group']}},
+    {'h': 'Make Privacy Easy', 'p': 'A short review with no case details is perfectly fine.',
+     'v': {'kind': 'stars', 'tag': 'Short and private', 'reviews': ['Calm and honest during a hard time.', 'Always returned my calls.']}},
+    {'h': 'Ask at the Right Moment', 'p': 'A settlement or final decree is a natural time to ask.',
+     'v': {'kind': 'timeline', 'title': 'When to ask', 'points': [('Order', 'Good temporary order', 30), ('Settlement', 'Agreement signed', 65), ('Decree', 'Case closes', 100)], 'tag': 'Illustrative path'}},
+    {'h': 'Never Pay or Filter', 'p': 'Incentives and asking happy clients alone can break the rules.',
+     'v': {'kind': 'compare', 'cols': ['Risky', 'Safe'], 'rows': [('Discount for a review', (True, False)), ('Ask every client the same way', (False, True)), ('Direct review link', (False, True))]}},
+    {'h': 'Reply Without Revealing', 'p': 'Thank reviewers without confirming they were clients.',
+     'v': {'kind': 'shield', 'chips': ['No case details', 'No client confirmation', 'Calm and brief']}},
+    {'h': 'Report, Do Not Argue', 'p': 'Flag reviews from opposing parties through your profile.',
+     'v': {'kind': 'checklist', 'title': 'An unfair review', 'items': ['Report it to Google', 'Neutral short reply', 'No threats', 'Keep earning genuine reviews']}},
+  ],
+  'cta': CTA('Are Your Reviews Helping You Rank?', 'Get a free audit of your reviews and map ranking.'),
+},
 'divorce-lawyer-blog': {
   'title': 'A Divorce Blog That Ranks in 60 Seconds',
   'sub': 'One question per stage of divorce, answered before anyone picks up the phone.',
@@ -800,6 +842,27 @@ SISTER_SPECS = {
 },
 },
 'estate': {
+'marketing-to-seniors-for-estate-planning-attorneys': {
+  'title': 'Marketing to Seniors in 60 Seconds',
+  'sub': 'How estate planning firms reach older clients and their families online.',
+  'bubble': 'Here is how seniors and families find you.',
+  'scenes': [
+    {'kind': 'answer', 'h': 'Seniors Search Too',
+     'p': 'Many older adults look a firm up online, even after a referral.',
+     'v': {'kind': 'search', 'q': 'do I need a trust or a will', 'results': [('Your Firm', True), ('Legal Directory', False), ('Hometown Estate Law', False)]}},
+    {'h': 'Families Search for Parents', 'p': 'Write for adult children too, while the parent stays the client.',
+     'v': {'kind': 'chat', 'title': 'What a son searches', 'q': 'how to get power of attorney for a parent', 'a': 'Your page for families, with how the first meeting works.'}},
+    {'h': 'A Site Seniors Can Use', 'p': 'Large text, strong contrast and a phone number at the top.',
+     'v': {'kind': 'phone', 'title': 'Senior friendly page', 'rows': ['Large readable text', 'Plain menu labels', 'Tap to call']}},
+    {'h': 'Show Up on the Map', 'p': 'A complete profile and reviews from clients and families.',
+     'v': {'kind': 'map', 'names': ['Your Firm', 'Hometown Estate Law', 'Valley Trust Attorneys']}},
+    {'h': 'Mix Online and In Person', 'p': 'Answers, video, seminars and newsletters work together.',
+     'v': {'kind': 'pages', 'pages': [('Question pages', 'Search and AI'), ('Short videos', 'YouTube'), ('Seminars', 'Local events')]}},
+    {'h': 'Track Signed Plans', 'p': 'Ask how clients found you and track calls.',
+     'v': {'kind': 'sources', 'title': 'From search to signed plan', 'items': [('Searches', 95), ('Visits', 55), ('Calls', 28), ('Plans signed', 15)], 'tag': 'Illustrative example'}},
+  ],
+  'cta': CTA('Are Older Clients Finding You?', 'Get a free audit of how your firm shows up for seniors and their families.'),
+},
 'estate-planning-website-design': {
   'title': 'An Estate Planning Site That Ranks in 60 Seconds',
   'sub': 'The five pages that decide whether a family books with you.',

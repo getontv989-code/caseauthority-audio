@@ -1,4 +1,43 @@
 {
+ "personal-injury-keywords": {
+  "links": [
+   {
+    "text": "keyword stuffing refers to the practice of filling a web page with keywords or numbers in an attempt to manipulate rankings in Google Search results",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies#keyword-stuffing",
+    "title": "Google Search Central: Spam policies (keyword stuffing)"
+   },
+   {
+    "text": "Google says local results are mainly based on relevance, distance and popularity",
+    "url": "https://support.google.com/business/answer/7091?hl=en",
+    "title": "Google Business Profile Help: Tips to improve your local ranking on Google"
+   },
+   {
+    "text": "The Search Console Performance report",
+    "url": "https://support.google.com/webmasters/answer/7576553?hl=en",
+    "title": "Google Search Console Help: Performance report"
+   },
+   {
+    "text": "Google describes the search terms report",
+    "url": "https://support.google.com/google-ads/answer/2472708?hl=en",
+    "title": "Google Ads Help: About the search terms report"
+   },
+   {
+    "text": "describes a statute of limitations as any law that bars claims after a certain period of time passes after an injury",
+    "url": "https://www.law.cornell.edu/wex/statute_of_limitations",
+    "title": "Cornell Law School LII: Statute of limitations"
+   },
+   {
+    "text": "ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication",
+    "url": "https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_7_1_communication_concerning_a_lawyer_s_services/",
+    "title": "American Bar Association: Model Rule 7.1, Communications Concerning a Lawyer's Services"
+   },
+   {
+    "text": "helpful, reliable, people-first content",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "title": "Google Search Central: Creating helpful, reliable, people-first content"
+   }
+  ]
+ },
  "workers-comp-lawyer-marketing": {
   "links": [
    {

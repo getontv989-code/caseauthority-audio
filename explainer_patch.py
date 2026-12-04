@@ -454,6 +454,27 @@ G, K, B, S = '#CEAA32', '#0E0E0F', '#a8842a', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 
 SPECS = {
+'personal-injury-keywords': {
+  'title': 'Personal Injury Keywords in 60 Seconds',
+  'sub': 'Which injury searches bring in cases, and which page should target each one.',
+  'bubble': 'Here is how keywords turn into cases.',
+  'scenes': [
+    {'kind': 'answer', 'h': 'Every Search Shows Intent',
+     'p': 'A city plus lawyer search is a caller. A question search is a reader.',
+     'v': {'kind': 'search', 'q': 'truck accident lawyer near me', 'results': [('Your Firm', True), ('Highway Injury Law', False), ('Legal Directory', False)]}},
+    {'h': 'Five Keyword Groups', 'p': 'Cover each group your firm actually handles.',
+     'v': {'kind': 'checklist', 'title': 'Injury searches that sign cases', 'items': ['City and near me', 'Case types', 'Free consultation', 'Questions', 'Spanish searches']}},
+    {'h': 'One Page per Group', 'p': 'Give each group of similar searches a single home.',
+     'v': {'kind': 'pages', 'pages': [('Homepage', 'Main practice and city'), ('Truck accident page', 'One case type'), ('Blog post', 'One question')]}},
+    {'h': 'Find Them in Your Own Data', 'p': 'Search Console, intake calls and the search terms report show real searches.',
+     'v': {'kind': 'chat', 'title': 'What a caller said', 'q': 'how long does a personal injury case take', 'a': 'Page that answers it: a blog post for your state, linked to your practice page.'}},
+    {'h': 'Write Naturally', 'p': 'Plain words first, legal terms explained, no stuffing.',
+     'v': {'kind': 'compare', 'cols': ['Stuffed page', 'Natural page'], 'rows': [('Reads well', (False, True)), ('Answers the question', (False, True)), ('Follows Google rules', (False, True))]}},
+    {'h': 'Track Signed Cases', 'p': 'Follow each keyword group from search to signed case.',
+     'v': {'kind': 'sources', 'title': 'From search to case', 'items': [('Searches', 95), ('Page visits', 60), ('Calls', 30), ('Signed cases', 14)], 'tag': 'Illustrative example'}},
+  ],
+  'cta': CTA('Are You Ranking for the Right Searches?', 'Get a free audit of your injury keywords and the pages that target them.'),
+},
 'workers-comp-lawyer-marketing': {
   'title': "Workers' Comp Marketing in 60 Seconds",
   'sub': 'How an injury firm gets found by people hurt on the job.',
