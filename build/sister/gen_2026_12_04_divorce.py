@@ -8,7 +8,7 @@ P = {
  'slug': 'google-reviews-for-divorce-lawyers',
  'keyword': 'google reviews for divorce lawyers',
  'title': 'Google Reviews for Divorce Lawyers: Get More, Stay Private',
- 'meta': 'How divorce and family law firms earn more Google reviews from private clients, reply without breaking confidentiality, handle reviews from angry ex-spouses and rank higher on the map.',
+ 'meta': 'How family law firms earn Google reviews from private clients, reply without breaking confidentiality, handle angry ex-spouses and rank higher on the map.',
  'h1': 'Google Reviews for Divorce Lawyers: How to Earn Them, Answer Them and Rank Higher on the Map',
  'nav_label': 'Google Reviews',
  'tag': 'Local SEO',
