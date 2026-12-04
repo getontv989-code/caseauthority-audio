@@ -4,8 +4,8 @@
 # Facts used (sources_patch): Google spam policies (keyword stuffing), Google local ranking help, Search Console performance report, Google Ads search terms report, Google helpful content, ABA Model Rule 7.1, Cornell LII statute of limitations. No prices.
 PKPOST = {
     'slug': 'blog/personal-injury-keywords',
-    'title': 'Personal Injury Keywords: What Injury Firms Should Target | CaseAuthority',
-    'meta': 'The personal injury keywords that bring in cases: city and near me searches, case type terms, questions and Spanish searches, plus which page on your site should target each one.',
+    'title': 'Personal Injury Keywords That Bring In Cases | CaseAuthority',
+    'meta': 'The personal injury keywords that bring in cases: city and near me searches, case types, questions and Spanish terms, and which page should target each.',
     'h1': 'Personal Injury Keywords: The Searches That Bring In Cases and Where Each One Belongs',
     'date': '2026-12-04', 'date_h': '4 December 2026', 'read': '13 min read',
     'accent': 'sun', 'icon': 'search', 'tag': 'SEO Basics',

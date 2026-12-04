@@ -46,7 +46,7 @@ P = {
     "Build the ask into your closing process so it happens every time, not just when someone remembers. A short checklist item at file closing, with a template message the team can personalize, keeps reviews coming steadily rather than in rare bursts.",
    ]},
   {'h2': 'Can You Pay for Reviews or Ask Just the Happy Clients?',
-   'answer': 'No. Incentives of any kind break Google rules and federal rules, and filtering who gets asked based on whether they will be positive can mislead readers.',
+   'answer': 'No. Google bans incentives of any kind, the FTC bans paying for positive or negative reviews, and filtering who gets asked can mislead readers.',
    'paras': [
     "Google's review tips are direct about this: reviews and other user contributions to Google Maps must reflect a genuine experience, and offering incentives such as free or discounted services in exchange for reviews is treated as fake and misleading content. That includes discounts on a final bill, gift cards and raffle entries. Google's content policy also says a review or rating should reflect an actual experience with a business, so reviews from friends, family or staff who were never clients do not belong on your profile.",
     "Federal rules apply too. The FTC's rule on consumer reviews makes it an unfair or deceptive practice to buy positive or negative reviews, and its separate section on review suppression covers using groundless legal threats or intimidation to get a review removed. These rules apply to law firms like any other business.",
@@ -85,7 +85,7 @@ P = {
  'faq': [
   {'q': 'Do Google Reviews Help a Divorce Lawyer Rank?', 'a': 'Yes. Google uses reviews as part of how it ranks local businesses, and steady, genuine reviews can help a family law firm show up in the map results.'},
   {'q': 'Can a Client Leave a Review Without Mentioning Their Divorce?', 'a': 'Yes. A review can be one short sentence about the lawyer and the service, with no case details at all.'},
-  {'q': 'Can a Law Firm Offer a Discount for a Google Review?', 'a': 'No. Offering anything of value for a review breaks Google policy and the FTC rule on consumer reviews.'},
+  {'q': 'Can a Law Firm Offer a Discount for a Google Review?', 'a': 'No. Google bans incentives of any kind, the FTC bans paying for positive or negative reviews, and filtering who gets asked can mislead readers.'},
   {'q': 'How Should We Reply to a Positive Review?', 'a': 'Thank the reviewer briefly and warmly, without confirming they were a client or mentioning their case.'},
   {'q': 'Can We Remove a Review From an Opposing Spouse?', 'a': 'You can report it to Google if it breaks Google policy, for example because the person was never a client. Google decides whether to remove it.'},
   {'q': 'Can CaseAuthority Help Us Get More Reviews?', 'a': 'Yes. CaseAuthority is an SEO agency that specializes in law firms and can set up a review process for family law clients that respects privacy and follows the rules.'},

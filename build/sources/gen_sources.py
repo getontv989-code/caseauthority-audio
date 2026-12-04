@@ -96,6 +96,7 @@ S = {
  'AICONTENT': ('https://developers.google.com/search/blog/2023/02/google-search-and-ai-content', "Google Search Central Blog: Google Search's guidance about AI-generated content"),
  'VIDEO': ('https://developers.google.com/search/docs/appearance/video', 'Google Search Central: Video SEO best practices'),
  'YTCAP': ('https://support.google.com/youtube/answer/2734796?hl=en', 'YouTube Help: Add subtitles and captions'),
+ 'PEWMOB': ('https://www.pewresearch.org/internet/fact-sheet/mobile/', 'Pew Research Center: Mobile Fact Sheet (2026)'),
  'PEWOLD': ('https://www.pewresearch.org/short-reads/2022/01/13/share-of-those-65-and-older-who-are-tech-users-has-grown-in-the-past-decade/', 'Pew Research Center: Share of those 65 and older who are tech users has grown in the past decade'),
 }
 
@@ -507,6 +508,7 @@ here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
  'marketing-to-seniors-for-estate-planning-attorneys': {
   'links': [L('75% of those 65 and older who report being internet users', 'PEWOLD'),
+            L("Pew's 2026 data shows 79% of adults 65 and older own a smartphone", 'PEWMOB'),
             L('Gallup found that 46% of U.S. adults have a will', 'GALLUP'),
             L('The Web Content Accessibility Guidelines, known as WCAG 2', 'WCAG'),
             L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
