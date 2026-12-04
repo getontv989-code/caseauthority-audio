@@ -1,4 +1,14 @@
 {
+ "video-marketing-for-criminal-defense-lawyers": {
+  "file": "/blog/audio/video-marketing-for-criminal-defense-lawyers.mp3?v=1ede7c123c",
+  "seconds": 955,
+  "bytes": 3819728,
+  "date": "2026-12-04",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "ad9569ec56ea2eda8fbb9a2ff04cb70bb78dd9b7",
+  "path": "sister/criminal/video-marketing-for-criminal-defense-lawyers.mp3",
+  "sha1": "1ede7c123c6ca604e623a23e637678a83e358814"
+ },
  "pr-for-criminal-defense-law-firms": {
   "file": "/blog/audio/pr-for-criminal-defense-law-firms.mp3?v=f24152be7d",
   "seconds": 1098,

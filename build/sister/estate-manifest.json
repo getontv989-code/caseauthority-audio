@@ -1,4 +1,14 @@
 {
+ "marketing-to-seniors-for-estate-planning-attorneys": {
+  "file": "/blog/audio/marketing-to-seniors-for-estate-planning-attorneys.mp3?v=d035083081",
+  "seconds": 900,
+  "bytes": 3599418,
+  "date": "2026-12-04",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "ad9569ec56ea2eda8fbb9a2ff04cb70bb78dd9b7",
+  "path": "sister/estate/marketing-to-seniors-for-estate-planning-attorneys.mp3",
+  "sha1": "d035083081a1d45f204649d08c4c7a6945304420"
+ },
  "legal-content-writing-for-estate-planning-firms": {
   "file": "/blog/audio/legal-content-writing-for-estate-planning-firms.mp3?v=cd994bbc42",
   "seconds": 1014,
