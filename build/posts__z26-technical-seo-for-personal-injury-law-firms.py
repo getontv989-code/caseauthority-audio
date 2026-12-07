@@ -94,6 +94,6 @@ TSPOST = {
         {'q': 'How Often Should a Law Firm Do a Technical SEO Check?', 'a': 'Review Search Console reports monthly, and run a fuller technical check at least once or twice a year and before and after any redesign.'},
         {'q': 'Can CaseAuthority Do a Technical SEO Review for My Firm?', 'a': 'Yes. CaseAuthority is an SEO agency that specializes in law firms and can review how your site is crawled, indexed and loaded, and fix what holds it back.'},
     ],
-    'related': ['personal-injury-law-firm-website-design', 'recommended-seo-services-personal-injury-law-firms', 'local-seo-personal-injury-lawyers', 'ai-seo-for-personal-injury-lawyers', 'sales'],
+    'related': ['personal-injury-law-firm-website-design', 'google-business-profile-optimization-for-personal-injury-lawyers', 'local-seo-personal-injury-lawyers', 'ai-seo-for-personal-injury-lawyers', 'sales'],
 }
 POSTS.insert(0, TSPOST)
