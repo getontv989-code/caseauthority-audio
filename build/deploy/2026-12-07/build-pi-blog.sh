@@ -1,8 +1,8 @@
 set -e
-B=https://raw.githubusercontent.com/getontv989-code/caseauthority-audio/780e5be80a36588cf9e3446d69e1462e74956677/build
+B=https://raw.githubusercontent.com/getontv989-code/caseauthority-audio/f9ae0f41f58099cb113de18a34b23a34635fc379/build
 get(){ for i in 1 2 3 4; do if curl -fsSL "$B/$1" -o "$2" && [ "$(sha1sum < "$2" | cut -c1-40)" = "$3" ]; then return 0; fi; sleep $((2**i)); done; echo "build input fetch failed: $1"; exit 1; }
 mkdir -p src audio
-get posts__z26-technical-seo-for-personal-injury-law-firms.py src/posts__z26-technical-seo-for-personal-injury-law-firms.py.part00 0225d958236ce7411c4066a93661994ac85e97a5
+get posts__z26-technical-seo-for-personal-injury-law-firms.py src/posts__z26-technical-seo-for-personal-injury-law-firms.py.part00 df11eea182548bd8bd9f994817cff926252df738
 get posts__z25-personal-injury-keywords.py src/posts__z25-personal-injury-keywords.py.part00 0a17737da8979220d1c6485b3fc58c034205f670
 get posts__z24-workers-comp-lawyer-marketing.py src/posts__z24-workers-comp-lawyer-marketing.py.part00 ab8cf2e317329794b96f220d55d2283320493888
 get posts__z23-spanish-seo-for-personal-injury-lawyers.py src/posts__z23-spanish-seo-for-personal-injury-lawyers.py.part00 c6257f32971996c76dbdf30bd39bc14b243a54a5
