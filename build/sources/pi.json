@@ -1,4 +1,48 @@
 {
+ "technical-seo-for-personal-injury-law-firms": {
+  "links": [
+   {
+    "text": "the URL Inspection tool provides information about",
+    "url": "https://support.google.com/webmasters/answer/9012289?hl=en",
+    "title": "Google Search Console Help: URL Inspection tool"
+   },
+   {
+    "text": "A robots.txt file tells search engine crawlers which URLs the crawler can access on your site",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+    "title": "Google Search Central: Introduction to robots.txt"
+   },
+   {
+    "text": "A sitemap is a file where you provide information about the pages, videos, and other files on your site",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+    "title": "Google Search Central: Learn about sitemaps"
+   },
+   {
+    "text": "it uses the mobile version of a site",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing",
+    "title": "Google Search Central: Mobile site and mobile-first indexing best practices"
+   },
+   {
+    "text": "strive to have LCP occur within the first 2.5 seconds of the page starting to load",
+    "url": "https://developers.google.com/search/docs/appearance/core-web-vitals",
+    "title": "Google Search Central: Understanding Core Web Vitals and Google search results"
+   },
+   {
+    "text": "only a very lightweight signal",
+    "url": "https://developers.google.com/search/blog/2014/08/https-as-ranking-signal",
+    "title": "Google Search Central Blog: HTTPS as a ranking signal (2014)"
+   },
+   {
+    "text": "it uses structured data that it finds on the web to understand the content of the page",
+    "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+    "title": "Google Search Central: Introduction to structured data markup in Google Search"
+   },
+   {
+    "text": "prepare a URL mapping from the current URLs to their corresponding new format",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+    "title": "Google Search Central: Site moves and migrations"
+   }
+  ]
+ },
  "personal-injury-keywords": {
   "links": [
    {

@@ -12,6 +12,22 @@ G, K, S = '#CEAA32', '#0E0E0F', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 SISTER_SPECS = {
 'criminal': {
+'call-tracking-for-criminal-defense-lawyers': {
+  'title': 'Defense Call Tracking in 60 Seconds',
+  'sub': 'Follow one late-night call from the search to the signed case.',
+  'bubble': 'Here is where your calls really come from.',
+  'scenes': [
+    {'label': 'The Search', 'h': 'A Father Searches at 1 AM', 'p': 'His son was arrested. He opens your DUI page on his phone.',
+     'v': {'kind': 'search', 'q': 'dui lawyer near me open now', 'results': [('Your DUI Page', True), ('Legal Directory', False), ('Rival Defense Firm', False)]}},
+    {'label': 'The Number', 'h': 'He Sees a Tracking Number', 'p': 'It rings your office, and the system notes the page and the source.',
+     'v': {'kind': 'phone', 'title': 'Your DUI page', 'rows': ['Organic search visitor', 'Tracking number shown', 'Tap to call']}},
+    {'label': 'The Call', 'h': 'Answered, Not Missed', 'p': 'After hours, the call routes to the lawyer on call.',
+     'v': {'kind': 'timeline', 'title': 'The call path', 'points': [('1:02 AM', 'Call placed', 30), ('1:02 AM', 'Routed to on-call lawyer', 65), ('1:20 AM', 'Consultation booked', 100)], 'tag': 'Illustrative path'}},
+    {'label': 'The Case', 'h': 'Search to Signed Case', 'p': 'Intake tags the outcome, so the report shows cases, not just calls.',
+     'v': {'kind': 'sources', 'title': 'Signed cases by source', 'items': [('Organic search', 90), ('Map listing', 70), ('Directories', 30), ('Ads', 45)], 'tag': 'Illustrative example'}},
+  ],
+  'cta': CTA('Do You Know Which Pages Bring Your Calls?', 'Get a free audit of how searches turn into calls for your defense firm.'),
+},
 'video-marketing-for-criminal-defense-lawyers': {
   'title': 'Defense Video Marketing in 60 Seconds',
   'sub': 'From arrest night to the video that answers the family first.',
@@ -420,6 +436,20 @@ SISTER_SPECS = {
 },
 },
 'divorce': {
+'landing-pages-for-divorce-lawyers': {
+  'title': 'Divorce Landing Pages in 60 Seconds',
+  'sub': 'One parent, one search and the page that earns the call.',
+  'bubble': 'Here is the page that earns the consultation.',
+  'scenes': [
+    {'label': 'Her Search', 'h': 'A Mother Searches From Her Car', 'p': 'She types her exact situation, in her own words.',
+     'v': {'kind': 'chat', 'title': 'What she types', 'q': 'how to file for divorce with kids in my county', 'a': 'Your custody and divorce page for her county, in plain words.'}},
+    {'label': 'The Right Page', 'h': 'A Page About Her Situation', 'p': 'A calm headline, a direct answer, real attorneys and three clear steps.',
+     'v': {'kind': 'checklist', 'title': 'Your custody page', 'items': ['Names her situation', 'Answers her question', 'Shows the attorney', 'Three next steps']}},
+    {'label': 'Private Contact', 'h': 'Easy and Discreet to Reach You', 'p': 'A short form, a safe time to call and a privacy note.',
+     'v': {'kind': 'shield', 'chips': ['Short form', 'Safe time to call', 'Privacy note']}},
+  ],
+  'cta': CTA('Are Your Pages Earning Consultations?', 'Get a free audit of your family law pages and how they rank.'),
+},
 'google-reviews-for-divorce-lawyers': {
   'title': 'Divorce Firm Reviews in 60 Seconds',
   'sub': 'Ask, protect privacy, reply with care and handle the unfair ones.',
@@ -832,6 +862,26 @@ SISTER_SPECS = {
 },
 },
 'estate': {
+'local-citations-for-estate-planning-attorneys': {
+  'title': 'Local Citations in 60 Seconds',
+  'sub': 'Six steps to get your firm listed right everywhere families look.',
+  'bubble': 'Here is how to clean up your listings.',
+  'scenes': [
+    {'label': 'Step 1: One Set of Details', 'h': 'Pick One Name, Address and Phone', 'p': 'Write it down once and copy it everywhere.',
+     'v': {'kind': 'checklist', 'title': 'Your firm details', 'items': ['Exact firm name', 'One address format', 'Local main number', 'Website address']}},
+    {'label': 'Step 2: Find the Old Ones', 'h': 'Audit What Is Out There', 'p': 'Old offices and old numbers send families to the wrong place.',
+     'v': {'kind': 'compare', 'cols': ['Old listing', 'Fixed listing'], 'rows': [('Current address', (False, True)), ('Working phone', (False, True)), ('One listing per office', (False, True))]}},
+    {'label': 'Step 3: The Core Profiles', 'h': 'Google, Apple, Bing and Yelp', 'p': 'Claim and complete the maps that phones and voice assistants use.',
+     'v': {'kind': 'map', 'names': ['Your Firm', 'Hometown Estate Law', 'Valley Trust Attorneys']}},
+    {'label': 'Step 4: Legal Directories', 'h': 'Lawyer Directories and Your Bar', 'p': 'Free profiles first, filled in fully with wills, trusts and probate.',
+     'v': {'kind': 'pages', 'pages': [('Legal directory', 'Practice areas'), ('State bar', 'License check'), ('Local bar', 'Community')]}},
+    {'label': 'Step 5: Local Partners', 'h': 'Where Referrers Look', 'p': 'Chambers, senior resources and estate planning councils.',
+     'v': {'kind': 'chat', 'title': 'What a daughter asks', 'q': 'estate planning lawyer near my dad', 'a': 'Your listing on the local senior resource directory, with the same details.'}},
+    {'label': 'Step 6: Keep It Current', 'h': 'Update After Every Change', 'p': 'A move or new number goes to Google first, then everywhere else.',
+     'v': {'kind': 'timeline', 'title': 'After a move', 'points': [('Day 1', 'Google profile', 30), ('Week 1', 'Website, Apple, Bing', 65), ('Month 1', 'Directories', 100)], 'tag': 'Illustrative path'}},
+  ],
+  'cta': CTA('Are Your Listings Helping or Hurting?', 'Get a free audit of your firm listings and map visibility.'),
+},
 'marketing-to-seniors-for-estate-planning-attorneys': {
   'title': 'Marketing to Seniors in 60 Seconds',
   'sub': 'How a senior, an adult child, a usable page and the map lead to one call.',

@@ -98,6 +98,18 @@ S = {
  'YTCAP': ('https://support.google.com/youtube/answer/2734796?hl=en', 'YouTube Help: Add subtitles and captions'),
  'PEWMOB': ('https://www.pewresearch.org/internet/fact-sheet/mobile/', 'Pew Research Center: Mobile Fact Sheet (2026)'),
  'PEWOLD': ('https://www.pewresearch.org/short-reads/2022/01/13/share-of-those-65-and-older-who-are-tech-users-has-grown-in-the-past-decade/', 'Pew Research Center: Share of those 65 and older who are tech users has grown in the past decade'),
+ 'ROBOTS': ('https://developers.google.com/search/docs/crawling-indexing/robots/intro', 'Google Search Central: Introduction to robots.txt'),
+ 'URLINSP': ('https://support.google.com/webmasters/answer/9012289?hl=en', 'Google Search Console Help: URL Inspection tool'),
+ 'SDINTRO': ('https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data', 'Google Search Central: Introduction to structured data markup in Google Search'),
+ 'MFI': ('https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing', 'Google Search Central: Mobile site and mobile-first indexing best practices'),
+ 'SITEMAP': ('https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview', 'Google Search Central: Learn about sitemaps'),
+ 'HTTPS': ('https://developers.google.com/search/blog/2014/08/https-as-ranking-signal', 'Google Search Central Blog: HTTPS as a ranking signal (2014)'),
+ 'GCALLCONV': ('https://support.google.com/google-ads/answer/6095883?hl=en', 'Google Ads Help: Set up tracking calls to a phone number on a website'),
+ 'GA4KEY': ('https://support.google.com/analytics/answer/9267568?hl=en', 'Google Analytics Help: About key events'),
+ 'WIRETAP': ('https://www.law.cornell.edu/uscode/text/18/2511', 'Cornell Law School LII: 18 U.S. Code 2511, Interception and disclosure of wire, oral, or electronic communications'),
+ 'FCCREC': ('https://www.fcc.gov/consumers/guides/recording-telephone-conversations', 'Federal Communications Commission: Recording Telephone Conversations'),
+ 'LPX': ('https://support.google.com/google-ads/answer/2404197?hl=en', 'Google Ads Help: About Quality Score for Search campaigns'),
+
 }
 
 SCREENED = ('Google Screened badge', 'Google Verified badge')
@@ -109,6 +121,15 @@ def L(text, key):
 
 
 PI = {
+ 'technical-seo-for-personal-injury-law-firms': {
+  'links': [L('the URL Inspection tool provides information about', 'URLINSP'),
+            L('A robots.txt file tells search engine crawlers which URLs the crawler can access on your site', 'ROBOTS'),
+            L('A sitemap is a file where you provide information about the pages, videos, and other files on your site', 'SITEMAP'),
+            L('it uses the mobile version of a site', 'MFI'),
+            L('strive to have LCP occur within the first 2.5 seconds of the page starting to load', 'CWV'),
+            L('only a very lightweight signal', 'HTTPS'),
+            L('it uses structured data that it finds on the web to understand the content of the page', 'SDINTRO'),
+            L('prepare a URL mapping from the current URLs to their corresponding new format', 'MOVE')]},
  'personal-injury-keywords': {
   'links': [L('keyword stuffing refers to the practice of filling a web page with keywords or numbers in an attempt to manipulate rankings in Google Search results', 'KWSTUFF'),
             L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
@@ -285,6 +306,14 @@ PI = {
 }
 
 CRIMINAL = {
+ 'call-tracking-for-criminal-defense-lawyers': {
+  'links': [L('2024 Legal Trends Report', 'CLIOG'),
+            L('use phone call conversion tracking to help you understand how effectively your ads lead to phone calls from your website', 'GCALLCONV'),
+            L('provide a phone number that connects to your individual business location', 'GBPG'),
+            L('where one of the parties to the communication has given prior consent to such interception', 'WIRETAP'),
+            L('may violate state laws', 'FCCREC'),
+            L('attorney-client privilege', 'PRIV'),
+            L('a key event is an event that measures an action that is particularly important to the success of your business', 'GA4KEY')]},
  'video-marketing-for-criminal-defense-lawyers': {
   'links': [L('Bates v. State Bar of Arizona', 'BATES'),
             L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71'),
@@ -393,6 +422,14 @@ CRIMINAL = {
 }
 
 DIVORCE = {
+ 'landing-pages-for-divorce-lawyers': {
+  'links': [L('how relevant and useful your landing page is to people who click your ad', 'LPX'),
+            L('2024 Legal Trends Report', 'CLIOG'),
+            L('helpful, reliable, people-first content', 'HELPFUL'),
+            L('ABA Model Rule 7.1 says a lawyer shall not make a false or misleading communication', 'ABA71'),
+            L('National Domestic Violence Hotline', 'HOTLINE'),
+            L('The Web Content Accessibility Guidelines, known as WCAG 2', 'WCAG'),
+            L('doorway abuse is when sites or pages are created to rank for specific, similar search queries', 'DOORWAY')]},
  'google-reviews-for-divorce-lawyers': {
   'links': [L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
             L('reviews and other user contributions to Google Maps must reflect a genuine experience', 'GREV'),
@@ -506,6 +543,12 @@ DIVORCE = {
 
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
+ 'local-citations-for-estate-planning-attorneys': {
+  'links': [L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
+            L('Location data, NAP consistency, citation volume, etc.', 'WHITESPARK'),
+            L('Your name should reflect your business', 'GBPG'),
+            L('claim your location on Maps so millions of customers can connect with your business', 'APPLEB'),
+            L('shall not compensate, give or promise anything of value to a person for recommending', 'ABA72')]},
  'marketing-to-seniors-for-estate-planning-attorneys': {
   'links': [L('75% of those 65 and older who report being internet users', 'PEWOLD'),
             L("Pew's 2026 data shows 79% of adults 65 and older own a smartphone", 'PEWMOB'),

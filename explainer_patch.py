@@ -454,6 +454,24 @@ G, K, B, S = '#CEAA32', '#0E0E0F', '#a8842a', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 
 SPECS = {
+'technical-seo-for-personal-injury-law-firms': {
+  'title': 'Technical SEO for Injury Firms in 60 Seconds',
+  'sub': 'Five checks that decide whether Google can rank your practice pages at all.',
+  'bubble': 'Here is what Google needs before it ranks you.',
+  'scenes': [
+    {'label': 'Check 1: Indexing', 'h': 'Is the Page in Google?', 'p': 'Search Console shows which pages are indexed and why others are skipped.',
+     'v': {'kind': 'checklist', 'title': 'Truck accident page', 'items': ['Crawled', 'Indexed', 'No stray noindex', 'Listed in the sitemap']}},
+    {'label': 'Check 2: The Phone Version', 'h': 'Google Reads Your Mobile Page', 'p': 'Same content, fast and easy to tap on a phone.',
+     'v': {'kind': 'phone', 'title': 'Your practice page', 'rows': ['Full content on mobile', 'Loads quickly', 'Tap to call']}},
+    {'label': 'Check 3: Speed', 'h': 'Fix Slow Money Pages First', 'p': 'Heavy images, chat widgets and extra scripts slow the pages that bring calls.',
+     'v': {'kind': 'race', 'fast': ('Light practice page', 'Caller reads it'), 'slow': ('Heavy practice page', 'Caller leaves')}},
+    {'label': 'Check 4: Structure', 'h': 'One Page per Topic', 'p': 'Practice, case type and office pages, each with one clear job and linked together.',
+     'v': {'kind': 'pages', 'pages': [('Car accident page', 'Practice'), ('Truck accident page', 'Case type'), ('Office page', 'Location')]}},
+    {'label': 'Check 5: Redesigns', 'h': 'Redirect Every Old Page', 'p': 'A new site without a redirect map can lose years of rankings.',
+     'v': {'kind': 'compare', 'cols': ['No map', 'Redirect map'], 'rows': [('Old links still work', (False, True)), ('Rankings carried over', (False, True)), ('Search Console checked', (False, True))]}},
+  ],
+  'cta': CTA('Is Something Technical Holding You Back?', 'Get a free audit of how Google crawls, indexes and loads your injury pages.'),
+},
 'personal-injury-keywords': {
   'title': 'Personal Injury Keywords in 60 Seconds',
   'sub': 'Four groups of injury searches, and the page that should answer each one.',
