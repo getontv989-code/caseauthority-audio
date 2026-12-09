@@ -77,7 +77,7 @@ P = {
    'paras': [
     "The table below shows Semrush estimates for US monthly searches and average cost per click for common criminal defense searches, read on 9 December 2026. Cost per click is what advertisers pay on average for one click in Google Ads.",
     "{{table:criminal-search-demand}}",
-    "Two things stand out. First, DUI searches are much larger than most other charge types, and dui lawyer clicks cost more than criminal defense attorney clicks in this data. Second, criminal defense clicks are far cheaper than personal injury clicks: Semrush shows personal injury lawyer at about $102 per click, against about $20 for criminal defense attorney. That gap is one reason defense firms can still compete with ads, but it also means many firms bid on the same searches.",
+    "Two things stand out. First, DUI searches are much larger than most other charge types, and dui lawyer clicks cost more than criminal defense attorney clicks in this data. Second, costs vary a lot by charge. In this data, expungement lawyer clicks average about $7.66, while dui lawyer and dwi lawyer clicks average about $38.83. Charges with higher click costs usually mean more firms bidding on the same searches, which makes ranking in the free results more valuable.",
     "Searches with near me, such as criminal defense attorney near me, show how local these decisions are. Those searches lean on your Google Business Profile and reviews as much as your website. Our list of [[a:blog/seo-keywords-for-criminal-defense-lawyers|SEO keywords for criminal defense lawyers]] goes deeper on which searches to target.",
    ]},
   {'h2': 'Arrest Statistics That Shape Demand',
