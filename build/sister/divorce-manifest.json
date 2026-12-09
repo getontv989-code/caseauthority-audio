@@ -1,4 +1,14 @@
 {
+ "geo-for-law-firms": {
+  "file": "/blog/audio/geo-for-law-firms.mp3?v=89457c88a5",
+  "seconds": 941,
+  "bytes": 3764222,
+  "date": "2026-12-09",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "e2819f4c59af4246b9ccd91bcde7f993116e0746",
+  "path": "sister/divorce/geo-for-law-firms.mp3",
+  "sha1": "89457c88a501c8c40fe45c4594afdb0a0ea9693d"
+ },
  "landing-pages-for-divorce-lawyers": {
   "file": "/blog/audio/landing-pages-for-divorce-lawyers.mp3?v=63d8513df2",
   "seconds": 894,
@@ -80,14 +90,14 @@
   "sha1": "e06d9398c161e7a06cc5fa1d3bda40e915ae188d"
  },
  "is-seo-still-relevant": {
-  "file": "/blog/audio/is-seo-still-relevant.mp3?v=39577e863b",
-  "seconds": 1088,
-  "bytes": 4354238,
-  "date": "2026-11-20",
+  "file": "/blog/audio/is-seo-still-relevant.mp3?v=04157ade60",
+  "seconds": 1043,
+  "bytes": 4173662,
+  "date": "2026-12-09",
   "repo": "getontv989-code/caseauthority-audio",
-  "commit": "e97fe05ddb110b5e6294fd125fe7d5e444e6441e",
+  "commit": "e2819f4c59af4246b9ccd91bcde7f993116e0746",
   "path": "sister/divorce/is-seo-still-relevant.mp3",
-  "sha1": "39577e863bdfdfdf1ad5c3b787fcc4ac00658495"
+  "sha1": "04157ade60809f7fd35fe6339d4aec0704e63782"
  },
  "seo-contract": {
   "file": "/blog/audio/seo-contract.mp3?v=0311719d5b",

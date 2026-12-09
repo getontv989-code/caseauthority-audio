@@ -1,4 +1,14 @@
 {
+ "small-law-firm-marketing": {
+  "file": "/blog/audio/small-law-firm-marketing.mp3?v=686658d9a6",
+  "seconds": 863,
+  "bytes": 3453094,
+  "date": "2026-12-09",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "e2819f4c59af4246b9ccd91bcde7f993116e0746",
+  "path": "sister/estate/small-law-firm-marketing.mp3",
+  "sha1": "686658d9a69424d60413704eda2684ea27d02c3d"
+ },
  "local-citations-for-estate-planning-attorneys": {
   "file": "/blog/audio/local-citations-for-estate-planning-attorneys.mp3?v=94630d8110",
   "seconds": 909,

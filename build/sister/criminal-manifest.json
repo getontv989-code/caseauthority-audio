@@ -1,4 +1,14 @@
 {
+ "law-firm-marketing-statistics": {
+  "file": "/blog/audio/law-firm-marketing-statistics.mp3?v=5f642fbf45",
+  "seconds": 959,
+  "bytes": 3837859,
+  "date": "2026-12-09",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "e2819f4c59af4246b9ccd91bcde7f993116e0746",
+  "path": "sister/criminal/law-firm-marketing-statistics.mp3",
+  "sha1": "5f642fbf451124d8300661f15b7efcbc13625585"
+ },
  "call-tracking-for-criminal-defense-lawyers": {
   "file": "/blog/audio/call-tracking-for-criminal-defense-lawyers.mp3?v=7e2b24190c",
   "seconds": 896,
