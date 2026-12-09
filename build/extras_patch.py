@@ -17,6 +17,41 @@ AUDIT_SLUGS = {'workers-comp-lawyer-marketing', 'criminal-defense-leads'}
 MARK = 'data-ca-extras'
 
 TABLES = {
+    'pi-inhouse-agency': {
+        'caption': 'In-house, agency and hybrid marketing compared',
+        'head': ['', 'In-house team', 'Agency', 'Hybrid'],
+        'rows': [
+            ['Knows your firm', 'Best. Works inside the firm every day', 'Needs your input and access', 'Good. The in-house lead brings the context'],
+            ['Range of skills', 'Limited to the people you hire', 'Wide. Several specialists', 'Wide, with one owner inside'],
+            ['Speed of small changes', 'Fast', 'Depends on the agreement', 'Fast for small jobs, planned for big ones'],
+            ['Costs to plan for', 'Salary, benefits, tools, training, management time', 'Monthly fee and your staff time', 'One salary plus a smaller outside fee'],
+            ['If someone leaves', 'Knowledge can leave with them', 'The agency covers the gap', 'The firm keeps the plan and the accounts'],
+            ['Best fit', 'Larger firms with steady, varied work', 'Smaller firms that need several skills', 'Growing firms with several offices'],
+        ],
+        'note': 'General comparison for illustration. Costs, quality and fit vary by firm, market and provider.',
+    },
+    'criminal-search-demand': {
+        'caption': 'Estimated US monthly searches and cost per click, criminal defense searches (Semrush, 9 December 2026)',
+        'head': ['Search term', 'Est. monthly US searches', 'Avg. cost per click (USD)'],
+        'rows': [
+            ['dui lawyer', '450,000', '$38.83'],
+            ['criminal defense attorney', '90,500', '$20.12'],
+            ['criminal defense attorney near me', '22,200', '$17.00'],
+            ['dui attorney', '22,200', '$38.39'],
+            ['dui lawyer near me', '18,100', '$25.05'],
+            ['dwi lawyer', '18,100', '$38.83'],
+            ['domestic violence lawyer', '12,100', '$19.96'],
+            ['federal criminal defense attorney', '6,600', '$23.06'],
+            ['sex crimes lawyer', '6,600', '$24.18'],
+            ['assault lawyer', '6,600', '$23.80'],
+            ['expungement lawyer', '5,400', '$7.66'],
+            ['theft lawyer', '2,900', '$14.31'],
+            ['drug lawyer', '2,900', '$14.19'],
+            ['how much does a criminal lawyer cost', '720', '$5.11'],
+            ['do i need a lawyer for a dui', '140', '$16.31'],
+        ],
+        'note': 'Semrush Keyword Overview, US database, read 9 December 2026. Figures are estimates and change month to month.',
+    },
     'criminal-lead-sources': {
         'caption': 'Criminal defense lead sources compared',
         'head': ['Source', 'Cost', 'Speed', 'Is the lead shared?', 'Who owns it'],

@@ -1,4 +1,43 @@
 {
+ "geo-for-law-firms": {
+  "links": [
+   {
+    "text": "GEO can boost visibility by up to 40% in generative engine responses",
+    "url": "https://arxiv.org/abs/2311.09735",
+    "title": "Aggarwal et al., GEO: Generative Engine Optimization (arXiv, 2023)"
+   },
+   {
+    "text": "about half of U.S. adults now use AI chatbots",
+    "url": "https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026/",
+    "title": "Pew Research Center: Americans and AI (2026)"
+   },
+   {
+    "text": "clicked on a traditional search result link in 8% of all visits",
+    "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+    "title": "Pew Research Center: Google users are less likely to click on links when an AI summary appears in the results"
+   },
+   {
+    "text": "28% of consumers were directed by their AI to contact a lawyer",
+    "url": "https://www.clio.com/resources/legal-trends/read-online/",
+    "title": "Clio: 2025 Legal Trends Report (read online)"
+   },
+   {
+    "text": "optimizing for generative AI search is optimizing for the search experience, and thus still SEO",
+    "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+    "title": "Google Search Central: Optimizing your website for generative AI features on Google Search"
+   },
+   {
+    "text": "OAI-SearchBot is used to surface websites in search results",
+    "url": "https://developers.openai.com/api/docs/bots",
+    "title": "OpenAI: Overview of OpenAI crawlers"
+   },
+   {
+    "text": "40% of consumers trust AI platforms to provide business recommendations",
+    "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+    "title": "BrightLocal: Local Consumer Review Survey"
+   }
+  ]
+ },
  "landing-pages-for-divorce-lawyers": {
   "links": [
    {

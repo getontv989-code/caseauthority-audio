@@ -25,7 +25,9 @@ NICHE = {'pi': 'personal injury', 'criminal': 'criminal defense', 'divorce': 'fa
 PHONE_T, PHONE = '+18382058892', '(838) 205-8892'
 MARK = 'data-ca-cta'
 # slug -> index of the section the single in-article audit CTA goes before
-SINGLE = {'technical-seo-for-personal-injury-law-firms': 4, 'call-tracking-for-criminal-defense-lawyers': 4,
+SINGLE = {'in-house-marketing-vs-agency-for-law-firms': 4, 'law-firm-marketing-statistics': 5,
+          'geo-for-law-firms': 4, 'small-law-firm-marketing': 4,
+          'technical-seo-for-personal-injury-law-firms': 4, 'call-tracking-for-criminal-defense-lawyers': 4,
           'landing-pages-for-divorce-lawyers': 3, 'local-citations-for-estate-planning-attorneys': 4,
           'personal-injury-keywords': 4, 'video-marketing-for-criminal-defense-lawyers': 4,
           'google-reviews-for-divorce-lawyers': 4, 'marketing-to-seniors-for-estate-planning-attorneys': 4,

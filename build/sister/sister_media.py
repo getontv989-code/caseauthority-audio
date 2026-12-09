@@ -12,6 +12,26 @@ G, K, S = '#CEAA32', '#0E0E0F', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 SISTER_SPECS = {
 'criminal': {
+'law-firm-marketing-statistics': {
+  'title': 'Marketing Statistics in 60 Seconds',
+  'sub': 'Six numbers every defense firm should know, each with its source and year.',
+  'bubble': 'Here is what the numbers say.',
+  'scenes': [
+    {'label': 'Number 1: Search', 'h': 'Referrals, Then the Internet', 'p': 'Most people still ask for a referral, and more than half would also go online (Clio, 2025).',
+     'v': {'kind': 'search', 'q': 'criminal defense attorney near me', 'results': [('Your Firm Page', True), ('Legal Directory', False), ('Rival Defense Firm', False)]}},
+    {'label': 'Number 2: Reviews', 'h': 'Nearly Everyone Reads Them', 'p': '97 in 100 people read reviews for local businesses (BrightLocal, 2026).',
+     'v': {'kind': 'stars', 'tag': 'BrightLocal 2026 survey', 'reviews': ['Answered my call at night.', 'Explained every step clearly.']}},
+    {'label': 'Number 3: AI Tools', 'h': 'Half of Adults Use AI Chatbots', 'p': 'And about four in ten use them to look things up (Pew, 2026).',
+     'v': {'kind': 'chat', 'title': 'What a family asks', 'q': 'what happens after a dui arrest', 'a': 'A short answer, a few sources, and advice to speak to a defense lawyer.'}},
+    {'label': 'Number 4: Fewer Clicks', 'h': 'AI Summaries Cut Clicks', 'p': 'Clicks on results fell from 15 to 8 in 100 visits when a summary showed (Pew, 2025).',
+     'v': {'kind': 'sources', 'title': 'Visits with a result click', 'items': [('No AI summary', 15), ('With AI summary', 8)], 'tag': 'Pew Research 2025'}},
+    {'label': 'Number 5: Phones', 'h': '91 in 100 Adults Own a Smartphone', 'p': 'Urgent searches often start on a phone, late at night (Pew, 2026).',
+     'v': {'kind': 'phone', 'title': 'Your DUI page', 'rows': ['Loads fast on mobile', 'Clear next step', 'Tap to call']}},
+    {'label': 'Number 6: Demand', 'h': 'DUI Searches Are Huge', 'p': 'Semrush estimates about 450,000 US searches a month for dui lawyer (Dec 2026).',
+     'v': {'kind': 'split', 'title': 'Monthly searches, two terms', 'parts': [('dui lawyer', 45, G), ('criminal defense attorney', 9, K)], 'tag': 'Semrush estimates, Dec 2026'}},
+  ],
+  'cta': CTA('What Do the Numbers Look Like for Your Firm?', 'Get a free audit of your search, reviews and local visibility.'),
+},
 'call-tracking-for-criminal-defense-lawyers': {
   'title': 'Defense Call Tracking in 60 Seconds',
   'sub': 'Follow one late-night call from the search to the signed case.',
@@ -436,6 +456,24 @@ SISTER_SPECS = {
 },
 },
 'divorce': {
+'geo-for-law-firms': {
+  'title': 'GEO for Law Firms in 60 Seconds',
+  'sub': 'How a family law firm becomes a source that AI answers can trust.',
+  'bubble': 'Here is how AI answers pick their sources.',
+  'scenes': [
+    {'label': 'The Question', 'h': 'A Parent Asks an AI Tool', 'p': 'Late at night, in plain words, about custody and a move.',
+     'v': {'kind': 'chat', 'title': 'What she asks', 'q': 'can my ex move out of state with our kids', 'a': 'A short answer drawn from clear family law pages, with links.'}},
+    {'label': 'The Foundation', 'h': 'GEO Starts With SEO', 'p': 'Pages must be indexed and readable before any AI can use them.',
+     'v': {'kind': 'checklist', 'title': 'Your custody page', 'items': ['Indexed in Google', 'Fast on a phone', 'Direct answer first', 'Named attorney author']}},
+    {'label': 'The Answer Block', 'h': 'Lead With the Answer', 'p': 'One or two plain sentences, then the detail. That is the AEO habit.',
+     'v': {'kind': 'pages', 'pages': [('Custody page', 'Answer first'), ('Divorce timeline', 'State rules'), ('Fees page', 'Plain terms')]}},
+    {'label': 'The Reputation', 'h': 'What Others Say About You', 'p': 'Reviews and listings tell AI tools who you are and what you handle.',
+     'v': {'kind': 'stars', 'tag': 'Signals AI can see', 'reviews': ['Kind and clear during a hard time.', 'Explained custody options simply.']}},
+    {'label': 'The Check', 'h': 'Ask the AI Every Month', 'p': 'Note whether your firm appears and whether the details are right.',
+     'v': {'kind': 'timeline', 'title': 'A simple monthly check', 'points': [('Week 1', 'Ask 10 client questions', 30), ('Week 2', 'Fix wrong details', 65), ('Week 4', 'Update key pages', 100)], 'tag': 'Illustrative routine'}},
+  ],
+  'cta': CTA('Is Your Firm Showing Up in AI Answers?', 'Get a free audit of your family law pages and local presence.'),
+},
 'landing-pages-for-divorce-lawyers': {
   'title': 'Divorce Landing Pages in 60 Seconds',
   'sub': 'One parent, one search and the page that earns the call.',
@@ -862,6 +900,20 @@ SISTER_SPECS = {
 },
 },
 'estate': {
+'small-law-firm-marketing': {
+  'title': 'Small Firm Marketing in 60 Seconds',
+  'sub': 'Three habits that bring estate planning clients without a big budget.',
+  'bubble': 'Here is where a small firm should spend its time.',
+  'scenes': [
+    {'label': 'Habit 1: Referrals', 'h': 'Keep Your Referrers Close', 'p': 'Advisors, accountants and past clients send most small-firm work.',
+     'v': {'kind': 'split', 'title': 'Where new clients came from', 'parts': [('Referrals', 6, G), ('Google search and map', 3, K), ('Other', 1, S)], 'tag': 'Illustrative example'}},
+    {'label': 'Habit 2: The Second Look', 'h': 'Families Check You Online', 'p': 'A full Google profile, real reviews and one clear page per service.',
+     'v': {'kind': 'map', 'names': ['Your Firm', 'Hometown Estate Law', 'Valley Trust Attorneys']}},
+    {'label': 'Habit 3: The Weekly Block', 'h': 'Three Hours, Same Jobs', 'p': 'Ask for reviews, call one referrer, answer one question online.',
+     'v': {'kind': 'checklist', 'title': 'This week', 'items': ['Ask new clients for reviews', 'Call one referral partner', 'Update one service page', 'Log every new lead source']}},
+  ],
+  'cta': CTA('Where Should Your Firm Focus First?', 'Get a free audit of your listings, pages and search visibility.'),
+},
 'local-citations-for-estate-planning-attorneys': {
   'title': 'Local Citations in 60 Seconds',
   'sub': 'Six steps to get your firm listed right everywhere families look.',

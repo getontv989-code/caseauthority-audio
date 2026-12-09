@@ -1,4 +1,48 @@
 {
+ "law-firm-marketing-statistics": {
+  "links": [
+   {
+    "text": "70% say they had an easy time finding and hiring one",
+    "url": "https://www.clio.com/resources/legal-trends/read-online/",
+    "title": "Clio: 2025 Legal Trends Report (read online)"
+   },
+   {
+    "text": "59% of solo and small firms report that referrals are their highest source of leads",
+    "url": "https://clio.com/blog/solo-small-law-firms-highlights-2025-legal-trends",
+    "title": "Clio blog: Solo and small law firm highlights from the 2025 Legal Trends Report"
+   },
+   {
+    "text": "97% of consumers read reviews for local businesses",
+    "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+    "title": "BrightLocal: Local Consumer Review Survey"
+   },
+   {
+    "text": "about half of U.S. adults now use AI chatbots",
+    "url": "https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026/",
+    "title": "Pew Research Center: Americans and AI (2026)"
+   },
+   {
+    "text": "18% of all the Google searches in its study generated an AI summary",
+    "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+    "title": "Pew Research Center: Google users are less likely to click on links when an AI summary appears in the results"
+   },
+   {
+    "text": "about nine-in-ten (91%) U.S. adults own a smartphone",
+    "url": "https://www.pewresearch.org/internet/fact-sheet/mobile/",
+    "title": "Pew Research Center: Mobile Fact Sheet (2026)"
+   },
+   {
+    "text": "an estimated 413,991 arrests for violent crime offenses",
+    "url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+    "title": "FBI Uniform Crime Reporting: Summary of Reported Crimes in the Nation, 2025 (released August 2026)"
+   },
+   {
+    "text": "GEO can boost visibility by up to 40% in generative engine responses",
+    "url": "https://arxiv.org/abs/2311.09735",
+    "title": "Aggarwal et al., GEO: Generative Engine Optimization (arXiv, 2023)"
+   }
+  ]
+ },
  "call-tracking-for-criminal-defense-lawyers": {
   "links": [
    {

@@ -454,6 +454,22 @@ G, K, B, S = '#CEAA32', '#0E0E0F', '#a8842a', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 
 SPECS = {
+'in-house-marketing-vs-agency-for-law-firms': {
+  'title': 'In-House or Agency in 60 Seconds',
+  'sub': 'Four questions that tell an injury firm who should run its marketing.',
+  'bubble': 'Here is how to pick the right setup.',
+  'scenes': [
+    {'label': 'Question 1: The Work', 'h': 'What Needs Doing Each Month?', 'p': 'Search, reviews, content, ads and tracking are five different skills.',
+     'v': {'kind': 'checklist', 'title': 'Monthly marketing work', 'items': ['Website SEO', 'Map listing and reviews', 'Helpful content', 'Call and case tracking']}},
+    {'label': 'Question 2: The Skills', 'h': 'Can One Hire Do It All?', 'p': 'Rarely. A team brings range, an employee brings closeness.',
+     'v': {'kind': 'compare', 'cols': ['In-house hire', 'Agency team'], 'rows': [('Knows the firm closely', (True, False)), ('Several specialists', (False, True)), ('Tools already paid for', (False, True))]}},
+    {'label': 'Question 3: The Mix', 'h': 'Many Firms Use Both', 'p': 'One owner inside the firm, specialists outside.',
+     'v': {'kind': 'split', 'title': 'A common hybrid split', 'parts': [('In-house lead: plan, reviews, intake', 4, G), ('Agency: SEO, content, reporting', 6, K)], 'tag': 'Illustrative example'}},
+    {'label': 'Question 4: The Proof', 'h': 'Judge It by Signed Cases', 'p': 'Whoever does the work, measure calls and cases, not just traffic.',
+     'v': {'kind': 'shrink', 'title': 'What to measure', 'keep': ['Qualified calls', 'Consultations', 'Signed cases'], 'tag': 'The numbers that count', 'later': 'Posts, likes and traffic'}},
+  ],
+  'cta': CTA('Not Sure What Your Marketing Needs?', 'Get a free audit of how your injury firm shows up on Google today.'),
+},
 'technical-seo-for-personal-injury-law-firms': {
   'title': 'Technical SEO for Injury Firms in 60 Seconds',
   'sub': 'Five checks that decide whether Google can rank your practice pages at all.',

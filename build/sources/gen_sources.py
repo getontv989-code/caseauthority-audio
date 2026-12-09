@@ -110,6 +110,14 @@ S = {
  'FCCREC': ('https://www.fcc.gov/consumers/guides/recording-telephone-conversations', 'Federal Communications Commission: Recording Telephone Conversations'),
  'LPX': ('https://support.google.com/google-ads/answer/2404197?hl=en', 'Google Ads Help: About Quality Score for Search campaigns'),
 
+ 'CLIO25': ('https://www.clio.com/resources/legal-trends/read-online/', 'Clio: 2025 Legal Trends Report (read online)'),
+ 'CLIOSS': ('https://clio.com/blog/solo-small-law-firms-highlights-2025-legal-trends', 'Clio blog: Solo and small law firm highlights from the 2025 Legal Trends Report'),
+ 'PEWAI26': ('https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026/', 'Pew Research Center: Americans and AI (2026)'),
+ 'FBI25': ('https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf', 'FBI Uniform Crime Reporting: Summary of Reported Crimes in the Nation, 2025 (released August 2026)'),
+ 'GEOPAPER': ('https://arxiv.org/abs/2311.09735', 'Aggarwal et al., GEO: Generative Engine Optimization (arXiv, 2023)'),
+ 'GAIOPT': ('https://developers.google.com/search/docs/fundamentals/ai-optimization-guide', 'Google Search Central: Optimizing your website for generative AI features on Google Search'),
+ 'OAIBOTS2': ('https://developers.openai.com/api/docs/bots', 'OpenAI: Overview of OpenAI crawlers'),
+ 'BLSMKT': ('https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm', 'U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Advertising, Promotions, and Marketing Managers'),
 }
 
 SCREENED = ('Google Screened badge', 'Google Verified badge')
@@ -121,6 +129,11 @@ def L(text, key):
 
 
 PI = {
+ 'in-house-marketing-vs-agency-for-law-firms': {
+  'links': [L('the median annual wage for marketing managers was $166,790 in May 2025', 'BLSMKT'),
+            L('sometimes hiring a professional can be helpful', 'DOINEED'),
+            L('more than half would also turn to the internet', 'CLIO25'),
+            L('97% of consumers read reviews for local businesses', 'BRIGHTLOCAL')]},
  'technical-seo-for-personal-injury-law-firms': {
   'links': [L('the URL Inspection tool provides information about', 'URLINSP'),
             L('A robots.txt file tells search engine crawlers which URLs the crawler can access on your site', 'ROBOTS'),
@@ -306,6 +319,15 @@ PI = {
 }
 
 CRIMINAL = {
+ 'law-firm-marketing-statistics': {
+  'links': [L('70% say they had an easy time finding and hiring one', 'CLIO25'),
+            L('59% of solo and small firms report that referrals are their highest source of leads', 'CLIOSS'),
+            L('97% of consumers read reviews for local businesses', 'BRIGHTLOCAL'),
+            L('about half of U.S. adults now use AI chatbots', 'PEWAI26'),
+            L('18% of all the Google searches in its study generated an AI summary', 'PEWAI'),
+            L('about nine-in-ten (91%) U.S. adults own a smartphone', 'PEWMOB'),
+            L('an estimated 413,991 arrests for violent crime offenses', 'FBI25'),
+            L('GEO can boost visibility by up to 40% in generative engine responses', 'GEOPAPER')]},
  'call-tracking-for-criminal-defense-lawyers': {
   'links': [L('2024 Legal Trends Report', 'CLIOG'),
             L('use phone call conversion tracking to help you understand how effectively your ads lead to phone calls from your website', 'GCALLCONV'),
@@ -422,6 +444,14 @@ CRIMINAL = {
 }
 
 DIVORCE = {
+ 'geo-for-law-firms': {
+  'links': [L('GEO can boost visibility by up to 40% in generative engine responses', 'GEOPAPER'),
+            L('about half of U.S. adults now use AI chatbots', 'PEWAI26'),
+            L('clicked on a traditional search result link in 8% of all visits', 'PEWAI'),
+            L('28% of consumers were directed by their AI to contact a lawyer', 'CLIO25'),
+            L('optimizing for generative AI search is optimizing for the search experience, and thus still SEO', 'GAIOPT'),
+            L('OAI-SearchBot is used to surface websites in search results', 'OAIBOTS2'),
+            L('40% of consumers trust AI platforms to provide business recommendations', 'BRIGHTLOCAL')]},
  'landing-pages-for-divorce-lawyers': {
   'links': [L('how relevant and useful your landing page is to people who click your ad', 'LPX'),
             L('2024 Legal Trends Report', 'CLIOG'),
@@ -543,6 +573,11 @@ DIVORCE = {
 
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
+ 'small-law-firm-marketing': {
+  'links': [L('59% of solo and small firms report that referrals are their highest source of leads', 'CLIOSS'),
+            L('more than half would also turn to the internet', 'CLIO25'),
+            L('local results are mainly based on relevance, distance, and popularity', 'GLR'),
+            L('fewer than 20 reviews', 'BRIGHTLOCAL')]},
  'local-citations-for-estate-planning-attorneys': {
   'links': [L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
             L('Location data, NAP consistency, citation volume, etc.', 'WHITESPARK'),
