@@ -3,7 +3,7 @@
 # Any failure exits 1, so the build fails and nothing goes live.
 import hashlib, json, os, sys, time, urllib.request
 man = json.load(open('audio/manifest.json'))
-PATCHES = {'audio_patch.py': '5d554d6f70574bb34021f19927023b5348d9ce54', 'explainer_patch.py': 'a0cf42a84a8bbcb6f23b89b6d15028acc17f279b'}
+PATCHES = {'audio_patch.py': '5d554d6f70574bb34021f19927023b5348d9ce54', 'explainer_patch.py': '12572d472c00f451c8c99721f7d4b640711c9f07'}
 any_a = next(iter(man.values()))
 def get(name, sha1):
     url = 'https://raw.githubusercontent.com/%s/%s/%s' % (any_a['repo'], any_a['commit'], name)
