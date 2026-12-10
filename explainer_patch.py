@@ -454,6 +454,24 @@ G, K, B, S = '#CEAA32', '#0E0E0F', '#a8842a', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 
 SPECS = {
+'how-to-vet-a-law-firm-marketing-agency': {
+  'title': 'Vetting an Agency in 60 Seconds',
+  'sub': 'Five checks an injury firm can run before it signs anything.',
+  'bubble': 'Here is what to check before you sign.',
+  'scenes': [
+    {'label': 'Check 1: Proof', 'h': 'Ask for Firms Like Yours', 'p': 'Case studies and references from injury firms in similar markets.',
+     'v': {'kind': 'checklist', 'title': 'Proof to ask for', 'items': ['Injury firm case studies', 'Two references you call', 'Calls and cases, not just traffic']}},
+    {'label': 'Check 2: Measurement', 'h': 'Count Signed Cases', 'p': 'A good report links marketing to calls, consultations and new clients.',
+     'v': {'kind': 'shrink', 'title': 'What the report should show', 'keep': ['Qualified calls', 'Consultations', 'Signed cases'], 'tag': 'The numbers that matter', 'later': 'Impressions and likes'}},
+    {'label': 'Check 3: Ownership', 'h': 'Your Name on Every Account', 'p': 'Domain, website, Google profiles and ad accounts belong to the firm.',
+     'v': {'kind': 'compare', 'cols': ['Firm owns it', 'Agency holds it'], 'rows': [('Easy to change agencies', (True, False)), ('Full history kept', (True, False)), ('You see the ad spend', (True, False))]}},
+    {'label': 'Check 4: The Contract', 'h': 'Read It Before You Sign', 'p': 'Clear term, named deliverables and ad spend kept apart from the fee.',
+     'v': {'kind': 'pages', 'pages': [('Term and notice', 'Written plainly'), ('Deliverables', 'Named, not vague'), ('Fees', 'Ad spend separate')]}},
+    {'label': 'Check 5: Red Flags', 'h': 'Walk Away From Promises', 'p': 'Nobody can promise page one. Fake reviews and bought links are risks.',
+     'v': {'kind': 'stars', 'tag': 'Real reviews only', 'reviews': ['They returned my call the same day.', 'Explained my claim in simple terms.']}},
+  ],
+  'cta': CTA('Want a Second Opinion First?', 'Get a free audit of how your injury firm shows up on Google today.'),
+},
 'in-house-marketing-vs-agency-for-law-firms': {
   'title': 'In-House or Agency in 60 Seconds',
   'sub': 'Four questions that tell an injury firm who should run its marketing.',

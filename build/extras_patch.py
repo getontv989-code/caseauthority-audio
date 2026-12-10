@@ -17,6 +17,67 @@ AUDIT_SLUGS = {'workers-comp-lawyer-marketing', 'criminal-defense-leads'}
 MARK = 'data-ca-extras'
 
 TABLES = {
+    'pi-vet-questions': {
+        'caption': 'Questions to ask a law firm marketing agency before you sign',
+        'head': ['Question', 'A reassuring answer', 'A reason to pause'],
+        'rows': [
+            ['Which injury firms do you work with now, and where?', 'Named case types and markets, with references you can call', 'Vague talk about law firms in general'],
+            ['What will you do in the first 90 days?', 'A specific plan built from your site and market', 'A standard package that could fit any firm'],
+            ['How will you measure success?', 'Calls, consultations and signed cases, against a baseline', 'Rankings, traffic and impressions only'],
+            ['Who will own the domain, website and Google accounts?', 'Your firm owns them and adds the agency as a user', 'The agency holds them in its own name'],
+            ['How do you earn links and reviews?', 'Genuine mentions and asking real clients', 'Bulk links, paid reviews or written reviews'],
+            ['Can you guarantee page one?', 'No, and here is what we can commit to', 'Yes, by a set date'],
+        ],
+        'note': 'General guidance for illustration. Every agency and contract is different.',
+    },
+    'criminal-seo-pricing': {
+        'caption': 'How SEO providers price their work (Ahrefs survey of 439 providers, updated August 2024)',
+        'head': ['Pricing model', 'Share of providers using it', 'What the survey found'],
+        'rows': [
+            ['Monthly retainer', '78.2%', 'Most popular: $501 to $1,000 a month. Agencies averaged $3,209 a month'],
+            ['Hourly', '34.8%', 'Most popular: $75 to $100 an hour'],
+            ['Per project', '48.9%', 'Most popular: $2,501 to $5,000 per project'],
+            ['Local SEO (any model)', 'Not stated', 'Averaged $1,557 a month'],
+        ],
+        'note': 'Ahrefs survey of SEO providers across all industries, not law firms alone. Averages were calculated from price bands, so treat them as estimates. Many providers use more than one model.',
+    },
+    'criminal-click-costs': {
+        'caption': 'Average cost per click for common criminal defense searches, US (Semrush, read 9 December 2026)',
+        'head': ['Search term', 'Est. monthly US searches', 'Avg. cost per click (USD)'],
+        'rows': [
+            ['dui lawyer', '450,000', '$38.83'],
+            ['dui attorney', '22,200', '$38.39'],
+            ['criminal defense attorney', '90,500', '$20.12'],
+            ['criminal defense attorney near me', '22,200', '$17.00'],
+            ['expungement lawyer', '5,400', '$7.66'],
+        ],
+        'note': 'Semrush Keyword Overview, US database, read 9 December 2026. Estimates that change month to month and vary by city.',
+    },
+    'divorce-website-costs': {
+        'caption': 'Published cost estimates for attorney websites (Clio, September 2024)',
+        'head': ['Route', 'Estimated cost', 'What you are paying for'],
+        'rows': [
+            ['Do-it-yourself website builder', '$15 to $100+ a month', 'The platform and hosting. You supply the time, writing and setup'],
+            ['Freelance web designer', '$1,000 to $5,000+', 'One person to design and build the site'],
+            ['Professional web design agency', '$5,000 to $20,000+', 'A team for design, build and often writing and search'],
+            ['Fully custom design', '$3,000 to $20,000+', 'Unique layouts and features built for your firm'],
+            ['Hosting and domain after launch', 'A few dollars to $250 a month, plus about $20 a year for the domain', 'Keeping the site online under your own name'],
+        ],
+        'note': 'Clio, How Much Are Attorney Websites? (2024). Estimates for attorney websites in general, not quotes. Prices vary by provider and may have changed.',
+    },
+    'estate-budget-channels': {
+        'caption': 'Common marketing channels for estate planning firms compared',
+        'head': ['Channel', 'Main cost', 'What it buys'],
+        'rows': [
+            ['Google Business Profile', 'Free to create. Your time', 'Visibility on Google Maps and in local results'],
+            ['Website and SEO', 'Build cost plus ongoing work', 'Being found when families search for wills, trusts and probate help'],
+            ['Helpful content', 'Writing and attorney review time', 'Answers that keep your name in front of people for months'],
+            ['Referral partners', 'Time, meals and events', 'Introductions from advisors, accountants and past clients'],
+            ['Seminars and webinars', 'Venue, invitations and preparation', 'Direct contact with people ready to plan'],
+            ['Google Ads', 'A daily budget you set, paid per click', 'Visibility now, which stops when spending stops'],
+        ],
+        'note': 'General comparison for illustration. Costs and results vary by firm and market.',
+    },
     'pi-inhouse-agency': {
         'caption': 'In-house, agency and hybrid marketing compared',
         'head': ['', 'In-house team', 'Agency', 'Hybrid'],

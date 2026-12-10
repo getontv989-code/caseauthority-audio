@@ -12,6 +12,22 @@ G, K, S = '#CEAA32', '#0E0E0F', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 SISTER_SPECS = {
 'criminal': {
+'how-much-does-seo-cost-for-criminal-defense-lawyers': {
+  'title': 'Defense SEO Costs in 60 Seconds',
+  'sub': 'What SEO usually costs, and what moves the price for a defense firm.',
+  'bubble': 'Here is what drives the price.',
+  'scenes': [
+    {'label': 'Part 1: How It Is Sold', 'h': 'Most SEO Is a Monthly Fee', 'p': 'Retainers are the most common model. Hourly and project fees suit one-off jobs.',
+     'v': {'kind': 'split', 'title': 'Common pricing models', 'parts': [('Monthly retainer', 6, G), ('Per project', 3, K), ('Hourly', 2, S)], 'tag': 'Illustrative mix'}},
+    {'label': 'Part 2: The Competition', 'h': 'DUI Clicks Cost Close to $39', 'p': 'High ad prices show how many firms want the same searches (Semrush, Dec 2026).',
+     'v': {'kind': 'sources', 'title': 'Average cost per ad click', 'items': [('dui lawyer $38.83', 95), ('criminal defense attorney $20.12', 49), ('expungement lawyer $7.66', 19)], 'tag': 'Semrush estimates, US'}},
+    {'label': 'Part 3: The Scope', 'h': 'Your Market Sets the Price', 'p': 'City size, charge types and the state of your site decide the work.',
+     'v': {'kind': 'checklist', 'title': 'What drives the cost', 'items': ['Size of your city', 'Charges you handle', 'Number of offices', 'Condition of your site']}},
+    {'label': 'Part 4: The Budget', 'h': 'Start From a Signed Case', 'p': 'Decide what one new client is worth, then work back to a monthly budget.',
+     'v': {'kind': 'timeline', 'title': 'Judging SEO over time', 'points': [('Months 1 to 3', 'Fix site and listings', 30), ('Months 3 to 6', 'Smaller searches move', 65), ('Later', 'Bigger charge terms', 100)], 'tag': 'Illustrative pattern'}},
+  ],
+  'cta': CTA('What Would SEO Take in Your Market?', 'Get a free audit of your defense firm on Google today.'),
+},
 'law-firm-marketing-statistics': {
   'title': 'Marketing Statistics in 60 Seconds',
   'sub': 'Six numbers every defense firm should know, each with its source and year.',
@@ -456,6 +472,26 @@ SISTER_SPECS = {
 },
 },
 'divorce': {
+'how-much-does-a-family-law-firm-website-cost': {
+  'title': 'Family Law Website Costs in 60 Seconds',
+  'sub': 'What a family law site costs to build and run, and what changes the price.',
+  'bubble': 'Here is where the money goes.',
+  'scenes': [
+    {'label': 'Option 1: Do It Yourself', 'h': 'Cheap in Cash, Costly in Time', 'p': 'A website builder costs a monthly fee. You write and build every page.',
+     'v': {'kind': 'checklist', 'title': 'What you still do yourself', 'items': ['Write every page', 'Set up forms', 'Keep it updated']}},
+    {'label': 'Option 2: Hire Help', 'h': 'Freelancer or Agency', 'p': 'A freelancer costs less. An agency brings design, writing and search together.',
+     'v': {'kind': 'compare', 'cols': ['Freelancer', 'Agency'], 'rows': [('Lower build price', (True, False)), ('Several specialists', (False, True)), ('Search work included', (False, True))]}},
+    {'label': 'The Pages', 'h': 'Each Page Adds Cost and Reach', 'p': 'Custody, support, mediation and each area you serve deserve their own page.',
+     'v': {'kind': 'pages', 'pages': [('Child custody', 'Answer first'), ('Mediation', 'How it works'), ('Your county', 'Local details')]}},
+    {'label': 'After Launch', 'h': 'Running Costs Keep Going', 'p': 'Hosting, the domain, updates and any paid tools come every year.',
+     'v': {'kind': 'split', 'title': 'Yearly running costs', 'parts': [('Hosting', 4, G), ('Maintenance', 4, K), ('Domain and tools', 2, S)], 'tag': 'Illustrative split'}},
+    {'label': 'The Phone Test', 'h': 'Fast, Clear, Easy to Call', 'p': 'Many parents search late at night on a phone. Test it on yours.',
+     'v': {'kind': 'phone', 'title': 'Your custody page', 'rows': ['Loads quickly', 'Works for everyone', 'Tap to call']}},
+    {'label': 'Being Found', 'h': 'A Site Has to Show Up', 'p': 'Design and search are separate jobs. Ask what search work is included.',
+     'v': {'kind': 'search', 'q': 'child custody lawyer near me', 'results': [('Your Firm', True), ('Directory Listing', False), ('Other Family Firm', False)]}},
+  ],
+  'cta': CTA('Is Your Website Bringing in Calls?', 'Get a free audit of your family law website and local presence.'),
+},
 'geo-for-law-firms': {
   'title': 'GEO for Law Firms in 60 Seconds',
   'sub': 'How a family law firm becomes a source that AI answers can trust.',
@@ -900,6 +936,20 @@ SISTER_SPECS = {
 },
 },
 'estate': {
+'estate-planning-law-firm-marketing-budget': {
+  'title': 'Your Marketing Budget in 60 Seconds',
+  'sub': 'A simple way for an estate planning firm to set and test its number.',
+  'bubble': 'Here is how to set a budget you can defend.',
+  'scenes': [
+    {'label': 'Step 1: The Benchmark', 'h': 'Businesses Spend 5% to 9%', 'p': 'Survey averages for general businesses, not law firms alone.',
+     'v': {'kind': 'sources', 'title': 'Marketing as a share of revenue', 'items': [('Average 8.96%', 90), ('Median 5%', 50)], 'tag': 'The CMO Survey 2026'}},
+    {'label': 'Step 2: The Split', 'h': 'Mostly What Works', 'p': 'Keep most of it on proven channels and test a little each quarter.',
+     'v': {'kind': 'split', 'title': 'A 70/20/10 split', 'parts': [('Proven channels', 7, G), ('Promising', 2, K), ('Tests', 1, S)], 'tag': 'Rule of thumb'}},
+    {'label': 'Step 3: The Check', 'h': 'Track Every New Client', 'p': 'Note where each matter came from, then move money to what works.',
+     'v': {'kind': 'checklist', 'title': 'Each quarter', 'items': ['Ask how they found you', 'Add up spend per channel', 'Cost per new client', 'Move the money']}},
+  ],
+  'cta': CTA('Not Sure Where Your Budget Should Go?', 'Get a free audit of your estate planning firm on Google.'),
+},
 'small-law-firm-marketing': {
   'title': 'Small Firm Marketing in 60 Seconds',
   'sub': 'Three habits that bring estate planning clients without a big budget.',

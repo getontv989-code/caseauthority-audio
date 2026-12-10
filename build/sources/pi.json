@@ -1,4 +1,33 @@
 {
+ "how-to-vet-a-law-firm-marketing-agency": {
+  "links": [
+   {
+    "text": "only grant read access to Search Console",
+    "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo",
+    "title": "Google Search Central: Do you need an SEO?"
+   },
+   {
+    "text": "final rule banning fake reviews and testimonials",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+    "title": "Federal Trade Commission: FTC announces final rule banning fake reviews and testimonials (14 August 2024)"
+   },
+   {
+    "text": "add owners and managers to a Business Profile",
+    "url": "https://support.google.com/business/answer/3403100?hl=en",
+    "title": "Google Business Profile Help: Manage your Business Profile owners and managers"
+   },
+   {
+    "text": "add users to Google Analytics",
+    "url": "https://support.google.com/analytics/answer/9305788?hl=en",
+    "title": "Google Analytics Help: Add, edit, and delete Analytics users and user groups"
+   },
+   {
+    "text": "97% of consumers read reviews for local businesses",
+    "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+    "title": "BrightLocal: Local Consumer Review Survey"
+   }
+  ]
+ },
  "in-house-marketing-vs-agency-for-law-firms": {
   "links": [
    {

@@ -14,7 +14,10 @@ SLUGS = ['personal-injury-keywords', 'video-marketing-for-criminal-defense-lawye
          'landing-pages-for-divorce-lawyers', 'local-citations-for-estate-planning-attorneys',
          # 2026-12-09 posts
          'in-house-marketing-vs-agency-for-law-firms', 'law-firm-marketing-statistics',
-         'geo-for-law-firms', 'small-law-firm-marketing']
+         'geo-for-law-firms', 'small-law-firm-marketing',
+         # 2026-12-10 posts
+         'how-to-vet-a-law-firm-marketing-agency', 'how-much-does-seo-cost-for-criminal-defense-lawyers',
+         'how-much-does-a-family-law-firm-website-cost', 'estate-planning-law-firm-marketing-budget']
 OLD_BIO = 'Armash Peer writes the CaseAuthority guides on SEO and marketing for law firms. '
 NEW_BIO = ('Armash Peer is the founder of CaseAuthority, an SEO agency for law firms, '
            'and writes its guides on SEO and marketing. ')
@@ -67,8 +70,8 @@ for f in sorted(ROOT.rglob('*.html')):
     f.write_text(s, encoding='utf-8')
     done += 1
 
-if done != 3:
-    bad.append('expected 3 target pages (12-04 + 12-07 + 12-09 post), patched %d' % done)
+if done != 4:
+    bad.append('expected 4 target pages (12-04 + 12-07 + 12-09 + 12-10 post), patched %d' % done)
 if bad:
     print('fix1204_patch FAILED:\n' + '\n'.join(bad))
     sys.exit(1)

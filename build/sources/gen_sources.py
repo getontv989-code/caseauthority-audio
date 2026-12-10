@@ -110,6 +110,17 @@ S = {
  'FCCREC': ('https://www.fcc.gov/consumers/guides/recording-telephone-conversations', 'Federal Communications Commission: Recording Telephone Conversations'),
  'LPX': ('https://support.google.com/google-ads/answer/2404197?hl=en', 'Google Ads Help: About Quality Score for Search campaigns'),
 
+ 'AHREFSPRICE': ('https://ahrefs.com/blog/seo-pricing/', 'Ahrefs: SEO Pricing, How Much Does SEO Cost? 439 People Polled (updated August 2024)'),
+ 'GADCPC': ('https://support.google.com/google-ads/answer/6297?hl=en', 'Google Ads Help: Actual cost-per-click (CPC), definition'),
+ 'FTCFAKE': ('https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials', 'Federal Trade Commission: FTC announces final rule banning fake reviews and testimonials (14 August 2024)'),
+ 'CLIOWEB': ('https://www.clio.com/blog/how-much-are-attorney-websites/', 'Clio: How Much Are Attorney Websites? A Guide to Budgeting and Value (September 2024)'),
+ 'BLSWEB': ('https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm', 'U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Web Developers and Digital Designers'),
+ 'ADAWEB': ('https://www.ada.gov/resources/web-guidance/', 'U.S. Department of Justice, ADA.gov: Guidance on Web Accessibility and the ADA'),
+ 'GBPFREE': ('https://www.google.com/business/', 'Google Business Profile: Stand out on Google with a free Business Profile'),
+ 'CMOS26': ('https://cmosurvey.org/wp-content/uploads/2026/03/The_CMO_Survey-Topline_Report-2026.pdf', 'The CMO Survey: Topline Report, 2026'),
+ 'GARTNER25': ('https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue', 'Gartner: 2025 CMO Spend Survey reveals marketing budgets have flatlined at 7.7% of overall company revenue'),
+ 'CLIOBUD': ('https://www.clio.com/blog/marketing-budget-for-small-law-firm/', 'Clio blog: How to Create a Marketing Budget for Small Law Firms (2022)'),
+ 'ADSBUDGET': ('https://support.google.com/google-ads/answer/6385083?hl=en', 'Google Ads Help: About average daily budgets'),
  'CLIO25': ('https://www.clio.com/resources/legal-trends/read-online/', 'Clio: 2025 Legal Trends Report (read online)'),
  'CLIOSS': ('https://clio.com/blog/solo-small-law-firms-highlights-2025-legal-trends', 'Clio blog: Solo and small law firm highlights from the 2025 Legal Trends Report'),
  'PEWAI26': ('https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026/', 'Pew Research Center: Americans and AI (2026)'),
@@ -129,6 +140,12 @@ def L(text, key):
 
 
 PI = {
+ 'how-to-vet-a-law-firm-marketing-agency': {
+  'links': [L('only grant read access to Search Console', 'DOINEED'),
+            L('final rule banning fake reviews and testimonials', 'FTCFAKE'),
+            L('add owners and managers to a Business Profile', 'GBPUSERS'),
+            L('add users to Google Analytics', 'GAUSERS'),
+            L('97% of consumers read reviews for local businesses', 'BRIGHTLOCAL')]},
  'in-house-marketing-vs-agency-for-law-firms': {
   'links': [L('the median annual wage for marketing managers was $166,790 in May 2025', 'BLSMKT'),
             L('sometimes hiring a professional can be helpful', 'DOINEED'),
@@ -319,6 +336,11 @@ PI = {
 }
 
 CRIMINAL = {
+ 'how-much-does-seo-cost-for-criminal-defense-lawyers': {
+  'links': [L('polled 439 SEO service providers', 'AHREFSPRICE'),
+            L('your actual cost per click is often less than your maximum bid', 'GADCPC'),
+            L('no one can guarantee a #1 ranking on Google', 'DOINEED'),
+            L('buying or selling links that pass ranking credit', 'LINKSPAM')]},
  'law-firm-marketing-statistics': {
   'links': [L('70% say they had an easy time finding and hiring one', 'CLIO25'),
             L('59% of solo and small firms report that referrals are their highest source of leads', 'CLIOSS'),
@@ -444,6 +466,13 @@ CRIMINAL = {
 }
 
 DIVORCE = {
+ 'how-much-does-a-family-law-firm-website-cost': {
+  'links': [L('the cost of building an attorney website ranges from $15 per month', 'CLIOWEB'),
+            L('median pay for web developers and digital designers of $99,520 per year', 'BLSWEB'),
+            L('the ADA requirements apply to the goods, services and activities', 'ADAWEB'),
+            L('Core Web Vitals', 'CWV'),
+            L('National Domestic Violence Hotline', 'HOTLINE'),
+            L('Creating a Google Business Profile is free', 'GBPFREE')]},
  'geo-for-law-firms': {
   'links': [L('GEO can boost visibility by up to 40% in generative engine responses', 'GEOPAPER'),
             L('about half of U.S. adults now use AI chatbots', 'PEWAI26'),
@@ -573,6 +602,14 @@ DIVORCE = {
 
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
+ 'estate-planning-law-firm-marketing-budget': {
+  'links': [L('averaged 8.96% of company revenue', 'CMOS26'),
+            L('marketing budgets for 2025 remain flat at 7.7% of overall company revenue', 'GARTNER25'),
+            L('less than half (46%) of law firms and only 14% of solo attorneys reported having a marketing budget', 'CLIOBUD'),
+            L('only 24% of respondents said they have a will', 'CARING25'),
+            L('59% of solo and small firms report that referrals are their highest source of leads', 'CLIOSS'),
+            L('A Google Business Profile is free to create', 'GBPFREE'),
+            L('30.4 times your average daily budget', 'ADSBUDGET')]},
  'small-law-firm-marketing': {
   'links': [L('59% of solo and small firms report that referrals are their highest source of leads', 'CLIOSS'),
             L('more than half would also turn to the internet', 'CLIO25'),
