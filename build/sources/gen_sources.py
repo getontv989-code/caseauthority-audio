@@ -110,6 +110,16 @@ S = {
  'FCCREC': ('https://www.fcc.gov/consumers/guides/recording-telephone-conversations', 'Federal Communications Commission: Recording Telephone Conversations'),
  'LPX': ('https://support.google.com/google-ads/answer/2404197?hl=en', 'Google Ads Help: About Quality Score for Search campaigns'),
 
+ 'OAIPOL': ('https://openai.com/policies/ad-policies/', 'OpenAI: Ad Policies (updated 9 December 2026)'),
+ 'OAIAPPROACH': ('https://openai.com/index/our-approach-to-advertising-and-expanding-access/', 'OpenAI: Our approach to advertising and expanding access to ChatGPT (16 January 2026)'),
+ 'OAITEST': ('https://openai.com/index/testing-ads-in-chatgpt/', 'OpenAI: Testing ads in ChatGPT (9 February 2026, updated 11 August 2026)'),
+ 'OAIBUY': ('https://openai.com/index/new-ways-to-buy-chatgpt-ads/', 'OpenAI: New ways to buy ChatGPT ads (5 May 2026)'),
+ 'OAIFMT': ('https://openai.com/index/new-chatgpt-ads-format-and-measurement/', 'OpenAI: Building advertising for the way people use AI (5 October 2026)'),
+ 'OAIHELP': ('https://help.openai.com/en/articles/20001207-ads-in-chatgpt-the-basics', 'OpenAI Help Center: Ads in ChatGPT, the basics'),
+ 'OAICAMP': ('https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads', 'OpenAI Help Center: Creating campaigns for ChatGPT Ads'),
+ 'OAIFAQ': ('https://help.openai.com/en/articles/20001220-chatgpt-ads-faq-for-advertisers', 'OpenAI Help Center: ChatGPT Ads FAQ for advertisers'),
+ 'PEWSM26': ('https://www.pewresearch.org/internet/fact-sheet/social-media/', "Pew Research Center: Americans' Social Media Use (2026 survey)"),
+ 'LIABOUT': ('https://news.linkedin.com/about-us', 'LinkedIn Pressroom: About us'),
  'AHREFSPRICE': ('https://ahrefs.com/blog/seo-pricing/', 'Ahrefs: SEO Pricing, How Much Does SEO Cost? 439 People Polled (updated August 2024)'),
  'GADCPC': ('https://support.google.com/google-ads/answer/6297?hl=en', 'Google Ads Help: Actual cost-per-click (CPC), definition'),
  'FTCFAKE': ('https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials', 'Federal Trade Commission: FTC announces final rule banning fake reviews and testimonials (14 August 2024)'),
@@ -140,6 +150,15 @@ def L(text, key):
 
 
 PI = {
+ 'chatgpt-ads-for-law-firms': {
+  'links': [L('updated it to reflect that legal services are permitted in the US', 'OAIPOL'),
+            L('ChatGPT reaches 1.2 billion people each week', 'OAIFMT'),
+            L('ads are not eligible to appear near sensitive or regulated topics like health, mental health or politics', 'OAIAPPROACH'),
+            L('Advertisers do not have access to your chats, chat history, memories, or personal details', 'OAITEST'),
+            L('introducing cost-per-click (CPC) bidding', 'OAIBUY'),
+            L('they are not exact-match keywords', 'OAIHELP'),
+            L('minimum daily budget of 25 USD', 'OAICAMP'),
+            L('does not yet have performance benchmarks across advertisers, industries, or campaign types', 'OAIFAQ')]},
  'how-to-vet-a-law-firm-marketing-agency': {
   'links': [L('only grant read access to Search Console', 'DOINEED'),
             L('final rule banning fake reviews and testimonials', 'FTCFAKE'),
@@ -336,6 +355,11 @@ PI = {
 }
 
 CRIMINAL = {
+ 'law-firm-social-media-marketing-for-criminal-defense-lawyers': {
+  'links': [L('YouTube and Facebook are the most widely used social media platforms in the United States', 'PEWSM26'),
+            L('attorney-client privilege', 'PRIV'),
+            L('reviews must reflect a genuine experience', 'GREV'),
+            L('help Google better understand your organization', 'ORGSD')]},
  'how-much-does-seo-cost-for-criminal-defense-lawyers': {
   'links': [L('polled 439 SEO service providers', 'AHREFSPRICE'),
             L('your actual cost per click is often less than your maximum bid', 'GADCPC'),
@@ -466,6 +490,13 @@ CRIMINAL = {
 }
 
 DIVORCE = {
+ 'law-firm-marketing-plan-for-divorce-lawyers': {
+  'links': [L('less than half (46%) of law firms and only 14% of solo attorneys reported having a marketing budget', 'CLIOBUD'),
+            L('59% of solo and small firms report that referrals are their highest source of leads', 'CLIOSS'),
+            L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
+            L('Creating a Google Business Profile is free', 'GBPFREE'),
+            L('A University of Washington study of divorce filings', 'UW'),
+            L('National Domestic Violence Hotline', 'HOTLINE')]},
  'how-much-does-a-family-law-firm-website-cost': {
   'links': [L('the cost of building an attorney website ranges from $15 per month', 'CLIOWEB'),
             L('median pay for web developers and digital designers of $99,520 per year', 'BLSWEB'),
@@ -602,6 +633,12 @@ DIVORCE = {
 
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
+ 'linkedin-for-estate-planning-lawyers': {
+  'links': [L('59% of solo and small firms report that referrals are their highest source of leads', 'CLIOSS'),
+            L('more than 1.4 billion members', 'LIABOUT'),
+            L('31% of U.S. adults use it', 'PEWSM26'),
+            L('only 24% of respondents said they have a will', 'CARING25'),
+            L('help Google better understand your organization', 'ORGSD')]},
  'estate-planning-law-firm-marketing-budget': {
   'links': [L('averaged 8.96% of company revenue', 'CMOS26'),
             L('marketing budgets for 2025 remain flat at 7.7% of overall company revenue', 'GARTNER25'),

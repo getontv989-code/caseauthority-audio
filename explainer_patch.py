@@ -454,6 +454,26 @@ G, K, B, S = '#CEAA32', '#0E0E0F', '#a8842a', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 
 SPECS = {
+'chatgpt-ads-for-law-firms': {
+  'title': 'ChatGPT Ads in 60 Seconds',
+  'sub': 'What an injury firm should know before it tests ads inside ChatGPT.',
+  'bubble': 'Here is how ChatGPT ads really work.',
+  'scenes': [
+    {'label': 'The Rule Change', 'h': 'US Law Firms Can Now Apply', 'p': 'Legal services ads opened in August 2026, with license checks and pre-approval.',
+     'v': {'kind': 'checklist', 'title': 'Before your ad can run', 'items': ['US only', 'Licensed attorney', 'Account verified', 'Ad reviewed']}},
+    {'label': 'Where It Shows', 'h': 'Below the Answer, Never Inside It', 'p': 'Ads sit under the reply, marked sponsored. The answer itself is not for sale.',
+     'v': {'kind': 'chat', 'title': 'What an injured person asks', 'q': 'do I need a lawyer after a minor car accident', 'a': 'The answer comes first. A labeled sponsored ad may appear below it.'}},
+    {'label': 'Targeting', 'h': 'Describe Conversations, Not Keywords', 'p': 'You write context hints. ChatGPT decides when your ad fits the chat.',
+     'v': {'kind': 'compare', 'cols': ['ChatGPT ads', 'Google search ads'], 'rows': [('Keyword lists', (False, True)), ('Matched to the conversation', (True, False)), ('Pay per click option', (True, True))]}},
+    {'label': 'Off Limits', 'h': 'Some Injury Chats Get No Ads', 'p': 'Serious injury, health crises and urgent legal trouble are kept ad-free.',
+     'v': {'kind': 'shield', 'chips': ['Severe injury', 'Health crisis', 'Urgent legal jeopardy', 'Under 18']}},
+    {'label': 'The Test', 'h': 'Small, Tracked, Time-Boxed', 'p': 'One case type, one market, one landing page. Count signed cases.',
+     'v': {'kind': 'timeline', 'title': 'A sensible first test', 'points': [('Set up', 'Tracking and page', 20), ('Run', 'Fixed daily budget', 60), ('Decide', 'Cost per signed case', 100)], 'tag': 'Illustrative plan'}},
+    {'label': 'The Bigger Picture', 'h': 'Your SEO Shapes the Answer', 'p': 'What ChatGPT says above the ad depends on your site, reviews and profile.',
+     'v': {'kind': 'search', 'q': 'best car accident lawyer in my city', 'results': [('Your Firm', True), ('Rival Injury Firm', False), ('Legal Directory', False)]}},
+  ],
+  'cta': CTA('How Does Your Firm Show Up in AI Answers?', 'Get a free audit of your injury firm on Google and in AI search today.'),
+},
 'how-to-vet-a-law-firm-marketing-agency': {
   'title': 'Vetting an Agency in 60 Seconds',
   'sub': 'Five checks an injury firm can run before it signs anything.',

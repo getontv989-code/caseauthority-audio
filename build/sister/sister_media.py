@@ -12,6 +12,22 @@ G, K, S = '#CEAA32', '#0E0E0F', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 SISTER_SPECS = {
 'criminal': {
+'law-firm-social-media-marketing-for-criminal-defense-lawyers': {
+  'title': 'Defense Firm Social Media in 60 Seconds',
+  'sub': 'How a criminal defense firm can use social media without risking a case.',
+  'bubble': 'Here is what to post, and what never to post.',
+  'scenes': [
+    {'label': 'The Platforms', 'h': 'Two Good Profiles Beat Six Empty Ones', 'p': 'YouTube and Facebook reach the most adults. Keep your Google profile strong too.',
+     'v': {'kind': 'sources', 'title': 'US adults who use each platform', 'items': [('YouTube 84%', 84), ('Facebook 70%', 70), ('Instagram 51%', 51), ('LinkedIn 31%', 31)], 'tag': 'Pew Research Center, 2026'}},
+    {'label': 'What to Post', 'h': 'Teach the Process', 'p': 'Arraignments, bail, DUI steps, expungement. Answer one question at a time.',
+     'v': {'kind': 'checklist', 'title': 'Safe, useful topics', 'items': ['What happens at arraignment', 'What to do after an arrest', 'How expungement works']}},
+    {'label': 'What Never to Post', 'h': 'Protect Every Client', 'p': 'No names, no case details, no comments on pending cases, no promised results.',
+     'v': {'kind': 'shield', 'chips': ['No client names', 'No case details', 'No predictions']}},
+    {'label': 'The SEO Link', 'h': 'Social Points Back to Your Site', 'p': 'Posts drive name searches. Your website and Google profile win the click.',
+     'v': {'kind': 'search', 'q': 'your firm name defense lawyer', 'results': [('Your Firm', True), ('Your YouTube Channel', False), ('Your Facebook Page', False)]}},
+  ],
+  'cta': CTA('What Do People Find When They Search Your Name?', 'Get a free audit of how your defense firm shows up on Google today.'),
+},
 'how-much-does-seo-cost-for-criminal-defense-lawyers': {
   'title': 'Defense SEO Costs in 60 Seconds',
   'sub': 'What SEO usually costs, and what moves the price for a defense firm.',
@@ -472,6 +488,24 @@ SISTER_SPECS = {
 },
 },
 'divorce': {
+'law-firm-marketing-plan-for-divorce-lawyers': {
+  'title': 'Your Marketing Plan in 60 Seconds',
+  'sub': 'A one-page, twelve-month plan for a divorce firm, built around SEO.',
+  'bubble': 'Here is a plan that fits on one page.',
+  'scenes': [
+    {'label': 'Step 1: Goals', 'h': 'Count Signed Cases', 'p': 'Set one or two goals in consultations or clients, with today\'s baseline.',
+     'v': {'kind': 'shrink', 'title': 'Goals worth setting', 'keep': ['Consultations booked', 'Clients signed', 'Source of each'], 'tag': 'The numbers that matter', 'later': 'Likes and followers'}},
+    {'label': 'Step 2: Clients', 'h': 'Name the Cases You Want', 'p': 'Custody, high-asset, mediation. Each one needs its own page and partners.',
+     'v': {'kind': 'pages', 'pages': [('Child custody', 'Parents in a dispute'), ('High-asset divorce', 'Business and property'), ('Mediation', 'Couples who agree')]}},
+    {'label': 'Step 3: Channels', 'h': 'SEO and Referrals at the Core', 'p': 'Search and your Google profile keep working. Ads fill gaps while they grow.',
+     'v': {'kind': 'split', 'title': 'A sample channel split', 'parts': [('SEO and website', 6, G), ('Referral partners', 2, K), ('Paid ads', 2, S)], 'tag': 'Illustrative split'}},
+    {'label': 'Step 4: Calendar', 'h': 'Get Ready Before the Peaks', 'p': 'Filings tend to rise in March and August. Publish and ask for reviews earlier.',
+     'v': {'kind': 'timeline', 'title': 'A year of family law marketing', 'points': [('Jan to Feb', 'Refresh pages', 15), ('March', 'First peak', 30), ('May to July', 'Partners', 55), ('August', 'Second peak', 70), ('Oct to Dec', 'Next plan', 100)], 'tag': 'Based on a UW filing study'}},
+    {'label': 'Step 5: Review', 'h': 'Check Monthly, Change Quarterly', 'p': 'One sheet of numbers each month. Shift budget once a quarter.',
+     'v': {'kind': 'checklist', 'title': 'The monthly sheet', 'items': ['New consultations', 'New clients by source', 'Calls and forms', 'Map position']}},
+  ],
+  'cta': CTA('Want a Second Pair of Eyes on Your Plan?', 'Get a free audit of your family law firm on Google today.'),
+},
 'how-much-does-a-family-law-firm-website-cost': {
   'title': 'Family Law Website Costs in 60 Seconds',
   'sub': 'What a family law site costs to build and run, and what changes the price.',
@@ -936,6 +970,20 @@ SISTER_SPECS = {
 },
 },
 'estate': {
+'linkedin-for-estate-planning-lawyers': {
+  'title': 'LinkedIn for Estate Lawyers in 60 Seconds',
+  'sub': 'How estate planning attorneys turn LinkedIn into a referral channel.',
+  'bubble': 'Here is a routine that takes 30 minutes a week.',
+  'scenes': [
+    {'label': 'The Profile', 'h': 'Say Who You Help, and Where', 'p': 'A plain headline, a clear About section and the same details as your site.',
+     'v': {'kind': 'checklist', 'title': 'A profile that works', 'items': ['Recent photo', 'Clients and county in the headline', 'Link to your website']}},
+    {'label': 'The Network', 'h': 'Connect With Referral Partners', 'p': 'Financial advisors, CPAs and insurance agents meet families before you do.',
+     'v': {'kind': 'pages', 'pages': [('Financial advisors', 'Retirement plans'), ('CPAs', 'Business owners'), ('Insurance agents', 'Policies and trusts')]}},
+    {'label': 'The Routine', 'h': 'Post, Comment, Reach Out', 'p': 'One useful post, a few comments and one personal message each week.',
+     'v': {'kind': 'split', 'title': 'Thirty minutes a week', 'parts': [('Post', 1, G), ('Comment', 1, K), ('Reach out', 1, S)], 'tag': 'Ten minutes each'}},
+  ],
+  'cta': CTA('Where Do Referred Clients Land?', 'Get a free audit of your estate planning firm on Google today.'),
+},
 'estate-planning-law-firm-marketing-budget': {
   'title': 'Your Marketing Budget in 60 Seconds',
   'sub': 'A simple way for an estate planning firm to set and test its number.',

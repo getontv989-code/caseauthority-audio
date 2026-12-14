@@ -1,4 +1,48 @@
 {
+ "chatgpt-ads-for-law-firms": {
+  "links": [
+   {
+    "text": "updated it to reflect that legal services are permitted in the US",
+    "url": "https://openai.com/policies/ad-policies/",
+    "title": "OpenAI: Ad Policies (updated 9 December 2026)"
+   },
+   {
+    "text": "ChatGPT reaches 1.2 billion people each week",
+    "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/",
+    "title": "OpenAI: Building advertising for the way people use AI (5 October 2026)"
+   },
+   {
+    "text": "ads are not eligible to appear near sensitive or regulated topics like health, mental health or politics",
+    "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access/",
+    "title": "OpenAI: Our approach to advertising and expanding access to ChatGPT (16 January 2026)"
+   },
+   {
+    "text": "Advertisers do not have access to your chats, chat history, memories, or personal details",
+    "url": "https://openai.com/index/testing-ads-in-chatgpt/",
+    "title": "OpenAI: Testing ads in ChatGPT (9 February 2026, updated 11 August 2026)"
+   },
+   {
+    "text": "introducing cost-per-click (CPC) bidding",
+    "url": "https://openai.com/index/new-ways-to-buy-chatgpt-ads/",
+    "title": "OpenAI: New ways to buy ChatGPT ads (5 May 2026)"
+   },
+   {
+    "text": "they are not exact-match keywords",
+    "url": "https://help.openai.com/en/articles/20001207-ads-in-chatgpt-the-basics",
+    "title": "OpenAI Help Center: Ads in ChatGPT, the basics"
+   },
+   {
+    "text": "minimum daily budget of 25 USD",
+    "url": "https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads",
+    "title": "OpenAI Help Center: Creating campaigns for ChatGPT Ads"
+   },
+   {
+    "text": "does not yet have performance benchmarks across advertisers, industries, or campaign types",
+    "url": "https://help.openai.com/en/articles/20001220-chatgpt-ads-faq-for-advertisers",
+    "title": "OpenAI Help Center: ChatGPT Ads FAQ for advertisers"
+   }
+  ]
+ },
  "how-to-vet-a-law-firm-marketing-agency": {
   "links": [
    {

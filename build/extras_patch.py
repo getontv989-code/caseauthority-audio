@@ -17,6 +17,42 @@ AUDIT_SLUGS = {'workers-comp-lawyer-marketing', 'criminal-defense-leads'}
 MARK = 'data-ca-extras'
 
 TABLES = {
+    'pi-chatgpt-ads-vs': {
+        'caption': 'ChatGPT ads, Google search ads and SEO compared',
+        'head': ['', 'ChatGPT ads', 'Google search ads', 'SEO'],
+        'rows': [
+            ['Where it shows', "Below ChatGPT's answer, labeled sponsored", 'In Google results, labeled sponsored', 'Organic results, maps and AI answers'],
+            ['How it is matched', 'The conversation, plus context hints you write', 'Keywords you choose', 'How relevant and trusted your pages are'],
+            ['Who sees it', 'Logged-in adults on ChatGPT Free and Go', 'People searching on Google', 'Everyone, including paid ChatGPT users'],
+            ['How you pay', 'Per impression or per click', 'Mostly per click', 'For the work, not per click'],
+            ['When it stops', 'When spending stops', 'When spending stops', 'Can keep working after the work is done'],
+        ],
+        'note': "Based on OpenAI's published ad policies and help pages as read on 14 December 2026. ChatGPT Ads is in beta and may change.",
+    },
+    'criminal-social-platforms': {
+        'caption': 'Share of U.S. adults who say they ever use each platform (Pew Research Center, 2026)',
+        'head': ['Platform', 'All adults', 'Ages 30 to 49', 'Ages 50 to 64', 'College graduates'],
+        'rows': [
+            ['YouTube', '84%', '91%', '85%', '90%'],
+            ['Facebook', '70%', '78%', '71%', '70%'],
+            ['Instagram', '51%', '64%', '41%', '59%'],
+            ['TikTok', '37%', '45%', '31%', '28%'],
+            ['LinkedIn', '31%', '37%', '32%', '51%'],
+        ],
+        'note': 'Pew Research Center survey of 5,511 U.S. adults, conducted 30 January to 18 June 2026.',
+    },
+    'divorce-plan-channels': {
+        'caption': 'The channels in a typical divorce firm marketing plan',
+        'head': ['Channel', 'Role in the plan', 'Typical timeline', 'What to measure'],
+        'rows': [
+            ['SEO and case type pages', 'Steady visibility for the searches you want', 'Months to build', 'Calls and forms from organic search'],
+            ['Google Business Profile', 'Local and map visibility, reviews', 'Weeks to set up, then ongoing', 'Calls, direction requests, reviews'],
+            ['Referral partners', 'Introductions from therapists, advisors and lawyers', 'Months of relationship building', 'Referred consultations'],
+            ['Paid search ads', 'Fast visibility where you do not rank yet', 'Days to weeks', 'Cost per consultation'],
+            ['Email and past clients', 'Staying in mind for referrals and modifications', 'Ongoing', 'Repeat and referred clients'],
+        ],
+        'note': 'Illustrative plan structure. Timelines and results vary by market and firm.',
+    },
     'pi-vet-questions': {
         'caption': 'Questions to ask a law firm marketing agency before you sign',
         'head': ['Question', 'A reassuring answer', 'A reason to pause'],
