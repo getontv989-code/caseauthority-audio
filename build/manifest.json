@@ -1,4 +1,13 @@
 {
+ "chatgpt-ads-for-law-firms": {
+  "file": "/blog/audio/chatgpt-ads-for-law-firms.mp3?v=e45d295b4a",
+  "seconds": 1317,
+  "bytes": 5270087,
+  "date": "2026-12-14",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "46088f6a5a26471d0eb5ca5483b95ea0ecfb10fd",
+  "sha1": "e45d295b4a156e7b5d3470946ce576b50461ca52"
+ },
  "how-to-vet-a-law-firm-marketing-agency": {
   "file": "/blog/audio/how-to-vet-a-law-firm-marketing-agency.mp3?v=32e412438f",
   "seconds": 1155,
