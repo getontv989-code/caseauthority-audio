@@ -1,4 +1,14 @@
 {
+ "child-custody-lawyer-marketing": {
+  "file": "/blog/audio/child-custody-lawyer-marketing.mp3?v=e3ae9166b0",
+  "seconds": 835,
+  "bytes": 3340771,
+  "date": "2026-12-15",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "0f52cf005b0026aeecb6a4cf33570aabb72b29c5",
+  "path": "sister/divorce/child-custody-lawyer-marketing.mp3",
+  "sha1": "e3ae9166b0a016fcc74899873da4ac888b75c0d4"
+ },
  "law-firm-marketing-plan-for-divorce-lawyers": {
   "file": "/blog/audio/law-firm-marketing-plan-for-divorce-lawyers.mp3?v=f3ee487949",
   "seconds": 879,

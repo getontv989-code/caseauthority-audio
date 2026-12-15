@@ -1,4 +1,14 @@
 {
+ "estate-planning-attorney-bio": {
+  "file": "/blog/audio/estate-planning-attorney-bio.mp3?v=24f2c715a0",
+  "seconds": 785,
+  "bytes": 3140901,
+  "date": "2026-12-15",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "0f52cf005b0026aeecb6a4cf33570aabb72b29c5",
+  "path": "sister/estate/estate-planning-attorney-bio.mp3",
+  "sha1": "24f2c715a0024513f132699fce78e6beb23dc5ed"
+ },
  "linkedin-for-estate-planning-lawyers": {
   "file": "/blog/audio/linkedin-for-estate-planning-lawyers.mp3?v=686ff1f715",
   "seconds": 865,

@@ -1,4 +1,13 @@
 {
+ "medical-malpractice-lawyer-marketing": {
+  "file": "/blog/audio/medical-malpractice-lawyer-marketing.mp3?v=c7ec95b03b",
+  "seconds": 995,
+  "bytes": 3979360,
+  "date": "2026-12-15",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "0f52cf005b0026aeecb6a4cf33570aabb72b29c5",
+  "sha1": "c7ec95b03bd63a5d2fb096b506ca75631dbc0136"
+ },
  "chatgpt-ads-for-law-firms": {
   "file": "/blog/audio/chatgpt-ads-for-law-firms.mp3?v=e45d295b4a",
   "seconds": 1317,
