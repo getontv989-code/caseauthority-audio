@@ -1,5 +1,5 @@
 set -e
-B=https://raw.githubusercontent.com/getontv989-code/caseauthority-audio/6f0e1804c1fbdf09d411c61fdd4c7c3558a99b6c/build
+B=https://raw.githubusercontent.com/getontv989-code/caseauthority-audio/8af8fb4/build
 get(){ for i in 1 2 3 4; do if curl -fsSL "$B/$1" -o "$2" && [ "$(sha1sum < "$2" | cut -c1-40)" = "$3" ]; then return 0; fi; sleep $((2**i)); done; echo "build input fetch failed: $1"; exit 1; }
 mkdir -p src audio
 get posts__z30-medical-malpractice-lawyer-marketing.py src/posts__z30-medical-malpractice-lawyer-marketing.py.part00 4d84591e0636c98b2c90ea96d293db442f4e4eb4

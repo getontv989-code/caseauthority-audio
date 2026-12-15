@@ -1,10 +1,10 @@
 set -e
-R=https://raw.githubusercontent.com/getontv989-code/caseauthority-audio/6f0e1804c1fbdf09d411c61fdd4c7c3558a99b6c
+R=https://raw.githubusercontent.com/getontv989-code/caseauthority-audio/8af8fb4
 get(){ for i in 1 2 3 4; do if curl -fsSL "$R/$1" -o "$2" && [ "$(sha1sum < "$2" | cut -c1-40)" = "$3" ]; then return 0; fi; sleep $((2**i)); done; echo "build input fetch failed: $1"; exit 1; }
 get build/engine-2026-11-08.txz engine.txz fc7528cffa2cf2b8002ae1ed184ea67deeff3e61
 python3 -c "import glob,tarfile;[tarfile.open(f).extractall() for f in sorted(glob.glob('*.txz'))]"
 mkdir -p brands/divorce/posts media
-get build/sister/divorce/child-custody-lawyer-marketing.json brands/divorce/posts/child-custody-lawyer-marketing.json 449ea5ed9397e9e6cacf98a4f75594c3089e22b0
+get build/sister/divorce/child-custody-lawyer-marketing.json brands/divorce/posts/child-custody-lawyer-marketing.json 8b9725f6d69b79b2a6b3bf92d4ff63219f86ade5
 get build/sister/divorce/law-firm-marketing-plan-for-divorce-lawyers.json brands/divorce/posts/law-firm-marketing-plan-for-divorce-lawyers.json ddcdd098afb2100dc0f5b06e15c0494ad59d3b32
 get build/sister/divorce/how-much-does-a-family-law-firm-website-cost.json brands/divorce/posts/how-much-does-a-family-law-firm-website-cost.json b75b407604cfb8bf9efcca4ac86640a04c7896b0
 get build/sister/divorce/geo-for-law-firms.json brands/divorce/posts/geo-for-law-firms.json 929fdba1bb6998c526524fccf76fdc470f6e1b9d
