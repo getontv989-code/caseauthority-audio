@@ -1,4 +1,28 @@
 {
+ "estate-planning-attorney-bio": {
+  "links": [
+   {
+    "text": "only 24% of respondents said they have a will",
+    "url": "https://www.caring.com/about/news/2025-will-and-estate-planning-survey",
+    "title": "Caring.com: 2025 Wills and Estate Planning Study"
+   },
+   {
+    "text": "59% of solo and small firms report that referrals are their highest source of leads",
+    "url": "https://clio.com/blog/solo-small-law-firms-highlights-2025-legal-trends",
+    "title": "Clio blog: Solo and small law firm highlights from the 2025 Legal Trends Report"
+   },
+   {
+    "text": "Is it self-evident to your visitors who authored your content?",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "title": "Google Search Central: Creating helpful, reliable, people-first content"
+   },
+   {
+    "text": "the primary focus of the page must be a single person or organization that is affiliated with the overall website",
+    "url": "https://developers.google.com/search/docs/appearance/structured-data/profile-page",
+    "title": "Google Search Central: Profile page (ProfilePage) structured data"
+   }
+  ]
+ },
  "linkedin-for-estate-planning-lawyers": {
   "links": [
    {

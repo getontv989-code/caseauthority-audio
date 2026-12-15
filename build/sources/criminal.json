@@ -1,4 +1,38 @@
 {
+ "law-firm-web-hosting-for-criminal-defense-lawyers": {
+  "links": [
+   {
+    "text": "strive to have LCP occur within the first 2.5 seconds of the page starting to load",
+    "url": "https://developers.google.com/search/docs/appearance/core-web-vitals",
+    "title": "Google Search Central: Understanding Core Web Vitals and Google search results"
+   },
+   {
+    "text": "prompt Google's crawlers to temporarily slow down with crawling",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/http-network-errors",
+    "title": "Google Search Central: How HTTP status codes, and network and DNS errors affect Google Search"
+   },
+   {
+    "text": "the BBC found",
+    "url": "https://web.dev/learn/performance/why-speed-matters",
+    "title": "web.dev (Google): Why does speed matter?"
+   },
+   {
+    "text": "about nine-in-ten (91%) U.S. adults own a smartphone",
+    "url": "https://www.pewresearch.org/internet/fact-sheet/mobile/",
+    "title": "Pew Research Center: Mobile Fact Sheet (2026)"
+   },
+   {
+    "text": "only a very lightweight signal",
+    "url": "https://developers.google.com/search/blog/2014/08/https-as-ranking-signal",
+    "title": "Google Search Central Blog: HTTPS as a ranking signal (2014)"
+   },
+   {
+    "text": "lower the TTL value for your DNS records",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes",
+    "title": "Google Search Central: Changing your hosting"
+   }
+  ]
+ },
  "law-firm-social-media-marketing-for-criminal-defense-lawyers": {
   "links": [
    {

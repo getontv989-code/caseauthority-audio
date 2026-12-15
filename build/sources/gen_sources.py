@@ -110,6 +110,16 @@ S = {
  'FCCREC': ('https://www.fcc.gov/consumers/guides/recording-telephone-conversations', 'Federal Communications Commission: Recording Telephone Conversations'),
  'LPX': ('https://support.google.com/google-ads/answer/2404197?hl=en', 'Google Ads Help: About Quality Score for Search campaigns'),
 
+ 'MALP': ('https://www.law.cornell.edu/wex/malpractice', 'Cornell Law School LII Wex: Malpractice'),
+ 'AHRQDX': ('https://psnet.ahrq.gov/primer/diagnostic-errors', 'AHRQ Patient Safety Network: Diagnostic Errors (primer)'),
+ 'EXPERT': ('https://www.law.cornell.edu/wex/expert_witness', 'Cornell Law School LII Wex: Expert witness'),
+ 'HTTPERR': ('https://developers.google.com/search/docs/crawling-indexing/http-network-errors', 'Google Search Central: How HTTP status codes, and network and DNS errors affect Google Search'),
+ 'HOSTMOVE': ('https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes', 'Google Search Central: Changing your hosting'),
+ 'CENSUSCS': ('https://www.census.gov/library/publications/2020/demo/p60-269.html', 'U.S. Census Bureau: Custodial Mothers and Fathers and Their Child Support, 2017 (P60-269)'),
+ 'CUSTLII': ('https://www.law.cornell.edu/wex/child_custody', 'Cornell Law School LII Wex: Child custody'),
+ 'BICLII': ('https://www.law.cornell.edu/wex/best_interests_of_the_child', 'Cornell Law School LII Wex: Best interests of the child'),
+ 'BICCW': ('https://www.childwelfare.gov/resources/determining-best-interests-child/', 'Child Welfare Information Gateway: Determining the Best Interests of the Child'),
+ 'PROFILE': ('https://developers.google.com/search/docs/appearance/structured-data/profile-page', 'Google Search Central: Profile page (ProfilePage) structured data'),
  'OAIPOL': ('https://openai.com/policies/ad-policies/', 'OpenAI: Ad Policies (updated 9 December 2026)'),
  'OAIAPPROACH': ('https://openai.com/index/our-approach-to-advertising-and-expanding-access/', 'OpenAI: Our approach to advertising and expanding access to ChatGPT (16 January 2026)'),
  'OAITEST': ('https://openai.com/index/testing-ads-in-chatgpt/', 'OpenAI: Testing ads in ChatGPT (9 February 2026, updated 11 August 2026)'),
@@ -150,6 +160,13 @@ def L(text, key):
 
 
 PI = {
+ 'medical-malpractice-lawyer-marketing': {
+  'links': [L('Malpractice suits are most common against doctors and lawyers', 'MALP'),
+            L('diagnostic error accounted for 17% of preventable errors in hospitalized patients', 'AHRQDX'),
+            L('Of these aspects, trust is most important', 'HELPFUL'),
+            L('An expert witness must be qualified on the subject of their testimony', 'EXPERT'),
+            L('Every state has a statute of limitations for medical claims', 'SOL'),
+            L('Google says local results are mainly based on relevance, distance and popularity', 'GLR')]},
  'chatgpt-ads-for-law-firms': {
   'links': [L('updated it to reflect that legal services are permitted in the US', 'OAIPOL'),
             L('ChatGPT reaches 1.2 billion people each week', 'OAIFMT'),
@@ -355,6 +372,13 @@ PI = {
 }
 
 CRIMINAL = {
+ 'law-firm-web-hosting-for-criminal-defense-lawyers': {
+  'links': [L('strive to have LCP occur within the first 2.5 seconds of the page starting to load', 'CWV'),
+            L("prompt Google's crawlers to temporarily slow down with crawling", 'HTTPERR'),
+            L('the BBC found', 'WEBDEV'),
+            L('about nine-in-ten (91%) U.S. adults own a smartphone', 'PEWMOB'),
+            L('only a very lightweight signal', 'HTTPS'),
+            L('lower the TTL value for your DNS records', 'HOSTMOVE')]},
  'law-firm-social-media-marketing-for-criminal-defense-lawyers': {
   'links': [L('YouTube and Facebook are the most widely used social media platforms in the United States', 'PEWSM26'),
             L('attorney-client privilege', 'PRIV'),
@@ -490,6 +514,13 @@ CRIMINAL = {
 }
 
 DIVORCE = {
+ 'child-custody-lawyer-marketing': {
+  'links': [L('over one-quarter of all children under 21 years of age have one of their parents living outside of their household', 'CENSUSCS'),
+            L('Child custody issues most often arise in divorce and separation proceedings', 'CUSTLII'),
+            L('The best interests of the child is a court doctrine used in custody proceedings', 'BICLII'),
+            L("summaries of each state's best interests laws", 'BICCW'),
+            L('National Domestic Violence Hotline', 'HOTLINE'),
+            L('Google says local results are mainly based on relevance, distance and popularity', 'GLR')]},
  'law-firm-marketing-plan-for-divorce-lawyers': {
   'links': [L('less than half (46%) of law firms and only 14% of solo attorneys reported having a marketing budget', 'CLIOBUD'),
             L('59% of solo and small firms report that referrals are their highest source of leads', 'CLIOSS'),
@@ -633,6 +664,11 @@ DIVORCE = {
 
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
+ 'estate-planning-attorney-bio': {
+  'links': [L('only 24% of respondents said they have a will', 'CARING25'),
+            L('59% of solo and small firms report that referrals are their highest source of leads', 'CLIOSS'),
+            L('Is it self-evident to your visitors who authored your content?', 'HELPFUL'),
+            L('the primary focus of the page must be a single person or organization that is affiliated with the overall website', 'PROFILE')]},
  'linkedin-for-estate-planning-lawyers': {
   'links': [L('59% of solo and small firms report that referrals are their highest source of leads', 'CLIOSS'),
             L('more than 1.4 billion members', 'LIABOUT'),

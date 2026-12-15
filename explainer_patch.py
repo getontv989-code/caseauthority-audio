@@ -454,6 +454,24 @@ G, K, B, S = '#CEAA32', '#0E0E0F', '#a8842a', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 
 SPECS = {
+'medical-malpractice-lawyer-marketing': {
+  'title': 'Med Mal Marketing in 60 Seconds',
+  'sub': 'How a medical malpractice practice reaches families who are still searching for answers.',
+  'bubble': 'Here is how families find a med mal lawyer.',
+  'scenes': [
+    {'label': 'The Search Journey', 'h': 'They Ask About the Injury First', 'p': 'Families look up what happened long before they type the word lawyer.',
+     'v': {'kind': 'timeline', 'title': 'How a family searches', 'points': [('Understand', 'What happened?', 25), ('Suspect', 'Was it a mistake?', 60), ('Act', 'Who can review it?', 100)], 'tag': 'Three stages of search'}},
+    {'label': 'Pages', 'h': 'One Page per Case Type You Take', 'p': 'Misdiagnosis, surgical, birth and medication errors are different searches.',
+     'v': {'kind': 'pages', 'pages': [('Misdiagnosis', 'Delayed or missed'), ('Surgical errors', 'In the operating room'), ('Birth injuries', 'Mother and baby')]}},
+    {'label': 'Trust', 'h': 'Health Pages Face a Higher Bar', 'p': 'Named attorneys, sourced facts and dated pages show you can be relied on.',
+     'v': {'kind': 'checklist', 'title': 'On every practice page', 'items': ['Named attorney and bio', 'Medical facts with sources', 'Deadlines explained in general terms']}},
+    {'label': 'Intake', 'h': 'Screen Fast, Treat People Well', 'p': 'Most inquiries are not cases. Every caller still deserves a clear, kind answer.',
+     'v': {'kind': 'phone', 'title': 'The first call', 'rows': ['What happened, when, where', 'Records on hand?', 'Next step and timeline']}},
+    {'label': 'Measure', 'h': 'Count Signed Cases by Source', 'p': 'Reviewed files and signed cases tell you more than page views.',
+     'v': {'kind': 'search', 'q': 'delayed cancer diagnosis lawyer', 'results': [('Your Firm', True), ('Lead Seller', False), ('Legal Directory', False)]}},
+  ],
+  'cta': CTA('Are Families Finding Your Med Mal Pages?', 'Get a free audit of your injury firm on Google today.'),
+},
 'chatgpt-ads-for-law-firms': {
   'title': 'ChatGPT Ads in 60 Seconds',
   'sub': 'What an injury firm should know before it tests ads inside ChatGPT.',

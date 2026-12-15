@@ -12,6 +12,22 @@ G, K, S = '#CEAA32', '#0E0E0F', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 SISTER_SPECS = {
 'criminal': {
+'law-firm-web-hosting-for-criminal-defense-lawyers': {
+  'title': 'Defense Firm Hosting in 60 Seconds',
+  'sub': 'What a criminal defense website needs from its host, and why it matters for Google.',
+  'bubble': 'Here is what good hosting does for a defense firm.',
+  'scenes': [
+    {'label': 'Speed', 'h': 'Fast on a Phone, Day or Night', 'p': 'People search after an arrest, often on mobile data. Slow pages lose them.',
+     'v': {'kind': 'race', 'fast': ('Good hosting', 'Page loads'), 'slow': ('Cheap, overloaded server', 'Visitor leaves')}},
+    {'label': 'Uptime', 'h': 'Server Errors Cost You in Google', 'p': 'If your site keeps failing, Google crawls less and can drop pages over time.',
+     'v': {'kind': 'shield', 'chips': ['Uptime monitor', 'Daily backups', 'HTTPS on every page']}},
+    {'label': 'Maintenance', 'h': 'Name Who Owns the Site', 'p': 'Updates, backups and alerts need one responsible person or vendor.',
+     'v': {'kind': 'checklist', 'title': 'Written down, not assumed', 'items': ['Who updates the software', 'Who gets the down alert', 'Who holds the logins']}},
+    {'label': 'Moving Hosts', 'h': 'Keep URLs the Same', 'p': 'Test the new host, switch DNS, then watch Search Console for errors.',
+     'v': {'kind': 'timeline', 'title': 'A safe host move', 'points': [('Prepare', 'Copy and test', 30), ('Switch', 'Point DNS', 65), ('Watch', 'Check for errors', 100)], 'tag': "Based on Google's guide"}},
+  ],
+  'cta': CTA('Is Your Hosting Holding Back Your Pages?', 'Get a free audit of your defense firm website today.'),
+},
 'law-firm-social-media-marketing-for-criminal-defense-lawyers': {
   'title': 'Defense Firm Social Media in 60 Seconds',
   'sub': 'How a criminal defense firm can use social media without risking a case.',
@@ -488,6 +504,26 @@ SISTER_SPECS = {
 },
 },
 'divorce': {
+'child-custody-lawyer-marketing': {
+  'title': 'Custody Marketing in 60 Seconds',
+  'sub': 'How a family law firm reaches parents searching for help with custody.',
+  'bubble': 'Here is how parents look for a custody lawyer.',
+  'scenes': [
+    {'label': 'The Need', 'h': 'Custody Is Bigger Than Divorce', 'p': 'Many custody cases come years after a divorce, or between parents never married.',
+     'v': {'kind': 'shrink', 'title': 'Who searches about custody', 'keep': ['Divorcing parents', 'Parents never married', 'Parents changing an order'], 'tag': 'Different searches, different pages', 'later': 'One page for everything'}},
+    {'label': 'Situations', 'h': 'Build a Page per Situation', 'p': 'Modification, relocation and emergency custody are separate needs.',
+     'v': {'kind': 'pages', 'pages': [('Modification', 'Things have changed'), ('Relocation', 'Moving with a child'), ('Emergency', 'A child at risk')]}},
+    {'label': 'Local', 'h': 'Answer for Your County', 'p': 'Name your courts and explain local steps like parenting classes or mediation.',
+     'v': {'kind': 'map', 'names': ['Your Firm', 'Rival Family Firm', 'Legal Directory']}},
+    {'label': 'Safety', 'h': 'Some Parents Search in Secret', 'p': 'Add a quick exit button and let parents choose how you contact them.',
+     'v': {'kind': 'shield', 'chips': ['Quick exit button', 'Hotline link', 'Discreet contact options']}},
+    {'label': 'Referrals', 'h': 'Partners Meet Parents First', 'p': 'Therapists, mediators and other lawyers hear about custody problems early.',
+     'v': {'kind': 'split', 'title': 'Where custody clients come from', 'parts': [('Search and maps', 5, G), ('Referral partners', 3, K), ('Paid ads', 2, S)], 'tag': 'Illustrative mix'}},
+    {'label': 'Results', 'h': 'Track Cases by Custody Type', 'p': 'Know which pages bring the cases you want, then build more of them.',
+     'v': {'kind': 'checklist', 'title': 'Monthly custody numbers', 'items': ['Calls and forms per page', 'Consultations booked', 'Signed cases by source']}},
+  ],
+  'cta': CTA('Are Parents Finding Your Custody Pages?', 'Get a free audit of your family law firm on Google today.'),
+},
 'law-firm-marketing-plan-for-divorce-lawyers': {
   'title': 'Your Marketing Plan in 60 Seconds',
   'sub': 'A one-page, twelve-month plan for a divorce firm, built around SEO.',
@@ -970,6 +1006,20 @@ SISTER_SPECS = {
 },
 },
 'estate': {
+'estate-planning-attorney-bio': {
+  'title': 'Your Attorney Bio in 60 Seconds',
+  'sub': 'How an estate planning attorney bio earns trust and supports SEO.',
+  'bubble': 'Here is a bio that clients actually read.',
+  'scenes': [
+    {'label': 'Open Strong', 'h': 'Start With Who You Help', 'p': 'Families first, law school later. Say who you serve and what you do for them.',
+     'v': {'kind': 'compare', 'cols': ['Weak bio', 'Strong bio'], 'rows': [('Opens with clients', (False, True)), ('Describes the first meeting', (False, True)), ('Lists bar admissions', (True, True))]}},
+    {'label': 'Show the Work', 'h': 'Name Your Estate Planning Work', 'p': 'Wills, trusts, probate, elder law. Plus a real, recent photo.',
+     'v': {'kind': 'checklist', 'title': 'In every estate planning bio', 'items': ['Clients you serve', 'Plans you build', 'Credentials and training']}},
+    {'label': 'Connect It', 'h': 'Link It to Your Articles and Pages', 'p': 'Bylines and practice pages should point to your bio, so Google sees the expert.',
+     'v': {'kind': 'search', 'q': 'estate planning attorney near me', 'results': [('Your Firm', True), ('Rival Estate Firm', False), ('Legal Directory', False)]}},
+  ],
+  'cta': CTA('Does Your Bio Win the Second Click?', 'Get a free audit of your estate planning firm on Google today.'),
+},
 'linkedin-for-estate-planning-lawyers': {
   'title': 'LinkedIn for Estate Lawyers in 60 Seconds',
   'sub': 'How estate planning attorneys turn LinkedIn into a referral channel.',
