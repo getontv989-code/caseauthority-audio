@@ -1,8 +1,8 @@
 set -e
-B=https://raw.githubusercontent.com/getontv989-code/caseauthority-audio/9b7ae48/build
+B=https://raw.githubusercontent.com/getontv989-code/caseauthority-audio/d5dc924/build
 get(){ for i in 1 2 3 4; do if curl -fsSL "$B/$1" -o "$2" && [ "$(sha1sum < "$2" | cut -c1-40)" = "$3" ]; then return 0; fi; sleep $((2**i)); done; echo "build input fetch failed: $1"; exit 1; }
 mkdir -p src audio
-get posts__z30-medical-malpractice-lawyer-marketing.py src/posts__z30-medical-malpractice-lawyer-marketing.py.part00 c88de3165e4b5c78baf5fc8409bcfb7631cd0981
+get posts__z30-medical-malpractice-lawyer-marketing.py src/posts__z30-medical-malpractice-lawyer-marketing.py.part00 2918f19896bc23781f6594d51236ea4d9f1a5515
 get posts__z29-chatgpt-ads-for-law-firms.py src/posts__z29-chatgpt-ads-for-law-firms.py.part00 d1b8277ca0c20dcd3c50b4eda6d192007e077402
 get posts__z28-how-to-vet-a-law-firm-marketing-agency.py src/posts__z28-how-to-vet-a-law-firm-marketing-agency.py.part00 c80c5682c108594ad873933c0f77955425822f07
 get posts__z27-in-house-marketing-vs-agency-for-law-firms.py src/posts__z27-in-house-marketing-vs-agency-for-law-firms.py.part00 e8876017075ca1de85817e6e570aff0580dcace1
