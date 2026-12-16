@@ -522,26 +522,6 @@ SISTER_SPECS = {
 },
 },
 'divorce': {
-'attorney-advertising-rules-for-estate-planning-websites': {
-  'title': 'Advertising Rules in 60 Seconds',
-  'sub': 'What an estate planning website, profile and review page may say.',
-  'bubble': 'Here is how the bar rules reach your website.',
-  'scenes': [
-    {'label': 'Scope', 'h': 'Your Website Counts', 'p': 'Pages, bios, blogs and profiles are all statements about your services.',
-     'v': {'kind': 'pages', 'pages': [('Home page', 'Claims and headlines'), ('Attorney bio', 'Credentials'), ('Blog post', 'Calls to book')]}},
-    {'label': 'The Test', 'h': 'True Is Not Always Enough', 'p': 'A claim can mislead if it leaves out the facts that matter, like funding a trust.',
-     'v': {'kind': 'compare', 'cols': ['Risky line', 'Safer line'], 'rows': [('Promises an outcome', (True, False)), ('Explains what it depends on', (False, True)), ('Plain words', (True, True))]}},
-    {'label': 'Words', 'h': 'Careful With Specialist', 'p': 'Certified claims usually need an approved certifier, named on the page.',
-     'v': {'kind': 'shield', 'chips': ['Certified: name the certifier', 'Expert: check your state', 'Practice areas: fine']}},
-    {'label': 'Reviews', 'h': 'Real Reviews, No Rewards', 'p': 'Ask every client the same way. Never pay for or reward a good review.',
-     'v': {'kind': 'stars', 'tag': 'Reviews from real clients', 'reviews': ['Made our trust easy to understand.', 'Patient with all our questions.']}},
-    {'label': 'States', 'h': 'Each State Sets Its Own Rules', 'p': 'Labels, filing and review steps differ, and they change over time.',
-     'v': {'kind': 'map', 'names': ['New York', 'Texas', 'Florida']}},
-    {'label': 'Before Launch', 'h': 'Check Every Page Before It Goes Live', 'p': 'A few questions catch most problems in claims, credentials and contact details.',
-     'v': {'kind': 'checklist', 'title': 'Before you publish', 'items': ['No guarantees', 'Credentials match the rules', 'A responsible lawyer named']}},
-  ],
-  'cta': CTA('Is Your Estate Planning Site Saying Too Much?', 'Get a free audit of your estate planning firm on Google today.'),
-},
 'law-firm-awards-for-family-lawyers': {
   'title': 'Law Firm Awards in 60 Seconds',
   'sub': 'Which awards help a family law firm, and which ones to skip.',
@@ -1058,6 +1038,26 @@ SISTER_SPECS = {
 },
 },
 'estate': {
+'attorney-advertising-rules-for-estate-planning-websites': {
+  'title': 'Advertising Rules in 60 Seconds',
+  'sub': 'What an estate planning website, profile and review page may say.',
+  'bubble': 'Here is how the bar rules reach your website.',
+  'scenes': [
+    {'label': 'Scope', 'h': 'Your Website Counts', 'p': 'Pages, bios, blogs and profiles are all statements about your services.',
+     'v': {'kind': 'pages', 'pages': [('Home page', 'Claims and headlines'), ('Attorney bio', 'Credentials'), ('Blog post', 'Calls to book')]}},
+    {'label': 'The Test', 'h': 'True Is Not Always Enough', 'p': 'A claim can mislead if it leaves out the facts that matter, like funding a trust.',
+     'v': {'kind': 'compare', 'cols': ['Risky line', 'Safer line'], 'rows': [('Promises an outcome', (True, False)), ('Explains what it depends on', (False, True)), ('Plain words', (True, True))]}},
+    {'label': 'Words', 'h': 'Careful With Specialist', 'p': 'Certified claims usually need an approved certifier, named on the page.',
+     'v': {'kind': 'shield', 'chips': ['Certified: name the certifier', 'Expert: check your state', 'Practice areas: fine']}},
+    {'label': 'Reviews', 'h': 'Real Reviews, No Rewards', 'p': 'Ask every client the same way. Never pay for or reward a good review.',
+     'v': {'kind': 'stars', 'tag': 'Reviews from real clients', 'reviews': ['Made our trust easy to understand.', 'Patient with all our questions.']}},
+    {'label': 'States', 'h': 'Each State Sets Its Own Rules', 'p': 'Labels, filing and review steps differ, and they change over time.',
+     'v': {'kind': 'map', 'names': ['New York', 'Texas', 'Florida']}},
+    {'label': 'Before Launch', 'h': 'Check Every Page Before It Goes Live', 'p': 'A few questions catch most problems in claims, credentials and contact details.',
+     'v': {'kind': 'checklist', 'title': 'Before you publish', 'items': ['No guarantees', 'Credentials match the rules', 'A responsible lawyer named']}},
+  ],
+  'cta': CTA('Is Your Estate Planning Site Saying Too Much?', 'Get a free audit of your estate planning firm on Google today.'),
+},
 'estate-planning-attorney-bio': {
   'title': 'Your Attorney Bio in 60 Seconds',
   'sub': 'How an estate planning attorney bio earns trust and supports SEO.',
