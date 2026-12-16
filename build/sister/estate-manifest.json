@@ -1,4 +1,14 @@
 {
+ "attorney-advertising-rules-for-estate-planning-websites": {
+  "file": "/blog/audio/attorney-advertising-rules-for-estate-planning-websites.mp3?v=dc6844dcb1",
+  "seconds": 1498,
+  "bytes": 5994106,
+  "date": "2026-12-16",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "3fd7a26c01d84e73d567c7dbde458b3f47833ba7",
+  "path": "sister/estate/attorney-advertising-rules-for-estate-planning-websites.mp3",
+  "sha1": "dc6844dcb120d5332d9f83475ce446b06d29325f"
+ },
  "estate-planning-attorney-bio": {
   "file": "/blog/audio/estate-planning-attorney-bio.mp3?v=24f2c715a0",
   "seconds": 785,

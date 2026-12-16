@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """2026-12-16b: regenerate the 4 blog build scripts from build/deploy/2026-12-16, adding the estate post (approved later the same day).
-New repo commit, every get-line sha recomputed, the 3 new posts added (no estate post today).
 usage: genbuild.py <commit> <outdir> [local]"""
 import sys, re, hashlib, os
 REPO = '/home/user/caseauthority-audio'
