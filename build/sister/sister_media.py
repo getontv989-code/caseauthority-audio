@@ -12,6 +12,24 @@ G, K, S = '#CEAA32', '#0E0E0F', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 SISTER_SPECS = {
 'criminal': {
+'law-firm-seo-mistakes-criminal-defense-lawyers-make': {
+  'title': 'Defense Firm SEO Mistakes in 60 Seconds',
+  'sub': 'The SEO mistakes that cost criminal defense firms calls, and how to fix them.',
+  'bubble': 'Here are the mistakes we see most.',
+  'scenes': [
+    {'label': 'Pages', 'h': 'Give Each Charge Its Own Page', 'p': 'A DUI client and an assault client ask very different questions.',
+     'v': {'kind': 'pages', 'pages': [('DUI', 'License and breath tests'), ('Domestic violence', 'Protective orders'), ('Drug charges', 'Possession and intent')]}},
+    {'label': 'Cities', 'h': 'Copied City Pages Backfire', 'p': 'Swapping the town name is not a location page. Write about the real courthouse.',
+     'v': {'kind': 'compare', 'cols': ['Copied page', 'Real local page'], 'rows': [('Names the courthouse', (False, True)), ('Local procedures', (False, True)), ('Town name in the title', (True, True))]}},
+    {'label': 'Profile', 'h': 'Keep Your Real Name on the Map', 'p': 'Keywords in your profile name can get it suspended. Reviews and details help instead.',
+     'v': {'kind': 'map', 'names': ['Your Firm', 'Rival Defense Firm', 'Legal Directory']}},
+    {'label': 'Links', 'h': 'Earned Links, Not Bought Ones', 'p': 'Paid link packages are a risk. Local groups and real coverage last.',
+     'v': {'kind': 'shield', 'chips': ['Bar associations', 'Community talks', 'Local news quotes']}},
+    {'label': 'Results', 'h': 'Count Calls, Not Just Rankings', 'p': 'Track calls and cases by page so you know what SEO is worth.',
+     'v': {'kind': 'checklist', 'title': 'Monthly numbers', 'items': ['Calls and forms by page', 'Consultations booked', 'Signed cases by source']}},
+  ],
+  'cta': CTA('Is Your Site Making These Mistakes?', 'Get a free audit of your criminal defense website today.'),
+},
 'law-firm-web-hosting-for-criminal-defense-lawyers': {
   'title': 'Defense Firm Hosting in 60 Seconds',
   'sub': 'What a criminal defense website needs from its host, and why it matters for Google.',
@@ -504,6 +522,20 @@ SISTER_SPECS = {
 },
 },
 'divorce': {
+'law-firm-awards-for-family-lawyers': {
+  'title': 'Law Firm Awards in 60 Seconds',
+  'sub': 'Which awards help a family law firm, and which ones to skip.',
+  'bubble': 'Here is how to judge an award.',
+  'scenes': [
+    {'label': 'Check It', 'h': 'If You Pay to Win, Walk Away', 'p': 'Look for a published method, peer input and no fee to be selected.',
+     'v': {'kind': 'compare', 'cols': ['Pay-to-play list', 'Earned recognition'], 'rows': [('Published method', (False, True)), ('Fee to be selected', (True, False)), ('Peer or research based', (False, True))]}},
+    {'label': 'Show It', 'h': 'Name the Year and the Source', 'p': 'Bar rules often ask for both, plus how the award is decided.',
+     'v': {'kind': 'checklist', 'title': 'On the attorney bio', 'items': ['Organization name', 'Year received', 'How it is decided']}},
+    {'label': 'Trust', 'h': 'Badges Support Trust, Reviews Win Clients', 'p': 'Parents still want to hear from people in their situation.',
+     'v': {'kind': 'stars', 'tag': 'Real reviews only', 'reviews': ['She explained custody options clearly.', 'Calm, honest advice through our divorce.']}},
+  ],
+  'cta': CTA('Do Your Pages Show Your Experience?', 'Get a free audit of your family law firm on Google today.'),
+},
 'child-custody-lawyer-marketing': {
   'title': 'Custody Marketing in 60 Seconds',
   'sub': 'How a family law firm reaches parents searching for help with custody.',

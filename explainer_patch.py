@@ -454,6 +454,22 @@ G, K, B, S = '#CEAA32', '#0E0E0F', '#a8842a', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 
 SPECS = {
+'law-firm-conversion-rate-optimization': {
+  'title': 'Injury Site CRO in 60 Seconds',
+  'sub': 'How a personal injury firm turns more website visits into calls and signed cases.',
+  'bubble': 'Here is where injury sites lose callers.',
+  'scenes': [
+    {'label': 'Measure', 'h': 'Count Calls, Forms and Chats', 'p': 'Track every contact by page before you change anything.',
+     'v': {'kind': 'checklist', 'title': 'Tracked by page', 'items': ['Phone calls from the site', 'Case review forms', 'Chats with contact details']}},
+    {'label': 'Speed', 'h': 'Slow Pages Lose Injured People', 'p': 'Many search on a phone after a crash. Every extra second costs visitors.',
+     'v': {'kind': 'race', 'fast': ('Light mobile page', 'Caller taps the number'), 'slow': ('Heavy page, autoplay video', 'Visitor goes back')}},
+    {'label': 'Contact', 'h': 'One Tap to Call, a Short Form', 'p': 'Show the number on every page and ask only what intake needs.',
+     'v': {'kind': 'phone', 'title': 'Case review form', 'rows': ['Name and phone', 'Type of accident', 'Short description']}},
+    {'label': 'Follow Up', 'h': 'Answer Fast or Lose the Case', 'p': 'A conversion only becomes a case when someone replies quickly and well.',
+     'v': {'kind': 'shrink', 'title': 'What to judge changes by', 'keep': ['Calls answered', 'Consultations', 'Signed cases'], 'tag': 'Real outcomes', 'later': 'Clicks and page views'}},
+  ],
+  'cta': CTA('How Many Visitors Become Cases?', 'Get a free audit of your injury firm website today.'),
+},
 'medical-malpractice-lawyer-marketing': {
   'title': 'Med Mal Marketing in 60 Seconds',
   'sub': 'How a medical malpractice practice reaches families who are still searching for answers.',

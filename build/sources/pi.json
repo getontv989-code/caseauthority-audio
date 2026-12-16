@@ -1,4 +1,38 @@
 {
+ "law-firm-conversion-rate-optimization": {
+  "links": [
+   {
+    "text": "a conversion action is a specific customer activity that is valuable to your business",
+    "url": "https://support.google.com/google-ads/answer/1722022?hl=en",
+    "title": "Google Ads Help: About conversion measurement"
+   },
+   {
+    "text": "a key event is an event that measures an action",
+    "url": "https://support.google.com/analytics/answer/9267568?hl=en",
+    "title": "Google Analytics Help: About key events"
+   },
+   {
+    "text": "the BBC found they lost an additional 10% of users for every additional second",
+    "url": "https://web.dev/learn/performance/why-speed-matters",
+    "title": "web.dev (Google): Why does speed matter?"
+   },
+   {
+    "text": "Present fields in a single column layout",
+    "url": "https://www.nngroup.com/articles/web-form-design/",
+    "title": "Nielsen Norman Group: Website Forms Usability, Top 10 Recommendations"
+   },
+   {
+    "text": "Of these aspects, trust is most important",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "title": "Google Search Central: Creating helpful, reliable, people-first content"
+   },
+   {
+    "text": "our shoppers reached just 52%",
+    "url": "https://www.clio.com/guides/client-intake-legal-trends/",
+    "title": "Clio: Are Law Firms Failing at Marketing and Client Engagement? (2024 Legal Trends Report findings)"
+   }
+  ]
+ },
  "medical-malpractice-lawyer-marketing": {
   "links": [
    {

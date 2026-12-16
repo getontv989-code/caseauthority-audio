@@ -110,6 +110,11 @@ S = {
  'FCCREC': ('https://www.fcc.gov/consumers/guides/recording-telephone-conversations', 'Federal Communications Commission: Recording Telephone Conversations'),
  'LPX': ('https://support.google.com/google-ads/answer/2404197?hl=en', 'Google Ads Help: About Quality Score for Search campaigns'),
 
+ 'NNFORM': ('https://www.nngroup.com/articles/web-form-design/', 'Nielsen Norman Group: Website Forms Usability, Top 10 Recommendations'),
+ 'SCALED': ('https://developers.google.com/search/docs/essentials/spam-policies#scaled-content', 'Google Search Central: Spam policies (scaled content abuse)'),
+ 'NCFEO8': ('https://www.ncbar.gov/for-lawyers/ethics/adopted-opinions/2018-formal-ethics-opinion-8/', 'North Carolina State Bar: 2018 Formal Ethics Opinion 8, Advertising Inclusion in Self-Laudatory List or Organization'),
+ 'ABAJNJ': ('https://www.abajournal.com/magazine/article/best_lawyer_rankings_ethics_guidance', 'ABA Journal: Panel issues guidance on best-lawyer advertising (New Jersey Committee on Attorney Advertising)'),
+ 'SCHEMAAWARD': ('https://schema.org/award', 'Schema.org: award property'),
  'MALP': ('https://www.law.cornell.edu/wex/malpractice', 'Cornell Law School LII Wex: Malpractice'),
  'AHRQDX': ('https://psnet.ahrq.gov/primer/diagnostic-errors', 'AHRQ Patient Safety Network: Diagnostic Errors (primer)'),
  'EXPERT': ('https://www.law.cornell.edu/wex/expert_witness', 'Cornell Law School LII Wex: Expert witness'),
@@ -160,6 +165,13 @@ def L(text, key):
 
 
 PI = {
+ 'law-firm-conversion-rate-optimization': {
+  'links': [L('a conversion action is a specific customer activity that is valuable to your business', 'GCONV'),
+            L('a key event is an event that measures an action', 'GA4KEY'),
+            L('the BBC found they lost an additional 10% of users for every additional second', 'WEBDEV'),
+            L('Present fields in a single column layout', 'NNFORM'),
+            L('Of these aspects, trust is most important', 'HELPFUL'),
+            L('our shoppers reached just 52%', 'CLIOG')]},
  'medical-malpractice-lawyer-marketing': {
   'links': [L('Malpractice suits are most common against doctors and lawyers', 'MALP'),
             L('diagnostic error accounted for 17% of preventable errors in hospitalized patients', 'AHRQDX'),
@@ -372,6 +384,14 @@ PI = {
 }
 
 CRIMINAL = {
+ 'law-firm-seo-mistakes-criminal-defense-lawyers-make': {
+  'links': [L("Google Search doesn't use the keywords meta tag", 'STARTER'),
+            L('pages targeted at specific regions or cities that funnel users to one page', 'DOORWAY'),
+            L("Including unnecessary information in your business name isn't permitted", 'GBPG'),
+            L('Google says local results are mainly based on relevance, distance and popularity', 'GLR'),
+            L("Google uses the mobile version of a site's content", 'MFI'),
+            L('Exchanging money for links, or posts that contain links', 'LINKSPAM'),
+            L('Scaled content abuse is when many pages are generated', 'SCALED')]},
  'law-firm-web-hosting-for-criminal-defense-lawyers': {
   'links': [L('strive to have LCP occur within the first 2.5 seconds of the page starting to load', 'CWV'),
             L("prompt Google's crawlers to temporarily slow down with crawling", 'HTTPERR'),
@@ -514,6 +534,14 @@ CRIMINAL = {
 }
 
 DIVORCE = {
+ 'law-firm-awards-for-family-lawyers': {
+  'links': [L('Super Lawyers says it names the top 5% of lawyers in each state', 'SLSEL'),
+            L('Recognition by Best Lawyers is based entirely on peer review', 'BLM'),
+            L('ethical standards and legal ability in a specific area of practice is assessed by their peers', 'MHR'),
+            L("no compensation may be paid by the lawyer, or the lawyer's firm, for the award or accolade", 'NCFEO8'),
+            L('only when the basis for the comparison can be verified', 'ABAJNJ'),
+            L('An award won by or for this item', 'SCHEMAAWARD'),
+            L('Of these aspects, trust is most important', 'HELPFUL')]},
  'child-custody-lawyer-marketing': {
   'links': [L('over one-quarter of all children under 21 years of age have one of their parents living outside of their household', 'CENSUSCS'),
             L('Child custody issues most often arise in divorce and separation proceedings', 'CUSTLII'),

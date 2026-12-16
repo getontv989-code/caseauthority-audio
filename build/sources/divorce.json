@@ -1,4 +1,43 @@
 {
+ "law-firm-awards-for-family-lawyers": {
+  "links": [
+   {
+    "text": "Super Lawyers says it names the top 5% of lawyers in each state",
+    "url": "https://www.superlawyers.com/about/selection-process/",
+    "title": "Super Lawyers: Selection process"
+   },
+   {
+    "text": "Recognition by Best Lawyers is based entirely on peer review",
+    "url": "https://www.bestlawyers.com/methodology",
+    "title": "Best Lawyers: Methodology"
+   },
+   {
+    "text": "ethical standards and legal ability in a specific area of practice is assessed by their peers",
+    "url": "https://www.martindale.com/ratings-and-reviews/",
+    "title": "Martindale-Hubbell: Ratings and reviews"
+   },
+   {
+    "text": "no compensation may be paid by the lawyer, or the lawyer's firm, for the award or accolade",
+    "url": "https://www.ncbar.gov/for-lawyers/ethics/adopted-opinions/2018-formal-ethics-opinion-8/",
+    "title": "North Carolina State Bar: 2018 Formal Ethics Opinion 8, Advertising Inclusion in Self-Laudatory List or Organization"
+   },
+   {
+    "text": "only when the basis for the comparison can be verified",
+    "url": "https://www.abajournal.com/magazine/article/best_lawyer_rankings_ethics_guidance",
+    "title": "ABA Journal: Panel issues guidance on best-lawyer advertising (New Jersey Committee on Attorney Advertising)"
+   },
+   {
+    "text": "An award won by or for this item",
+    "url": "https://schema.org/award",
+    "title": "Schema.org: award property"
+   },
+   {
+    "text": "Of these aspects, trust is most important",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "title": "Google Search Central: Creating helpful, reliable, people-first content"
+   }
+  ]
+ },
  "child-custody-lawyer-marketing": {
   "links": [
    {

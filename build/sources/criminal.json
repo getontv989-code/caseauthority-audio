@@ -1,4 +1,43 @@
 {
+ "law-firm-seo-mistakes-criminal-defense-lawyers-make": {
+  "links": [
+   {
+    "text": "Google Search doesn't use the keywords meta tag",
+    "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+    "title": "Google Search Central: SEO starter guide"
+   },
+   {
+    "text": "pages targeted at specific regions or cities that funnel users to one page",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies#doorways",
+    "title": "Google Search Central: Spam policies (doorway abuse)"
+   },
+   {
+    "text": "Including unnecessary information in your business name isn't permitted",
+    "url": "https://support.google.com/business/answer/3038177?hl=en",
+    "title": "Google Business Profile Help: Guidelines for representing your business on Google"
+   },
+   {
+    "text": "Google says local results are mainly based on relevance, distance and popularity",
+    "url": "https://support.google.com/business/answer/7091?hl=en",
+    "title": "Google Business Profile Help: Tips to improve your local ranking on Google"
+   },
+   {
+    "text": "Google uses the mobile version of a site's content",
+    "url": "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing",
+    "title": "Google Search Central: Mobile site and mobile-first indexing best practices"
+   },
+   {
+    "text": "Exchanging money for links, or posts that contain links",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies#link-spam",
+    "title": "Google Search Central: Spam policies (link spam)"
+   },
+   {
+    "text": "Scaled content abuse is when many pages are generated",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies#scaled-content",
+    "title": "Google Search Central: Spam policies (scaled content abuse)"
+   }
+  ]
+ },
  "law-firm-web-hosting-for-criminal-defense-lawyers": {
   "links": [
    {
