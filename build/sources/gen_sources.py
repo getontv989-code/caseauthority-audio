@@ -154,6 +154,12 @@ S = {
  'GAIOPT': ('https://developers.google.com/search/docs/fundamentals/ai-optimization-guide', 'Google Search Central: Optimizing your website for generative AI features on Google Search'),
  'OAIBOTS2': ('https://developers.openai.com/api/docs/bots', 'OpenAI: Overview of OpenAI crawlers'),
  'BLSMKT': ('https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm', 'U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Advertising, Promotions, and Marketing Managers'),
+ 'CAR7': ('https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules-of-Professional-Conduct-7.pdf', 'State Bar of California: Rules of Professional Conduct, Chapter 7, Information About Legal Services (Rules 7.1-7.6)'),
+ 'CASPEC': ('https://www.calbar.ca.gov/Public/Need-Legal-Help/Why-Use-a-Certified-Legal-Specialist', 'State Bar of California: Why Use a Certified Legal Specialist'),
+ 'NYAM': ('https://nysba.org/wp-content/uploads/2026/08/The-Amendments-to-the-Advertising-Rules.pdf', 'New York State Bar Association: The Amendments to the Advertising Rules (effective June 1, 2026)'),
+ 'TXAD': ('https://www.texasbar.com/AM/Template.cfm?Section=Advertising_Review', 'State Bar of Texas: Advertising Review'),
+ 'FLCHK': ('https://www.floridabar.org/ethics/etad/quick-reference-checklist-print-internet-sponsored-social-media-not-targeted-tv-radio-ads/', 'The Florida Bar: Quick reference checklist for advertisements'),
+ 'FLETAD': ('https://www.floridabar.org/ethics/etad/', 'The Florida Bar: Lawyer Advertising'),
 }
 
 SCREENED = ('Google Screened badge', 'Google Verified badge')
@@ -692,6 +698,18 @@ DIVORCE = {
 
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
+ 'attorney-advertising-rules-for-estate-planning-websites': {
+  'links': [L('all communications of any type whatsoever', 'CAR7'),
+            L('governs all communications that a lawyer makes about the lawyer', 'NYAM'),
+            L('a separate checklist for a lawyer or law firm', 'FLCHK'),
+            L('advertising by attorneys may not be subjected to blanket suppression', 'BATES'),
+            L('passed a rigorous examination in a specific area of law', 'CASPEC'),
+            L('announced a final rule banning fake reviews and testimonials', 'FTCFAKE'),
+            L('fake engagement is not allowed and will be removed', 'GUGC'),
+            L("including unnecessary information in your business name isn't permitted", 'GBPG'),
+            L('The State Bar of Texas Advertising Review Department', 'TXAD'),
+            L('not a substitute for filing the advertisement as required by Rule 4-7.19', 'FLETAD'),
+            L('says trust is the most important of these', 'HELPFUL')]},
  'estate-planning-attorney-bio': {
   'links': [L('only 24% of respondents said they have a will', 'CARING25'),
             L('59% of solo and small firms report that referrals are their highest source of leads', 'CLIOSS'),

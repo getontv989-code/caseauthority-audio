@@ -26,7 +26,7 @@ SLUGS = ['personal-injury-keywords', 'video-marketing-for-criminal-defense-lawye
          'child-custody-lawyer-marketing', 'estate-planning-attorney-bio',
          # 2026-12-16 posts
          'law-firm-conversion-rate-optimization', 'law-firm-seo-mistakes-criminal-defense-lawyers-make',
-         'law-firm-awards-for-family-lawyers']
+         'law-firm-awards-for-family-lawyers', 'attorney-advertising-rules-for-estate-planning-websites']
 OLD_BIO = 'Armash Peer writes the CaseAuthority guides on SEO and marketing for law firms. '
 NEW_BIO = ('Armash Peer is the founder of CaseAuthority, an SEO agency for law firms, '
            'and writes its guides on SEO and marketing. ')
