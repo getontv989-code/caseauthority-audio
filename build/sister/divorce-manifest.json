@@ -1,4 +1,14 @@
 {
+ "law-firm-awards-for-family-lawyers": {
+  "file": "/blog/audio/law-firm-awards-for-family-lawyers.mp3?v=a9d44b39c4",
+  "seconds": 1008,
+  "bytes": 4034006,
+  "date": "2026-12-16",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "4557b0501b5b918ace6e37d71c93581a9518013d",
+  "path": "sister/divorce/law-firm-awards-for-family-lawyers.mp3",
+  "sha1": "a9d44b39c449ec05809d726aacde7312fe418403"
+ },
  "child-custody-lawyer-marketing": {
   "file": "/blog/audio/child-custody-lawyer-marketing.mp3?v=e3ae9166b0",
   "seconds": 835,
