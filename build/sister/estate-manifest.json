@@ -1,4 +1,14 @@
 {
+ "chatgpt-for-estate-planning-attorneys": {
+  "file": "/blog/audio/chatgpt-for-estate-planning-attorneys.mp3?v=f75b5fe275",
+  "seconds": 1036,
+  "bytes": 4144694,
+  "date": "2026-12-17",
+  "repo": "getontv989-code/caseauthority-audio",
+  "commit": "df27aee92208687a293540663131cf9995a2ad97",
+  "path": "sister/estate/chatgpt-for-estate-planning-attorneys.mp3",
+  "sha1": "f75b5fe275e11e980312eff9d9329fc46b87e6db"
+ },
  "attorney-advertising-rules-for-estate-planning-websites": {
   "file": "/blog/audio/attorney-advertising-rules-for-estate-planning-websites.mp3?v=dc6844dcb1",
   "seconds": 1498,
