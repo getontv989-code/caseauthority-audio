@@ -1,4 +1,23 @@
 {
+ "personal-injury-seo-packages": {
+  "links": [
+   {
+    "text": "buying or selling links for ranking purposes",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies#link-spam",
+    "title": "Google Search Central: Spam policies (link spam)"
+   },
+   {
+    "text": "click and impression data for your site in Google Search results",
+    "url": "https://support.google.com/webmasters/answer/7576553?hl=en",
+    "title": "Google Search Console Help: Performance report"
+   },
+   {
+    "text": "no one can guarantee a #1 ranking on Google",
+    "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo",
+    "title": "Google Search Central: Do you need an SEO?"
+   }
+  ]
+ },
  "law-firm-conversion-rate-optimization": {
   "links": [
    {

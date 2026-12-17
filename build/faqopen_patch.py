@@ -19,15 +19,19 @@ import os, re, sys
 PAGES = {
     ('pi', 'blog'): {'blog/why-seo-for-personal-injury-lawyers-matters': 5,
                      'blog/mass-tort-marketing': 6,
-                     'blog/personal-injury-lead-generation': 6},
+                     'blog/personal-injury-lead-generation': 6,
+                     'blog/personal-injury-seo-packages': 6},
     ('criminal', 'blog'): {'blog/criminal-defense-attorney-website-design': 6,
                            'blog/google-business-profile-for-criminal-defense-lawyers': 6,
-                           'blog/call-tracking-for-criminal-defense-lawyers': 6},
+                           'blog/call-tracking-for-criminal-defense-lawyers': 6,
+                           'blog/how-long-does-seo-take-for-criminal-defense-lawyers': 6},
     ('divorce', 'blog'): {'blog/email-marketing-for-divorce-lawyers': 6,
                           'blog/divorce-attorney-advertising': 6,
-                          'blog/divorce-leads': 6},
+                          'blog/divorce-leads': 6,
+                          'blog/family-law-seo-pricing': 6},
     ('estate', 'blog'): {'blog/estate-planning-seminars': 6,
-                         'blog/estate-planning-keywords': 6},
+                         'blog/estate-planning-keywords': 6,
+                         'blog/chatgpt-for-estate-planning-attorneys': 6},
     ('estate', 'main'): {'estate-planning-leads': 5},
 }
 SCRIPT = ('<script>/* FAQ all-open: keep every answer open on this page */'

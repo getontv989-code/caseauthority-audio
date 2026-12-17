@@ -1,4 +1,23 @@
 {
+ "chatgpt-for-estate-planning-attorneys": {
+  "links": [
+   {
+    "text": "ChatGPT ranks search results using multiple factors intended to help users find relevant, reliable information",
+    "url": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+    "title": "OpenAI Help Center: ChatGPT search"
+   },
+   {
+    "text": "Sites that are opted out of OAI-SearchBot will not be shown in ChatGPT search answers",
+    "url": "https://developers.openai.com/api/docs/bots",
+    "title": "OpenAI: Overview of OpenAI crawlers"
+   },
+   {
+    "text": "ChatGPT search sometimes partners with other search providers",
+    "url": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+    "title": "OpenAI Help Center: ChatGPT search"
+   }
+  ]
+ },
  "attorney-advertising-rules-for-estate-planning-websites": {
   "links": [
    {

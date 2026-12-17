@@ -26,7 +26,10 @@ SLUGS = ['personal-injury-keywords', 'video-marketing-for-criminal-defense-lawye
          'child-custody-lawyer-marketing', 'estate-planning-attorney-bio',
          # 2026-12-16 posts
          'law-firm-conversion-rate-optimization', 'law-firm-seo-mistakes-criminal-defense-lawyers-make',
-         'law-firm-awards-for-family-lawyers', 'attorney-advertising-rules-for-estate-planning-websites']
+         'law-firm-awards-for-family-lawyers', 'attorney-advertising-rules-for-estate-planning-websites',
+         # 2026-12-17 posts
+         'personal-injury-seo-packages', 'how-long-does-seo-take-for-criminal-defense-lawyers',
+         'family-law-seo-pricing', 'chatgpt-for-estate-planning-attorneys']
 OLD_BIO = 'Armash Peer writes the CaseAuthority guides on SEO and marketing for law firms. '
 NEW_BIO = ('Armash Peer is the founder of CaseAuthority, an SEO agency for law firms, '
            'and writes its guides on SEO and marketing. ')
@@ -79,8 +82,8 @@ for f in sorted(ROOT.rglob('*.html')):
     f.write_text(s, encoding='utf-8')
     done += 1
 
-if done not in (6, 7):  # estate has no 12-16 post (6); PI, criminal, divorce have 7
-    bad.append('expected 6 or 7 target pages (12-04 + 12-07 + 12-09 + 12-10 + 12-14 + 12-15 + 12-16 post), patched %d' % done)
+if done != 8:  # one post per site for each of 12-04, 12-07, 12-09, 12-10, 12-14, 12-15, 12-16, 12-17
+    bad.append('expected 8 target pages (12-04 + 12-07 + 12-09 + 12-10 + 12-14 + 12-15 + 12-16 + 12-17 post), patched %d' % done)
 if bad:
     print('fix1204_patch FAILED:\n' + '\n'.join(bad))
     sys.exit(1)

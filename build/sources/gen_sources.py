@@ -110,6 +110,9 @@ S = {
  'FCCREC': ('https://www.fcc.gov/consumers/guides/recording-telephone-conversations', 'Federal Communications Commission: Recording Telephone Conversations'),
  'LPX': ('https://support.google.com/google-ads/answer/2404197?hl=en', 'Google Ads Help: About Quality Score for Search campaigns'),
 
+ 'GETON': ('https://developers.google.com/search/docs/fundamentals/get-on-google', 'Google Search Central: How to get your website on Google'),
+ 'RECRAWL': ('https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl', 'Google Search Central: Ask Google to recrawl your URLs'),
+ 'GPERF': ('https://support.google.com/business/answer/9918094?hl=en', 'Google Business Profile Help: Understand your Business Profile performance and insights'),
  'NNFORM': ('https://www.nngroup.com/articles/web-form-design/', 'Nielsen Norman Group: Website Forms Usability, Top 10 Recommendations'),
  'SCALED': ('https://developers.google.com/search/docs/essentials/spam-policies#scaled-content', 'Google Search Central: Spam policies (scaled content abuse)'),
  'NCFEO8': ('https://www.ncbar.gov/for-lawyers/ethics/adopted-opinions/2018-formal-ethics-opinion-8/', 'North Carolina State Bar: 2018 Formal Ethics Opinion 8, Advertising Inclusion in Self-Laudatory List or Organization'),
@@ -171,6 +174,10 @@ def L(text, key):
 
 
 PI = {
+ 'personal-injury-seo-packages': {
+  'links': [L('buying or selling links for ranking purposes', 'LINKSPAM'),
+            L('click and impression data for your site in Google Search results', 'GSC'),
+            L('no one can guarantee a #1 ranking on Google', 'DOINEED')]},
  'law-firm-conversion-rate-optimization': {
   'links': [L('a conversion action is a specific customer activity that is valuable to your business', 'GCONV'),
             L('a key event is an event that measures an action', 'GA4KEY'),
@@ -390,6 +397,15 @@ PI = {
 }
 
 CRIMINAL = {
+ 'how-long-does-seo-take-for-criminal-defense-lawyers': {
+  'links': [L('What kind of results do you expect to see, and in what timeframe?', 'DOINEED'),
+            L('some changes might take effect in a few hours', 'STARTER'),
+            L('it can take a few weeks for Google to notice a new site', 'GETON'),
+            L('crawling can take anywhere from a few days to a few weeks', 'RECRAWL'),
+            L('verification reviews take up to 5 business days', 'GVERIFY'),
+            L('local results are mainly based on relevance, distance, and popularity', 'GLR'),
+            L('click and impression data for your site in Google Search results', 'GSC'),
+            L('shows calls, website clicks and direction requests', 'GPERF')]},
  'law-firm-seo-mistakes-criminal-defense-lawyers-make': {
   'links': [L("Google Search doesn't use the keywords meta tag", 'STARTER'),
             L('pages targeted at specific regions or cities that funnel users to one page', 'DOORWAY'),
@@ -540,6 +556,10 @@ CRIMINAL = {
 }
 
 DIVORCE = {
+ 'family-law-seo-pricing': {
+  'links': [L("there's no way to request or pay for a better local ranking on Google", 'GLR'),
+            L('buying or selling links for ranking purposes', 'LINKSPAM'),
+            L('No one can guarantee a #1 ranking on Google', 'DOINEED')]},
  'law-firm-awards-for-family-lawyers': {
   'links': [L('Super Lawyers says it names the top 5% of lawyers in each state', 'SLSEL'),
             L('Recognition by Best Lawyers is based entirely on peer review', 'BLM'),
@@ -698,6 +718,10 @@ DIVORCE = {
 
 here = os.path.dirname(os.path.abspath(__file__))
 ESTATE = {
+ 'chatgpt-for-estate-planning-attorneys': {
+  'links': [L('ChatGPT ranks search results using multiple factors intended to help users find relevant, reliable information', 'OAISEARCH'),
+            L('Sites that are opted out of OAI-SearchBot will not be shown in ChatGPT search answers', 'OAIBOTS2'),
+            L('ChatGPT search sometimes partners with other search providers', 'OAISEARCH')]},
  'attorney-advertising-rules-for-estate-planning-websites': {
   'links': [L('all communications of any type whatsoever', 'CAR7'),
             L('governs all communications that a lawyer makes about the lawyer', 'NYAM'),

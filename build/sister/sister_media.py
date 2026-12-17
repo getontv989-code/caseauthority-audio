@@ -12,6 +12,26 @@ G, K, S = '#CEAA32', '#0E0E0F', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 SISTER_SPECS = {
 'criminal': {
+'how-long-does-seo-take-for-criminal-defense-lawyers': {
+  'title': 'Defense SEO Timeline in 60 Seconds',
+  'sub': 'What the first 180 days of SEO look like for a criminal defense firm.',
+  'bubble': 'Here is what each stretch of the first six months is for.',
+  'scenes': [
+    {'label': 'No Dates', 'h': 'Nobody Can Promise a Date', 'p': 'Google tells you to ask any SEO what to expect, and when.',
+     'v': {'kind': 'shield', 'chips': ['No page one promises', 'Ask for a timeframe', 'Ask how they measure']}},
+    {'label': 'Month 1', 'h': 'Track First, Then Fix', 'p': 'Search Console, call tracking and a verified profile come before new pages.',
+     'v': {'kind': 'checklist', 'title': 'First 30 days', 'items': ['Search Console verified', 'Calls tracked by page', 'Profile verified']}},
+    {'label': 'Months 2 to 3', 'h': 'One Page per Charge', 'p': 'DUI, drug charges and assault each answer different questions.',
+     'v': {'kind': 'pages', 'pages': [('DUI', 'License and tests'), ('Drug charges', 'Possession and intent'), ('Assault', 'Protective orders')]}},
+    {'label': 'Local', 'h': 'The Map Results Matter', 'p': 'Close to the courthouse, a complete profile and steady reviews help you show.',
+     'v': {'kind': 'map', 'names': ['Your Firm', 'Rival Defense Firm', 'Legal Directory']}},
+    {'label': 'The Order', 'h': 'Impressions, Then Calls, Then Cases', 'p': 'Each step lags the one before it, so early months can look quiet.',
+     'v': {'kind': 'timeline', 'title': 'What moves first', 'points': [('Impressions', 'Weeks', 8), ('Clicks', 'Months', 38), ('Calls', 'Later', 66), ('Cases', 'Review', 92)], 'tag': 'Judge it at six months'}},
+    {'label': 'Month 6', 'h': 'Compare With Where You Started', 'p': 'Write down your starting numbers, then check consultations and signed cases.',
+     'v': {'kind': 'compare', 'cols': ['Day 1', 'Day 180'], 'rows': [('Baseline recorded', (True, True)), ('Calls by source', (False, True)), ('Signed cases from search', (False, True))]}},
+  ],
+  'cta': CTA('Where Does Your Firm Start From?', 'Get a free audit of your criminal defense website today.'),
+},
 'law-firm-seo-mistakes-criminal-defense-lawyers-make': {
   'title': 'Defense Firm SEO Mistakes in 60 Seconds',
   'sub': 'The SEO mistakes that cost criminal defense firms calls, and how to fix them.',
@@ -522,6 +542,24 @@ SISTER_SPECS = {
 },
 },
 'divorce': {
+'family-law-seo-pricing': {
+  'title': 'Family Law SEO Pricing in 60 Seconds',
+  'sub': 'What 16 agencies publish about their prices, and what the money buys.',
+  'bubble': 'Here is what the published prices show.',
+  'scenes': [
+    {'label': 'The Range', 'h': 'From $200 to $20,000 a Month', 'p': 'Eleven of 16 agencies had a plan under $2,000. Big-city tiers cost far more.',
+     'v': {'kind': 'sources', 'title': 'Cheapest plan per agency', 'items': [('Under $1,000', 56), ('$1,000 to $1,999', 13), ('$2,000 to $2,999', 19), ('$3,000 and up', 13)], 'tag': 'Share of 16 agencies'}},
+    {'label': 'Drivers', 'h': 'Offices and Output Set the Price', 'p': 'Extra offices, more pages and more links push the monthly fee up.',
+     'v': {'kind': 'checklist', 'title': 'What moves the price', 'items': ['Number of offices', 'Pages and links a month', 'Competition in your city']}},
+    {'label': 'Local', 'h': 'Local Only Usually Costs Less', 'p': 'Map and profile plans started lower than full plans at the same agencies.',
+     'v': {'kind': 'compare', 'cols': ['Local plan', 'Full plan'], 'rows': [('Google Business Profile', (True, True)), ('Listings and reviews', (True, True)), ('More pages and links', (False, True))]}},
+    {'label': 'Red Flags', 'h': 'No One Can Promise First Place', 'p': 'Walk away from guaranteed rankings and quotes without monthly numbers.',
+     'v': {'kind': 'shield', 'chips': ['No guarantees', 'Monthly numbers in writing', 'Accounts in your name']}},
+    {'label': 'Value', 'h': 'Judge It by Consultations', 'p': 'Rankings are early signs. Consultations and signed clients pay the bills.',
+     'v': {'kind': 'shrink', 'title': 'What a report should show', 'keep': ['Calls by page', 'Consultations', 'Signed clients'], 'tag': 'Real value', 'later': 'Rankings only'}},
+  ],
+  'cta': CTA('What Scope Does Your Firm Need?', 'Get a free audit of your family law website today.'),
+},
 'law-firm-awards-for-family-lawyers': {
   'title': 'Law Firm Awards in 60 Seconds',
   'sub': 'Which awards help a family law firm, and which ones to skip.',
@@ -1038,6 +1076,19 @@ SISTER_SPECS = {
 },
 },
 'estate': {
+'chatgpt-for-estate-planning-attorneys': {
+  'title': 'ChatGPT Lawyer Picks in 60 Seconds',
+  'sub': 'What 15 ChatGPT answers in five cities showed about who gets named.',
+  'bubble': 'Here is what ChatGPT showed in our tests.',
+  'scenes': [
+    {'label': 'The Ask', 'h': 'Clients Ask ChatGPT Who to Hire', 'p': 'Every answer named four to six local firms with a map and phone numbers.',
+     'v': {'kind': 'chat', 'title': 'ChatGPT', 'q': 'Who should set up my living trust?', 'a': 'Here are five local estate planning firms, with ratings.'}},
+    {'label': 'Ratings', 'h': 'Stars Sit Next to Every Name', 'p': '74 of 75 firm cards showed a rating and a review count.',
+     'v': {'kind': 'stars', 'tag': 'Seen in 15 answers', 'reviews': ['Clear advice on our trust.', 'Made probate simple.']}},
+    {'label': 'Access', 'h': 'Let the Search Crawler In', 'p': 'Allow OAI-SearchBot, keep listings consistent and keep your bar profile current.',
+     'v': {'kind': 'shield', 'chips': ['OAI-SearchBot allowed', 'Clear service pages', 'Current bar profile']}},
+  ],
+},
 'attorney-advertising-rules-for-estate-planning-websites': {
   'title': 'Advertising Rules in 60 Seconds',
   'sub': 'What an estate planning website, profile and review page may say.',

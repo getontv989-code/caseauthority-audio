@@ -454,6 +454,22 @@ G, K, B, S = '#CEAA32', '#0E0E0F', '#a8842a', '#d9d2c3'
 CTA = lambda h, p: {'h': h, 'p': p, 'btn': 'Get my free audit', 'href': '/sales'}
 
 SPECS = {
+'personal-injury-seo-packages': {
+  'title': 'PI SEO Packages in 60 Seconds',
+  'sub': 'What 16 published packages include, and what an injury firm should look for.',
+  'bubble': 'Here is what is really inside the packages.',
+  'scenes': [
+    {'label': 'Standard', 'h': 'Content and Profiles Are Everywhere', 'p': 'All 16 packages named content. Fifteen named Google Business Profile work.',
+     'v': {'kind': 'sources', 'title': 'Packages that name it', 'items': [('Content', 100), ('Profile', 94), ('Report', 88), ('Links', 63)], 'tag': 'Out of 16 agencies'}},
+    {'label': 'Numbers', 'h': 'Ask for Monthly Numbers', 'p': 'Eleven of 16 said how many pages or posts you get. Count what you are buying.',
+     'v': {'kind': 'checklist', 'title': 'In writing, every month', 'items': ['Pages and posts', 'Profile updates', 'Links earned']}},
+    {'label': 'Filler', 'h': 'Big Counts Are Not Always Value', 'p': 'Hundreds of cheap links or generic posts can add risk instead of cases.',
+     'v': {'kind': 'compare', 'cols': ['Filler', 'Worth it'], 'rows': [('Case type pages', (False, True)), ('Links from real local sites', (False, True)), ('Bulk link counts', (True, False))]}},
+    {'label': 'Reports', 'h': 'Only 2 Track Signed Cases', 'p': 'Most reports stop at rankings and calls. Ask how they will show cases.',
+     'v': {'kind': 'shrink', 'title': 'What a PI report should show', 'keep': ['Calls by page', 'Consultations', 'Signed cases'], 'tag': 'Real outcomes', 'later': 'Rankings only'}},
+  ],
+  'cta': CTA('Is Your Package Built for Signed Cases?', 'Get a free audit of your injury firm SEO today.'),
+},
 'law-firm-conversion-rate-optimization': {
   'title': 'Injury Site CRO in 60 Seconds',
   'sub': 'How a personal injury firm turns more website visits into calls and signed cases.',
