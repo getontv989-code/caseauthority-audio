@@ -1088,6 +1088,7 @@ SISTER_SPECS = {
     {'label': 'Access', 'h': 'Let the Search Crawler In', 'p': 'Allow OAI-SearchBot, keep listings consistent and keep your bar profile current.',
      'v': {'kind': 'shield', 'chips': ['OAI-SearchBot allowed', 'Clear service pages', 'Current bar profile']}},
   ],
+  'cta': CTA('Would ChatGPT Name Your Firm?', 'Get a free audit of your estate planning firm on Google today.'),
 },
 'attorney-advertising-rules-for-estate-planning-websites': {
   'title': 'Advertising Rules in 60 Seconds',
