@@ -3,7 +3,8 @@
 Usage: python3 noobert_patch.py public
 Run right after the base build (which still adds it via obert_patch.py).
 Strips the exact snippet obert_patch.py inserts. Fails the build if any
-page still mentions obert afterwards.
+page still has the snippet, key or obert.io afterwards
+(not a bare "obert" check: names like Robert would false-fail).
 """
 import os, sys
 
@@ -34,7 +35,7 @@ for dp, _, fns in os.walk(root):
             s = s.replace("\n" + SNIPPET, "").replace(SNIPPET, "")
             open(p, "w", encoding="utf-8").write(s)
             removed += 1
-        if "obert" in s.lower():
+        if KEY in s or "obert.io" in s or "_obert" in s:
             bad.append(p)
 if bad:
     print("noobert_patch FAILED, obert still in:", *bad[:20], sep="\n  ")
